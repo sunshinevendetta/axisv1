@@ -26,6 +26,16 @@ export function brandLogoSrc(): string {
   return `cid:${LOGO_CID}`;
 }
 
+export function eventPosterAttachment(event: "posadacasaluma" | "festivalsimbiosis", cid: string) {
+  return {
+    filename: `${event}-poster.jpg`,
+    content: fs.readFileSync(path.join(process.cwd(), "public", event, "poster.jpg")),
+    contentType: "image/jpeg",
+    cid,
+    contentDisposition: "inline" as const,
+  };
+}
+
 export function clubMexaPosterAttachment(cid: string) {
   const filePath = path.join(
     process.cwd(),

@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import FestivalSimbiosisRsvp from "@/components/festivalsimbiosis/FestivalSimbiosisRsvp";
+
+export const metadata: Metadata = {
+  title: "Festival Simbiosis | Casa Luma",
+  description: "Festival Simbiosis: The Second Nature, Fiquet y Zord-On. 18 de diciembre de 2026, 9 PM, Casa Luma. Cover: $150.",
+  alternates: { canonical: "/festivalsimbiosis" },
+  openGraph: {
+    title: "Festival Simbiosis | Casa Luma",
+    description: "Primera edición: rock progresivo y experimental, post folk y jazz fusión en Casa Luma.",
+    url: "https://axis.show/festivalsimbiosis",
+    images: [
+      {
+        url: "/festivalsimbiosis/poster.jpg",
+        width: 1024,
+        height: 1280,
+        alt: "Festival Simbiosis",
+      },
+    ],
+  },
+};
+
+export default function FestivalSimbiosisPage() {
+  return <FestivalSimbiosisRsvp />;
+}
