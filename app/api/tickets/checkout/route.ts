@@ -1,9 +1,10 @@
-import { randomBytes, randomUUID } from "node:crypto";
+import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { isTicketEvent, ticketEvents, type TicketEvent } from "@/src/lib/ticket-events";
 import { ticketOrigin, ticketStripe } from "@/src/lib/tickets";
 
 import { reserveTicket, withTicketStore } from "@/src/lib/ticket-store";
+import { createAdmissionCheckout } from "@/src/lib/ticket-checkout";
 
 export const runtime = "nodejs";
 export async function POST(request: Request) {
@@ -16,21 +17,8 @@ export async function POST(request: Request) {
     const id = randomUUID();
     const reserved = await reserveTicket({ id, event: body.event, email: body.email.trim().toLowerCase(), name: body.name.trim(), phone: body.phone.trim(), status: "reserved", createdAt: new Date().toISOString() }, ticketEvents[eventId].capacity);
     if (!reserved) return NextResponse.json({ error: "Tickets are sold out or temporarily reserved. Please try again later." }, { status: 409 });
-    const event = ticketEvents[eventId];
     // Never release a reservation after an ambiguous Stripe/network failure.
-    const session = await stripe.checkout.sessions.create({
-      mode: "payment", customer_email: body.email.trim().toLowerCase(),
-      integration_identifier: `axis_tickets_${Array.from(randomBytes(8), (byte) => String.fromCharCode(97 + byte % 26)).join("")}`,
-      line_items: [
-        { price_data: { currency: "mxn", unit_amount: event.admission, product_data: { name: event.name } }, quantity: 1 },
-        { price_data: { currency: "mxn", unit_amount: event.fee, product_data: { name: "AXIS fee" } }, quantity: 1 },
-      ],
-      automatic_tax: { enabled: false },
-      metadata: { ticket_id: id, event_id: body.event },
-      payment_intent_data: { metadata: { ticket_id: id, event_id: body.event } },
-      expires_at: Math.floor(Date.now() / 1000) + 1800,
-      success_url: `${ticketOrigin()}/tickets/confirmation`, cancel_url: `${ticketOrigin()}/${body.event}`,
-    }, { idempotencyKey: `ticket-${id}` });
+    const session = await createAdmissionCheckout(stripe, eventId, { id, email: body.email.trim().toLowerCase() }, ticketOrigin());
     await withTicketStore((state) => { const ticket = state.tickets.find((item) => item.id === id); if (ticket) ticket.sessionId = session.id; });
     return NextResponse.json({ url: session.url });
   } catch (error) {

@@ -8,11 +8,25 @@ Open `/posadademo`, enter the existing `TICKETS_STAFF_SECRET`, and enter the cli
 
 Posada Casa Luma: MXN 200 admission + 25 AXIS fee = 225. Festival Simbiosis: MXN 150 + 25 = 175. Each event has 200 tickets. Stripe Tax is disabled per merchant instruction. The fee is an item on the AXIS charge; this does not automatically split proceeds or pay the venue.
 
+## Stripe catalog and mandatory fee
+
+Reusable products/prices exist in AXIS live account `acct_1UYXGs1hsgx8g6Df`:
+
+| Item | Product | Price | Amount |
+| --- | --- | --- | --- |
+| Posada admission | `axis_posada_casa_luma_2026_admission` | `price_1UgXvt1hsgx8g6DfHmXzYtCd` | MX$200 |
+| Simbiosis admission | `axis_festival_simbiosis_2026_admission` | `price_1UgXw01hsgx8g6Dfu138Bbgp` | MX$150 |
+| Mandatory AXIS fee | `axis_mandatory_ticket_fee_mxn_25` | `price_1UgXw51hsgx8g6DfeeFV2Wnk` | MX$25 |
+
+The server constructs two required Checkout line items: one admission and one fee. Both quantities are fixed at one with `adjustable_quantity.enabled: false`. There are no optional items, discounts, or promotion codes. Customer-supplied prices, quantities, totals, and fee-removal flags are ignored. Adaptive Pricing is disabled to preserve the confirmed MXN totals. Fee enforcement happens in AXIS checkout, not through a global Stripe product restriction; do not create admission-only Payment Links. Inventory remains enforced by JSON reservations, and QR issuance rejects any payment missing the full admission-plus-fee total.
+
+Defaults use the live price IDs above. For a separate Stripe sandbox, provision equivalent sandbox prices and set all three server-only overrides: `STRIPE_POSADA_ADMISSION_PRICE_ID`, `STRIPE_SIMBIOSIS_ADMISSION_PRICE_ID`, and `STRIPE_AXIS_TICKET_FEE_PRICE_ID`. Keep amounts MXN 20000, 15000, and 2500 minor units respectively. Stripe prices are immutable; changing a ticket price requires creating a new price and updating application amounts, validation and catalog configuration together.
+
 ## Configuration
 
 Configure server-only environment variables in local development and hosting:
 
-- `STRIPE_SECRET_KEY`: restricted Stripe API key with Checkout Sessions write permission (and Products/Prices write permission for inline pricing).
+- `STRIPE_SECRET_KEY`: restricted Stripe API key with Checkout Sessions write permission and access to the referenced catalog prices. Checkout reuses existing products/prices instead of creating inline products per purchase.
 - `STRIPE_WEBHOOK_SECRET`: signing secret for this environment's webhook endpoint.
 - `TICKETS_DATA_DIR`: absolute path to a persistent writable directory for `tickets.json` (e.g. `Z:/spectra/episode/AXIS/data/tickets`).
 - `TICKETS_BASE_URL`: public origin, e.g. `https://axis.show` (localhost allowed in development).

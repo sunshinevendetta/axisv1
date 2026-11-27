@@ -13,6 +13,7 @@ import jsQR from "jsqr";
 import { ticketEmail } from "../src/lib/ticket-email";
 import { POST as sendDemo } from "../app/api/posadademo/route";
 import { POST as redeemDemo } from "../app/api/posadademo/redeem/route";
+import { createAdmissionCheckout, ticketCatalog } from "../src/lib/ticket-checkout";
 
 const directory = await mkdtemp(path.join(tmpdir(), "axis-tickets-test-"));
 process.env.TICKETS_DATA_DIR = directory;
@@ -60,6 +61,27 @@ function ticket(): StoredTicket {
   return { id: randomUUID(), event: "posadacasaluma", name: "Test guest", email: "test@example.com", phone: "123456789", token: randomUUID(), status: "reserved", createdAt: new Date().toISOString() };
 }
 try {
+  const requests: URLSearchParams[] = [];
+  const checkoutClient = new Stripe("sk_test_checkout_no_network", {
+    httpClient: Stripe.createFetchHttpClient(async (_input, init) => {
+      requests.push(new URLSearchParams(String(init?.body)));
+      return new Response(JSON.stringify({ id: "cs_test_mandatory_fee", object: "checkout.session", url: "https://checkout.stripe.com/test" }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }),
+  });
+  for (const event of ["posadacasaluma", "festivalsimbiosis"] as const) {
+    const tamperedInput = { id: randomUUID(), email: "test@example.com", fee: 0, quantity: 0, line_items: [], removeFee: true };
+    await createAdmissionCheckout(checkoutClient, event, tamperedInput, "https://axis.show");
+    const request = requests.at(-1)!;
+    assert.equal(request.get("line_items[0][price]"), ticketCatalog[event].price);
+    assert.equal(request.get("line_items[1][price]"), ticketCatalog.fee.price, "every admission must include the catalog fee");
+    for (const index of [0, 1]) {
+      assert.equal(request.get(`line_items[${index}][quantity]`), "1");
+      assert.equal(request.get(`line_items[${index}][adjustable_quantity][enabled]`), "false", "customer cannot change or remove either required item");
+    }
+    assert.equal(request.get("allow_promotion_codes"), "false");
+    assert.equal(request.get("adaptive_pricing[enabled]"), "false");
+    assert(!Array.from(request.keys()).some((key) => /optional_items|discounts|price_data/.test(key)), "fee cannot become optional or be replaced with browser-supplied pricing");
+  }
   process.env.STRIPE_SECRET_KEY = "sk_test_placeholder_no_network";
   process.env.STRIPE_WEBHOOK_SECRET = "whsec_test_only";
   const forged = await webhook(new Request("http://localhost/api/stripe/webhook", { method: "POST", body: "{}" }));
@@ -120,6 +142,7 @@ try {
   const pending = { ...ticket(), event: "festivalsimbiosis", token: undefined };
   await reserveTicket(pending, 200);
   const pendingSession = { ...paidSession, id: "cs_pending", payment_intent: "pi_pending", metadata: { ticket_id: pending.id, event_id: pending.event } };
+  assert.equal((await deliver("checkout.session.completed", { ...pendingSession, amount_total: 15000 })).status, 500, "admission payment without the AXIS fee must never issue a QR");
   await deliver("checkout.session.completed", { ...pendingSession, payment_status: "unpaid" });
   await deliver("checkout.session.completed", { ...pendingSession, status: "open" });
   assert.equal(await withTicketStore((state) => state.tickets.find((item) => item.id === pending.id)?.token), undefined, "no token may be issued for unpaid or incomplete checkout");
