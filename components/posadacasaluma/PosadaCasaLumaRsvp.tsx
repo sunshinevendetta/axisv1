@@ -4,10 +4,10 @@ import type { FormEvent } from "react";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FiArrowRight, FiCheck, FiLoader, FiMail, FiPhone, FiUser } from "react-icons/fi";
+import { FiArrowRight, FiLoader, FiMail, FiPhone, FiUser } from "react-icons/fi";
 import ModelViewer from "@/components/arapp/ModelViewer";
 
-type SubmitState = "idle" | "submitting" | "success" | "error";
+type SubmitState = "idle" | "submitting" | "error";
 
 const ACCENT = "#d6b65f";
 
@@ -42,10 +42,11 @@ export default function PosadaCasaLumaRsvp() {
     setMessage("");
 
     try {
-      const response = await fetch("/api/posadacasaluma/rsvp", {
+      const response = await fetch("/api/tickets/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          event: "posadacasaluma",
           name: name.trim(),
           email: email.trim(),
           phone: phone.trim(),
@@ -54,14 +55,14 @@ export default function PosadaCasaLumaRsvp() {
 
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
-        throw new Error(data?.error || "Could not send your RSVP.");
+        throw new Error(data?.error || "Could not start checkout.");
       }
 
-      setStatus("success");
-      setMessage("You are checked in. Check your inbox for your Posada Casa Luma confirmation.");
+      if (typeof data.url !== "string" || new URL(data.url).hostname !== "checkout.stripe.com") throw new Error("Invalid checkout URL");
+      window.location.assign(data.url);
     } catch (error) {
       setStatus("error");
-      setMessage(error instanceof Error ? error.message : "Could not send your RSVP.");
+      setMessage(error instanceof Error ? error.message : "Could not start checkout.");
     }
   }
 
@@ -121,7 +122,7 @@ export default function PosadaCasaLumaRsvp() {
             className="rounded-full border px-3 py-1 text-[9px] uppercase tracking-[0.3em] backdrop-blur"
             style={{ borderColor: `${ACCENT}55`, color: ACCENT }}
           >
-            RSVP / Check-in
+            Tickets / QR access
           </span>
         </header>
 
@@ -220,44 +221,20 @@ export default function PosadaCasaLumaRsvp() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="font-bingo text-[11px] uppercase tracking-[0.34em]" style={{ color: ACCENT }}>
-                  Check in
+                  Tickets
                 </p>
                 <h2 className="mt-1 font-bingo text-2xl uppercase leading-tight text-white">
-                  Join the list
+                  Get your ticket
                 </h2>
               </div>
               <span
                 className="mt-1 inline-flex h-10 w-10 items-center justify-center rounded-full border text-white"
                 style={{ borderColor: `${ACCENT}66`, background: `${ACCENT}1f` }}
               >
-                {status === "success" ? <FiCheck aria-hidden /> : <FiMail aria-hidden />}
+                <FiMail aria-hidden />
               </span>
             </div>
 
-            {status === "success" ? (
-              <div className="mt-6 border border-white/12 bg-white/[0.04] p-5">
-                <p className="font-bingo text-xs uppercase tracking-[0.32em]" style={{ color: ACCENT }}>
-                  Confirmed
-                </p>
-                <h3 className="mt-2 font-bingo text-2xl uppercase leading-tight text-white">
-                  See you there, {name.split(" ")[0] || "friend"}.
-                </h3>
-                <p className="mt-3 text-sm leading-6 text-white/64">{message}</p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setName("");
-                    setEmail("");
-                    setPhone("");
-                    setStatus("idle");
-                    setMessage("");
-                  }}
-                  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/16 bg-white/[0.06] px-5 py-3 text-sm text-white transition hover:border-white/28 hover:bg-white/[0.1]"
-                >
-                  Add another guest
-                </button>
-              </div>
-            ) : (
               <form className="mt-6 space-y-5" onSubmit={handleSubmit}>
                 <label className="block">
                   <span className="mb-2 block text-[10px] uppercase tracking-[0.28em] text-white/50">
@@ -325,7 +302,7 @@ export default function PosadaCasaLumaRsvp() {
                 </label>
 
                 <p className="text-xs leading-5 text-white/42">
-                  We respect your inbox: confirmation only, no spam.
+                  MX$200 admission + MX$25 AXIS fee = MX$225. One ticket per purchase. Your unique entry QR is emailed after payment confirmation.
                 </p>
 
                 {status === "error" ? (
@@ -343,17 +320,16 @@ export default function PosadaCasaLumaRsvp() {
                   {status === "submitting" ? (
                     <>
                       <FiLoader aria-hidden className="animate-spin" />
-                      Sending
+                      Opening checkout
                     </>
                   ) : (
                     <>
-                      RSVP
+                      Buy ticket
                       <FiArrowRight aria-hidden className="transition group-hover:translate-x-0.5" />
                     </>
                   )}
                 </button>
               </form>
-            )}
           </div>
         </div>
 

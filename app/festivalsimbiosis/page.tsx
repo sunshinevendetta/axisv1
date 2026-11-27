@@ -3,7 +3,7 @@ import FestivalSimbiosisRsvp from "@/components/festivalsimbiosis/FestivalSimbio
 
 export const metadata: Metadata = {
   title: "Festival Simbiosis | Casa Luma",
-  description: "Festival Simbiosis: The Second Nature, Fiquet y Zord-On. 18 de diciembre de 2026, 9 PM, Casa Luma. Cover: $150.",
+  description: "Festival Simbiosis: The Second Nature, Fiquet y Zord-On. 18 de diciembre de 2026, 9 PM, Casa Luma. MX$150 + MX$25 AXIS fee = MX$175. Boleto con QR único.",
   alternates: { canonical: "/festivalsimbiosis" },
   openGraph: {
     title: "Festival Simbiosis | Casa Luma",
