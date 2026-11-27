@@ -11,6 +11,8 @@ import { newTicketToken, staffAuthorized } from "../src/lib/tickets";
 import { PNG } from "pngjs";
 import jsQR from "jsqr";
 import { ticketEmail } from "../src/lib/ticket-email";
+import { POST as sendDemo } from "../app/api/posadademo/route";
+import { POST as redeemDemo } from "../app/api/posadademo/redeem/route";
 
 const directory = await mkdtemp(path.join(tmpdir(), "axis-tickets-test-"));
 process.env.TICKETS_DATA_DIR = directory;
@@ -18,6 +20,7 @@ process.env.TICKETS_BASE_URL = "https://axis.show";
 let deliveries = 0;
 let deliveredMessage = "";
 const deliveredMessages: string[] = [];
+let rejectNextDelivery = false;
 // Local SMTP sink: tests exercise the actual QR attachment and email path
 // without sending messages or making Stripe network requests.
 const smtp = createServer((socket) => {
@@ -32,7 +35,11 @@ const smtp = createServer((socket) => {
       const line = input.slice(0, end);
       input = input.slice(end + 2);
       if (data) {
-        if (line === ".") { data = false; deliveries++; deliveredMessages.push(currentMessage); socket.write("250 queued\r\n"); }
+        if (line === ".") {
+          data = false;
+          if (rejectNextDelivery) { rejectNextDelivery = false; socket.write("451 retry later\r\n"); }
+          else { deliveries++; deliveredMessages.push(currentMessage); socket.write("250 queued\r\n"); }
+        }
         else { deliveredMessage += `${line}\r\n`; currentMessage += `${line}\r\n`; }
       } else if (line.startsWith("EHLO")) socket.write("250-localhost\r\n250 AUTH PLAIN\r\n");
       else if (line.startsWith("AUTH")) socket.write("235 authenticated\r\n");
@@ -69,7 +76,7 @@ try {
   }
   const purchase = { ...ticket(), event: "festivalsimbiosis", token: newTicketToken() };
   await reserveTicket(purchase, 200);
-  const paidSession = { id: "cs_test_paid", mode: "payment", payment_status: "paid", currency: "mxn", amount_total: 17500, payment_intent: "pi_paid", metadata: { ticket_id: purchase.id, event_id: purchase.event } };
+  const paidSession = { id: "cs_test_paid", status: "complete", mode: "payment", payment_status: "paid", currency: "mxn", amount_total: 17500, payment_intent: "pi_paid", metadata: { ticket_id: purchase.id, event_id: purchase.event } };
   assert.equal((await deliver("checkout.session.completed", paidSession)).status, 200);
   assert.equal((await deliver("checkout.session.async_payment_succeeded", paidSession)).status, 200);
   assert.equal(deliveries, 1, "paid webhook retries send one QR email with the same entitlement");
@@ -110,21 +117,57 @@ try {
   assert.equal((await deliver("checkout.session.completed", { ...paidSession, id: "cs_refunded_first", payment_intent: "pi_refunded_first", metadata: { ticket_id: reversed.id, event_id: reversed.event } })).status, 200);
   assert.equal(deliveries, 2, "out-of-order refund must prevent QR issuance");
   process.env.TICKETS_STAFF_SECRET = "a".repeat(32);
+  const pending = { ...ticket(), event: "festivalsimbiosis", token: undefined };
+  await reserveTicket(pending, 200);
+  const pendingSession = { ...paidSession, id: "cs_pending", payment_intent: "pi_pending", metadata: { ticket_id: pending.id, event_id: pending.event } };
+  await deliver("checkout.session.completed", { ...pendingSession, payment_status: "unpaid" });
+  await deliver("checkout.session.completed", { ...pendingSession, status: "open" });
+  assert.equal(await withTicketStore((state) => state.tickets.find((item) => item.id === pending.id)?.token), undefined, "no token may be issued for unpaid or incomplete checkout");
+  assert.equal(deliveries, 2, "unpaid/incomplete checkout must send no QR email");
+  await deliver("checkout.session.async_payment_succeeded", pendingSession);
+  const issuedToken = await withTicketStore((state) => state.tickets.find((item) => item.id === pending.id)?.token);
+  assert(issuedToken && /^[a-f0-9]{64}$/.test(issuedToken), "QR token is created only after confirmed completed payment");
+  assert.equal(deliveries, 3);
+  const unauthorizedDemo = await sendDemo(new Request("http://localhost/api/posadademo", { method: "POST", body: JSON.stringify({ name: "Demo guest", email: "demo@example.com" }) }));
+  assert.equal(unauthorizedDemo.status, 401);
+  const demoHeaders = { "Content-Type": "application/json", authorization: `Bearer ${process.env.TICKETS_STAFF_SECRET}` };
+  const demoResponse = await sendDemo(new Request("http://localhost/api/posadademo", { method: "POST", headers: demoHeaders, body: JSON.stringify({ name: "Demo guest", email: "demo@example.com" }) }));
+  assert.equal(demoResponse.status, 200);
+  const demo = await demoResponse.json();
+  const demoToken = new URL(demo.url).pathname.split("/").pop()!;
+  assert.equal(decodeEmailQr(deliveredMessages[3]), demo.url);
+  assert.match(deliveredMessages[3], /\[DEMO\]/);
+  assert.equal(await redeemTicket(demoToken, "posadacasaluma"), null, "demo QR cannot admit at the real event");
+  function demoScan(token: string) { return redeemDemo(new Request("http://localhost/api/posadademo/redeem", { method: "POST", headers: demoHeaders, body: JSON.stringify({ token }) })); }
+  assert.equal((await demoScan(issuedToken)).status, 409, "paid real ticket cannot be consumed in demo scanner");
+  assert.equal((await demoScan(demoToken)).status, 200);
+  assert.equal((await demoScan(demoToken)).status, 409, "demo scans are also single-use");
+  const retryPurchase = { ...ticket(), event: "festivalsimbiosis", token: undefined };
+  await reserveTicket(retryPurchase, 200);
+  const retrySession = { ...paidSession, id: "cs_retry", payment_intent: "pi_retry", metadata: { ticket_id: retryPurchase.id, event_id: retryPurchase.event } };
+  rejectNextDelivery = true;
+  assert.equal((await deliver("checkout.session.completed", retrySession)).status, 500, "SMTP failures must ask Stripe to retry");
+  const retryToken = await withTicketStore((state) => state.tickets.find((item) => item.id === retryPurchase.id)?.token);
+  assert(retryToken, "paid entitlement must persist even when email delivery fails");
+  assert.equal((await deliver("checkout.session.completed", retrySession)).status, 200);
+  assert.equal(decodeEmailQr(deliveredMessages.at(-1)!), `https://axis.show/tickets/${retryToken}`, "email retry must reuse the original paid QR");
   assert.equal(staffAuthorized(new Request("http://localhost", { headers: { authorization: `Bearer ${"é".repeat(32)}` } })), false, "Unicode credential mismatch must not throw");
   const results = await Promise.all(Array.from({ length: 25 }, () => reserveTicket(ticket(), 20)));
   assert.equal(results.filter(Boolean).length, 20, "concurrent purchases must never exceed capacity");
   const token = await withTicketStore((state) => { const item = state.tickets.find((ticket) => ticket.event === "posadacasaluma")!; item.status = "paid"; return item.token; });
+  assert(token);
   assert.equal(await redeemTicket(token, "festivalsimbiosis"), null, "wrong event must not consume ticket");
   const scans = await Promise.all(Array.from({ length: 10 }, () => redeemTicket(token, "posadacasaluma")));
   assert.equal(scans.filter(Boolean).length, 1, "concurrent scans must admit exactly once");
   await withTicketStore((state) => { state.tickets.find((ticket) => ticket.event === "posadacasaluma" && !ticket.usedAt)!.status = "expired"; });
   assert.equal(await reserveTicket(ticket(), 20), true, "expired reservation must release inventory");
   const revoked = await withTicketStore((state) => { const item = state.tickets.find((ticket) => ticket.event === "posadacasaluma" && ticket.status === "reserved")!; item.status = "revoked"; return item.token; });
+  assert(revoked);
   assert.equal(await redeemTicket(revoked, "posadacasaluma"), null, "refunded ticket must not admit");
   await assert.rejects(withTicketStore((state) => { state.tickets.length = 0; throw new Error("failed operation"); }));
   const saved = JSON.parse(await readFile(path.join(directory, "tickets.json"), "utf8"));
-  assert.equal(saved.tickets.length, 24, "failed operations must leave persisted JSON intact");
-  console.log("Passed: signed payment → QR email, duplicate fulfillment, refunds in either order, forged webhooks, unpaid gating, concurrent capacity, single-use scans, wrong event, expiry, rollback, staff authentication.");
+  assert.equal(saved.tickets.length, 26, "failed operations must leave persisted JSON intact");
+  console.log("Passed: payment-only QR minting, isolated admin demo email/scans, SMTP retry with stable QR, unique buyer emails, refunds, concurrent inventory and single-use admission.");
 } finally {
   await new Promise<void>((resolve) => smtp.close(() => resolve()));
   await rm(directory, { recursive: true, force: true });

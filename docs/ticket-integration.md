@@ -1,5 +1,11 @@
 # Ticket integration
 
+## Payment-only issuance and admin demo
+
+Live checkout creates a reservation without a QR token. Only a verified Stripe webhook with `payment_status: paid`, `status: complete`, a PaymentIntent, and matching reservation/event/currency/total can mint the token and send the real ticket. Unpaid, incomplete, failed and expired payments do not issue access.
+
+Open `/posadademo`, enter the existing `TICKETS_STAFF_SECRET`, and enter the client's name and email to send a demonstration through Brevo. The email and ticket page explicitly say DEMO, no charge, and no real event admission. Scan that email QR using the demo scanner on the same page. Demo QRs are single-use and stored under `TICKETS_DATA_DIR/demo/tickets.json`; they never consume event capacity or enter the live store. Real scanners reject demo QRs, and the demo scanner rejects real tickets. Demo sends are limited to ten per ten minutes. The demo requires Brevo and persistent JSON storage, but no Stripe payment or Stripe key.
+
 Posada Casa Luma: MXN 200 admission + 25 AXIS fee = 225. Festival Simbiosis: MXN 150 + 25 = 175. Each event has 200 tickets. Stripe Tax is disabled per merchant instruction. The fee is an item on the AXIS charge; this does not automatically split proceeds or pay the venue.
 
 ## Configuration

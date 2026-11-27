@@ -5,15 +5,15 @@ import { setTimeout as delay } from "node:timers/promises";
 
 export type StoredTicket = {
   id: string; event: string; email: string; name: string; phone: string;
-  token: string; sessionId?: string; paymentIntent?: string;
-  status: "reserved" | "paid" | "expired" | "revoked";
+  token?: string; sessionId?: string; paymentIntent?: string;
+  status: "reserved" | "paid" | "expired" | "revoked" | "demo";
   usedAt?: string; emailedAt?: string; createdAt: string;
 };
 export type TicketState = { version: 1; tickets: StoredTicket[]; revokedIntents: string[] };
 
 export async function reserveTicket(ticket: StoredTicket, capacity: number) {
   return withTicketStore((state) => {
-    if (state.tickets.some((item) => item.id === ticket.id || item.token === ticket.token)) {
+    if (state.tickets.some((item) => item.id === ticket.id || (ticket.token && item.token === ticket.token))) {
       throw new Error("Duplicate ticket ID or QR token");
     }
     if (state.tickets.filter((item) => item.event === ticket.event && item.status !== "expired").length >= capacity) return false;
@@ -33,9 +33,10 @@ export async function redeemTicket(token: string, event: string) {
 
 // Every read-modify-write shares an OS-level lock. Never use a /tmp directory
 // or independent serverless disks for this store.
-export async function withTicketStore<T>(operation: (state: TicketState) => T | Promise<T>): Promise<T> {
-  const directory = process.env.TICKETS_DATA_DIR;
-  if (!directory || !path.isAbsolute(directory)) throw new Error("Set TICKETS_DATA_DIR to an absolute persistent directory");
+export async function withTicketStore<T>(operation: (state: TicketState) => T | Promise<T>, namespace: "live" | "demo" = "live"): Promise<T> {
+  const root = process.env.TICKETS_DATA_DIR;
+  if (!root || !path.isAbsolute(root)) throw new Error("Set TICKETS_DATA_DIR to an absolute persistent directory");
+  const directory = namespace === "demo" ? path.join(root, "demo") : root;
   await mkdir(directory, { recursive: true });
   const lock = path.join(directory, "tickets.lock");
   const filename = path.join(directory, "tickets.json");

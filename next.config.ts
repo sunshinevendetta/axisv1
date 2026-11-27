@@ -3,11 +3,11 @@ import path from "path";
 
 const nextConfig: NextConfig = {
   async headers() {
-    return [{ source: "/tickets/:path*", headers: [
+    return ["/tickets/:path*", "/posadademo/:path*"].map((source) => ({ source, headers: [
       { key: "Referrer-Policy", value: "no-referrer" },
       { key: "Cache-Control", value: "private, no-store, max-age=0" },
       { key: "X-Robots-Tag", value: "noindex, nofollow" },
-    ] }];
+    ] }));
   },
   eslint: { ignoreDuringBuilds: true },
   transpilePackages: ["hydra-synth", "jsmediatags"],

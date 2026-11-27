@@ -10,7 +10,7 @@ function money(amount: number) {
   return `MX$${(amount / 100).toFixed(2)}`;
 }
 
-export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: string, qr: Buffer) {
+export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: string, qr: Buffer, demo = false) {
   const event = ticketEvents[eventId];
   const name = escapeHtml(ticket.name);
   const safeUrl = escapeHtml(url);
@@ -25,7 +25,7 @@ export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: str
     ["Experiencia", event.experience],
     ["Boleto", escapeHtml(ticket.id)],
   ].map(([label, value]) => `<tr><td width="92" valign="top" style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#666;font-size:12px;">${label}</td><td valign="top" style="padding:12px 0 12px 12px;border-bottom:1px solid #e5e5e5;color:#151515;font-size:14px;line-height:1.6;overflow-wrap:anywhere;word-break:break-word;">${value}</td></tr>`).join("");
-  return {
+  const email = {
     subject: `Tu boleto y QR de acceso | ${event.name}`,
     text: `${event.name}\nPAGO CONFIRMADO · 1 BOLETO / 1 ACCESO\n\nHola ${ticket.name}, tu boleto está listo.\n\nTitular: ${ticket.name}\nEmail: ${ticket.email}\nBoleto: ${ticket.id}\nFecha: ${event.fullDate}\nHora: ${event.time} (${event.timezone})\nLugar: ${event.venue}\nDirección: ${event.address}\nLineup: ${event.lineup}\nExperiencia: ${event.experience}\n\nEntrada: ${money(event.admission)}\nComisión AXIS: ${money(event.fee)}\nTotal pagado: ${money(event.admission + event.fee)} MXN\n\nTu QR único está adjunto como axis-ticket.png. También puedes abrir tu boleto: ${url}\nMapa: ${maps}\n\nPresenta tu QR en la entrada con el brillo de pantalla alto. Es válido para un solo acceso y deja de funcionar después del primer ingreso. No compartas este boleto.\n\n¿Necesitas ayuda? Responde a este correo.\nBuilt on AXIS · https://axis.show`,
     html: `<!doctype html>
@@ -50,4 +50,12 @@ export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: str
       { filename: "axis-ticket.png", content: qr, contentType: "image/png", contentDisposition: "attachment" as const },
     ],
   };
+  if (demo) {
+    email.subject = `[DEMO] ${email.subject}`;
+    email.text = `DEMOSTRACIÓN · NO ES UN BOLETO REAL · NO SE REALIZÓ NINGÚN COBRO\n\n${email.text}`
+      .replaceAll("PAGO CONFIRMADO", "DEMO SIN PAGO").replaceAll("Total pagado:", "Precio de referencia (no cobrado):");
+    email.html = email.html.replace("<h1 style=", '<p style="margin:0 0 16px;color:#fff;font-weight:bold;">DEMO / SIN PAGO / NO VÁLIDO PARA INGRESO REAL</p><h1 style=')
+      .replaceAll("PAGO CONFIRMADO", "DEMO SIN PAGO").replaceAll("Total pagado:", "Precio de referencia (no cobrado):");
+  }
+  return email;
 }

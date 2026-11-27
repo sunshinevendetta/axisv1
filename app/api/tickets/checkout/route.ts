@@ -1,7 +1,7 @@
 import { randomBytes, randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { isTicketEvent, ticketEvents, type TicketEvent } from "@/src/lib/ticket-events";
-import { newTicketToken, ticketOrigin, ticketStripe } from "@/src/lib/tickets";
+import { ticketOrigin, ticketStripe } from "@/src/lib/tickets";
 
 import { reserveTicket, withTicketStore } from "@/src/lib/ticket-store";
 
@@ -14,7 +14,7 @@ export async function POST(request: Request) {
     if (!process.env.STRIPE_WEBHOOK_SECRET || !process.env.BREVO_SMTP_PASS) throw new Error("Ticket delivery is not configured");
     const stripe = ticketStripe();
     const id = randomUUID();
-    const reserved = await reserveTicket({ id, event: body.event, email: body.email.trim().toLowerCase(), name: body.name.trim(), phone: body.phone.trim(), token: newTicketToken(), status: "reserved", createdAt: new Date().toISOString() }, ticketEvents[eventId].capacity);
+    const reserved = await reserveTicket({ id, event: body.event, email: body.email.trim().toLowerCase(), name: body.name.trim(), phone: body.phone.trim(), status: "reserved", createdAt: new Date().toISOString() }, ticketEvents[eventId].capacity);
     if (!reserved) return NextResponse.json({ error: "Tickets are sold out or temporarily reserved. Please try again later." }, { status: 409 });
     const event = ticketEvents[eventId];
     // Never release a reservation after an ambiguous Stripe/network failure.
