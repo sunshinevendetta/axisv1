@@ -2,8 +2,13 @@ import type { NextConfig } from "next";
 import path from "path";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/api/stripe/webhook": ["./public/logow.png"],
+    "/api/tickets/admin": ["./public/logow.png"],
+    "/api/posadademo": ["./public/logow.png"],
+  },
   async headers() {
-    return ["/tickets/:path*", "/posadademo/:path*"].map((source) => ({ source, headers: [
+    return ["/tickets/:path*", "/posadademo/:path*", "/api/tickets/:path*", "/api/posadademo/:path*"].map((source) => ({ source, headers: [
       { key: "Referrer-Policy", value: "no-referrer" },
       { key: "Cache-Control", value: "private, no-store, max-age=0" },
       { key: "X-Robots-Tag", value: "noindex, nofollow" },

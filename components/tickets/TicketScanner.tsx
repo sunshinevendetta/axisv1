@@ -54,11 +54,12 @@ export default function TicketScanner({ event, demo = false, staffKey }: { event
       if (token.startsWith("https://") || token.startsWith("http://")) {
         const url = new URL(token);
         const pattern = demo ? /^\/posadademo\/ticket\/[a-f0-9]{64}$/ : /^\/tickets\/[a-f0-9]{64}$/;
-        if (url.origin !== window.location.origin || !pattern.test(url.pathname)) throw new Error("This QR is not valid for this scanner.");
+        const trustedOrigin = url.origin === window.location.origin || (url.protocol === "https:" && !url.port && ["axis.show", "www.axis.show"].includes(url.hostname));
+        if (!trustedOrigin || !pattern.test(url.pathname)) throw new Error("This QR is not valid for this scanner.");
         token = url.pathname.split("/").pop() || "";
       }
       const response = await fetch(demo ? "/api/posadademo/redeem" : "/api/tickets/redeem", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${staffKey ?? secret}` }, body: JSON.stringify({ event, token }) });
-      const data = await response.json();
+      const data = await response.json().catch(() => ({ error: "Ticket service unavailable. Please retry validation." }));
       if (!response.ok) throw new Error(data.error || "Admission failed");
       setMessage(`${demo ? "DEMO SCAN OK" : "ADMITTED"} · ${data.name}`);
       setCode("");

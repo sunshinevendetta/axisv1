@@ -14,6 +14,15 @@ import { ticketEmail } from "../src/lib/ticket-email";
 import { POST as sendDemo } from "../app/api/posadademo/route";
 import { POST as redeemDemo } from "../app/api/posadademo/redeem/route";
 import { createAdmissionCheckout, createDirectCheckout, ticketCatalog } from "../src/lib/ticket-checkout";
+import { ticketPaymentLinkIds } from "../src/lib/ticket-events";
+import { GET as checkoutRedirect, POST as checkoutLink } from "../app/api/tickets/checkout/route";
+import { GET as orderStatus } from "../app/api/tickets/order/route";
+
+// This script is entirely local: never use connected production storage.
+delete process.env.BLOB_STORE_ID;
+delete process.env.BLOB_READ_WRITE_TOKEN;
+delete process.env.VERCEL;
+delete process.env.VERCEL_ENV;
 
 const directory = await mkdtemp(path.join(tmpdir(), "axis-tickets-test-"));
 process.env.TICKETS_DATA_DIR = directory;
@@ -222,7 +231,38 @@ try {
   await withTicketStore((state) => { for (let index = 0; index < 2; index++) state.tickets.push({ ...ticket(), id: index === 0 ? expiringId : `${expiringId}-${index}`, orderId: expiringId }); });
   await deliver("checkout.session.expired", { id: "cs_expired_group", metadata: { ticket_id: expiringId } });
   assert(await withTicketStore((state) => state.tickets.filter((item) => item.orderId === expiringId).every((item) => item.status === "expired")));
-  console.log("Passed: payment-only QR minting, isolated admin demo email/scans, SMTP retry with stable QR, unique buyer emails, refunds, concurrent inventory and single-use admission.");
+  for (const event of ["posadacasaluma", "festivalsimbiosis"]) {
+    assert.equal((await checkoutRedirect(new Request(`https://axis.show/api/tickets/checkout?event=${event}`))).status, 303);
+    assert.equal((await checkoutLink(new Request("https://axis.show/api/tickets/checkout", { method: "POST", body: JSON.stringify({ event }) }))).status, 200, "opening Stripe does not require a local attendee form");
+  }
+  const linkSession = { ...paidSession, id: `cs_live_${"a".repeat(40)}`, payment_intent: "pi_payment_link", amount_total: 52500,
+    amount_subtotal: 52500, payment_link: ticketPaymentLinkIds.festivalsimbiosis,
+    customer_details: { name: null, individual_name: "Payment Link Buyer", email: "link@example.com", phone: null },
+    total_details: { amount_discount: 0, amount_tax: 0, amount_shipping: 0 },
+    metadata: { event_id: "festivalsimbiosis", source: "axis_event_page" } };
+  const beforeLink = deliveries;
+  delete process.env.STRIPE_SECRET_KEY;
+  assert.equal((await deliver("checkout.session.completed", { ...linkSession, amount_total: 52501 })).status, 500, "incorrect totals cannot mint tickets");
+  await Promise.all([deliver("checkout.session.completed", linkSession), deliver("checkout.session.async_payment_succeeded", linkSession)]);
+  assert.equal((await deliver("checkout.session.completed", linkSession)).status, 200);
+  assert.equal(deliveries, beforeLink + 3, "concurrent webhook retries deliver exactly three tickets without requiring an API key");
+  const linkTickets = await withTicketStore((state) => state.tickets.filter((item) => item.sessionId === linkSession.id));
+  assert.equal(linkTickets.length, 3);
+  assert.equal(new Set(linkTickets.map((item) => item.token)).size, 3);
+  assert(linkTickets.every((item) => item.name === "Payment Link Buyer" && item.email === "link@example.com" && item.emailedAt));
+  const response = await orderStatus(new Request(`https://axis.show/api/tickets/order?session_id=${linkSession.id}`));
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).tickets.length, 3, "confirmation returns only webhook-verified admissions");
+  assert.equal((await orderStatus(new Request(`https://axis.show/api/tickets/order?session_id=cs_live_${"b".repeat(40)}`))).status, 202);
+  await deliver("charge.refunded", { payment_intent: "pi_payment_link" });
+  assert.equal((await (await orderStatus(new Request(`https://axis.show/api/tickets/order?session_id=${linkSession.id}`))).json()).status, "revoked");
+  assert.equal(await redeemTicket(linkTickets[0].token!, "festivalsimbiosis"), null);
+  const refundedLinkSession = { ...linkSession, id: `cs_live_${"c".repeat(40)}`, payment_intent: "pi_link_reversed" };
+  await deliver("charge.refunded", { payment_intent: "pi_link_reversed" });
+  const beforeReversedLink = deliveries;
+  assert.equal((await deliver("checkout.session.completed", refundedLinkSession)).status, 200);
+  assert.equal(deliveries, beforeReversedLink, "out-of-order refunds suppress Payment Link ticket emails");
+  console.log("Passed: payment-only QR minting, Payment Link fulfillment, concurrent idempotency, buyer confirmation, SMTP retry, refunds, isolated demos and single-use admission.");
 } finally {
   await new Promise<void>((resolve) => smtp.close(() => resolve()));
   await rm(directory, { recursive: true, force: true });

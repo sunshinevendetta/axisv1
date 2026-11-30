@@ -18,6 +18,15 @@ export const ticketEvents = {
 } as const;
 
 export type TicketEvent = keyof typeof ticketEvents;
+export const ticketPaymentLinks: Record<TicketEvent, string> = {
+  posadacasaluma: "https://buy.stripe.com/dRm4grgVE56l76HaKw83C00",
+  festivalsimbiosis: "https://buy.stripe.com/9B600beNw0Q52Qrf0M83C01",
+};
+export const ticketPaymentLinkIds: Record<TicketEvent, string> = {
+  posadacasaluma: "plink_1UhXyj1hsgx8g6DfJsDPIZ6u",
+  festivalsimbiosis: "plink_1UhXys1hsgx8g6DfX7oyK5SR",
+};
+
 export function isTicketEvent(value: unknown): value is TicketEvent {
   return typeof value === "string" && Object.hasOwn(ticketEvents, value);
 }

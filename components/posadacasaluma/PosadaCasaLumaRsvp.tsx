@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiArrowRight, FiMail } from "react-icons/fi";
 import ModelViewer from "@/components/arapp/ModelViewer";
+import { ticketPaymentLinks } from "@/src/lib/ticket-events";
 
 const ACCENT = "#d6b65f";
 
@@ -71,7 +72,7 @@ export default function PosadaCasaLumaRsvp() {
             className="rounded-full border px-3 py-1 text-[9px] uppercase tracking-[0.3em] backdrop-blur"
             style={{ borderColor: `${ACCENT}55`, color: ACCENT }}
           >
-            Tickets / QR access
+            Tickets
           </span>
         </header>
 
@@ -185,10 +186,10 @@ export default function PosadaCasaLumaRsvp() {
             </div>
 
             <p className="mt-6 text-xs leading-5 text-white/60">
-              MX$225 per ticket, including the MX$25 AXIS fee. Choose your ticket quantity and enter your details securely on Stripe. Each ticket has its own entry QR, delivered by email after payment.
+              MX$225 per ticket, including the MX$25 AXIS fee. Choose your ticket quantity and pay securely on Stripe. Each ticket has its own entry QR, available after payment confirmation and sent by email.
             </p>
             <a
-              href="/api/tickets/checkout?event=posadacasaluma"
+              href={ticketPaymentLinks.posadacasaluma}
               className="group mt-6 inline-flex h-[52px] w-full items-center justify-center gap-2 rounded-full px-5 font-bingo text-base uppercase tracking-[0.2em] text-black transition hover:brightness-110"
               style={{ background: ACCENT, boxShadow: `0 0 30px ${ACCENT}66` }}
             >
