@@ -25,31 +25,45 @@ export function staffAuthorized(request: Request) {
 }
 export async function fulfillTicket(session: Stripe.Checkout.Session) {
   if (session.payment_status !== "paid" || session.status !== "complete") return;
-  // Persist the paid entitlement and token before delivery, so webhook retries
-  // always send the same QR even if SMTP or a later JSON write fails.
-  await withTicketStore((state) => {
-    const ticket = state.tickets.find((item) => item.id === session.metadata?.ticket_id);
-    if (!ticket) throw new Error("Unknown ticket reservation");
-    if (!isTicketEvent(ticket.event)) throw new Error("Unknown ticket event");
-    const event = ticketEvents[ticket.event];
-    if (!event || session.metadata?.event_id !== ticket.event || session.currency !== "mxn" || session.amount_total !== event.admission + event.fee || session.mode !== "payment" || (ticket.sessionId && ticket.sessionId !== session.id)) throw new Error("Payment does not match reservation");
+  const ids = await withTicketStore((state) => {
+    const first = state.tickets.find((item) => item.id === session.metadata?.ticket_id);
+    if (!first || !isTicketEvent(first.event)) throw new Error("Unknown ticket reservation");
+    const event = ticketEvents[first.event];
+    const unit = event.admission + event.fee;
+    const maximum = session.metadata?.ticket_quantity_max;
+    const quantity = maximum ? (session.amount_total ?? 0) / unit : 1;
+    const tickets = first.orderId ? state.tickets.filter((item) => item.orderId === first.orderId) : [first];
+    if (session.metadata?.event_id !== first.event || session.currency !== "mxn" || session.mode !== "payment" ||
+        !Number.isInteger(quantity) || quantity < 1 || quantity > tickets.length ||
+        (maximum && Number(maximum) !== tickets.length) || session.amount_total !== unit * quantity ||
+        tickets.some((ticket) => ticket.sessionId && ticket.sessionId !== session.id)) throw new Error("Payment does not match reservation");
     const intent = typeof session.payment_intent === "string" ? session.payment_intent : session.payment_intent?.id;
     if (!intent) throw new Error("Completed payment intent required");
-    if (ticket.status === "revoked" || (intent && state.revokedIntents.includes(intent))) {
-      ticket.status = "revoked";
-      return;
+    const email = session.customer_details?.email || session.customer_email;
+    if (maximum && !email) throw new Error("Customer email required");
+    const paidIds: string[] = [];
+    for (const [index, ticket] of tickets.entries()) {
+      if (ticket.status === "revoked" || state.revokedIntents.includes(intent)) { ticket.status = "revoked"; continue; }
+      if (index >= quantity) { ticket.status = "expired"; continue; }
+      if (ticket.status === "expired") throw new Error("Reservation expired");
+      if (maximum) {
+        ticket.email = email!;
+        ticket.name = session.customer_details?.name || "Guest";
+        ticket.phone = session.customer_details?.phone || "";
+      }
+      ticket.status = "paid";
+      ticket.sessionId = session.id;
+      ticket.paymentIntent = intent;
+      if (!ticket.token) {
+        do { ticket.token = newTicketToken(); }
+        while (state.tickets.some((item) => item.id !== ticket.id && item.token === ticket.token));
+      }
+      paidIds.push(ticket.id);
     }
-    if (ticket.status === "expired") throw new Error("Reservation expired");
-    ticket.status = "paid";
-    ticket.sessionId = session.id;
-    ticket.paymentIntent = intent;
-    if (!ticket.token) {
-      do { ticket.token = newTicketToken(); }
-      while (state.tickets.some((item) => item.id !== ticket.id && item.token === ticket.token));
-    }
+    return paidIds;
   });
-  await withTicketStore(async (state) => {
-    const ticket = state.tickets.find((item) => item.id === session.metadata?.ticket_id);
+  for (const id of ids) await withTicketStore(async (state) => {
+    const ticket = state.tickets.find((item) => item.id === id);
     if (!ticket || ticket.status !== "paid" || ticket.sessionId !== session.id || ticket.emailedAt) return;
     if (!isTicketEvent(ticket.event) || !ticket.token) throw new Error("Invalid paid ticket");
     const url = `${ticketOrigin()}/tickets/${ticket.token}`;

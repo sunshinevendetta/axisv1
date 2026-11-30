@@ -18,15 +18,17 @@ Reusable products/prices exist in AXIS live account `acct_1UYXGs1hsgx8g6Df`:
 | Simbiosis admission | `axis_festival_simbiosis_2026_admission` | `price_1UgXw01hsgx8g6Dfu138Bbgp` | MX$150 |
 | Mandatory AXIS fee | `axis_mandatory_ticket_fee_mxn_25` | `price_1UgXw51hsgx8g6DfeeFV2Wnk` | MX$25 |
 
-The server constructs two required Checkout line items: one admission and one fee. Both quantities are fixed at one with `adjustable_quantity.enabled: false`. There are no optional items, discounts, or promotion codes. Customer-supplied prices, quantities, totals, and fee-removal flags are ignored. Adaptive Pricing is disabled to preserve the confirmed MXN totals. Fee enforcement happens in AXIS checkout, not through a global Stripe product restriction; do not create admission-only Payment Links. Inventory remains enforced by JSON reservations, and QR issuance rejects any payment missing the full admission-plus-fee total.
+The event pages have a single Buy tickets link to `GET /api/tickets/checkout?event=...`, with no attendee form. Stripe collects buyer details and allows 1?10 tickets, limited by remaining inventory. Each ticket is one combined line item: MX$225 for Posada or MX$175 for Simbiosis, including the mandatory MX$25 AXIS fee. Combining admission and fee keeps them together when the buyer changes quantity. Prices come from the server event configuration; discounts, promotion codes, Adaptive Pricing and Stripe Tax are disabled.
 
-Defaults use the live price IDs above. For a separate Stripe sandbox, provision equivalent sandbox prices and set all three server-only overrides: `STRIPE_POSADA_ADMISSION_PRICE_ID`, `STRIPE_SIMBIOSIS_ADMISSION_PRICE_ID`, and `STRIPE_AXIS_TICKET_FEE_PRICE_ID`. Keep amounts MXN 20000, 15000, and 2500 minor units respectively. Stripe prices are immutable; changing a ticket price requires creating a new price and updating application amounts, validation and catalog configuration together.
+The server reserves the maximum selectable quantity for 30 minutes to prevent overselling. After verified payment, it issues one distinct QR and email for every purchased ticket and releases the unused allocations. Expiration or asynchronous failure releases the whole reserved group. Refunds and disputes revoke every ticket in the order. Webhook retries reuse each ticket's token and skip already delivered emails.
+
+The previous POST checkout remains compatible with existing single-ticket requests and uses the catalog prices above. Its server-only overrides are `STRIPE_POSADA_ADMISSION_PRICE_ID`, `STRIPE_SIMBIOSIS_ADMISSION_PRICE_ID`, and `STRIPE_AXIS_TICKET_FEE_PRICE_ID`. Direct checkout uses inline prices from `ticketEvents` and works with the selected Stripe environment without catalog overrides.
 
 ## Configuration
 
 Configure server-only environment variables in local development and hosting:
 
-- `STRIPE_SECRET_KEY`: restricted Stripe API key with Checkout Sessions write permission and access to the referenced catalog prices. Checkout reuses existing products/prices instead of creating inline products per purchase.
+- `STRIPE_SECRET_KEY`: restricted Stripe API key with Checkout Sessions write permission and access to the referenced catalog prices. Direct checkout creates inline combined ticket prices; the legacy POST uses the referenced catalog prices.
 - `STRIPE_WEBHOOK_SECRET`: signing secret for this environment's webhook endpoint.
 - `TICKETS_DATA_DIR`: absolute path to a persistent writable directory for `tickets.json` (e.g. `Z:/spectra/episode/AXIS/data/tickets`).
 - `TICKETS_BASE_URL`: public origin, e.g. `https://axis.show` (localhost allowed in development).

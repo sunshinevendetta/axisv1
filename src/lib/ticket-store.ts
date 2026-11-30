@@ -5,7 +5,7 @@ import { setTimeout as delay } from "node:timers/promises";
 
 export type StoredTicket = {
   id: string; event: string; email: string; name: string; phone: string;
-  token?: string; sessionId?: string; paymentIntent?: string;
+  token?: string; sessionId?: string; paymentIntent?: string; orderId?: string;
   status: "reserved" | "paid" | "expired" | "revoked" | "demo";
   usedAt?: string; emailedAt?: string; createdAt: string;
 };

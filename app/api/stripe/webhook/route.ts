@@ -17,7 +17,7 @@ export async function POST(request: Request) {
       if (session.metadata?.ticket_id) await fulfillTicket(session);
     } else if (event.type === "checkout.session.expired" || event.type === "checkout.session.async_payment_failed") {
       const session = event.data.object;
-      await withTicketStore((state) => { const ticket = state.tickets.find((item) => item.id === session.metadata?.ticket_id); if (ticket?.status === "reserved" && (!ticket.sessionId || ticket.sessionId === session.id)) ticket.status = "expired"; });
+      await withTicketStore((state) => { for (const ticket of state.tickets) if ((ticket.id === session.metadata?.ticket_id || ticket.orderId === session.metadata?.ticket_id) && ticket.status === "reserved" && (!ticket.sessionId || ticket.sessionId === session.id)) ticket.status = "expired"; });
     } else if (event.type === "charge.refunded" || event.type === "charge.dispute.created") {
       const object = event.data.object;
       const intent = typeof object.payment_intent === "string" ? object.payment_intent : object.payment_intent?.id;

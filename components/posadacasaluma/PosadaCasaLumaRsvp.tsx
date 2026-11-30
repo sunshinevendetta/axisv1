@@ -1,13 +1,9 @@
 "use client";
 
-import type { FormEvent } from "react";
-import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FiArrowRight, FiLoader, FiMail, FiPhone, FiUser } from "react-icons/fi";
+import { FiArrowRight, FiMail } from "react-icons/fi";
 import ModelViewer from "@/components/arapp/ModelViewer";
-
-type SubmitState = "idle" | "submitting" | "error";
 
 const ACCENT = "#d6b65f";
 
@@ -19,53 +15,6 @@ const TICKER = [
 ];
 
 export default function PosadaCasaLumaRsvp() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [status, setStatus] = useState<SubmitState>("idle");
-  const [message, setMessage] = useState("");
-
-  const canSubmit = useMemo(
-    () =>
-      name.trim().length > 1 &&
-      email.trim().includes("@") &&
-      phone.trim().length > 6 &&
-      status !== "submitting",
-    [email, name, phone, status],
-  );
-
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    if (!canSubmit) return;
-
-    setStatus("submitting");
-    setMessage("");
-
-    try {
-      const response = await fetch("/api/tickets/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          event: "posadacasaluma",
-          name: name.trim(),
-          email: email.trim(),
-          phone: phone.trim(),
-        }),
-      });
-
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        throw new Error(data?.error || "Could not start checkout.");
-      }
-
-      if (typeof data.url !== "string" || new URL(data.url).hostname !== "checkout.stripe.com") throw new Error("Invalid checkout URL");
-      window.location.assign(data.url);
-    } catch (error) {
-      setStatus("error");
-      setMessage(error instanceof Error ? error.message : "Could not start checkout.");
-    }
-  }
-
   return (
     <main className="relative isolate min-h-screen w-full overflow-hidden bg-black text-white">
       <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
@@ -224,7 +173,7 @@ export default function PosadaCasaLumaRsvp() {
                   Tickets
                 </p>
                 <h2 className="mt-1 font-bingo text-2xl uppercase leading-tight text-white">
-                  Get your ticket
+                  Get your tickets
                 </h2>
               </div>
               <span
@@ -235,101 +184,17 @@ export default function PosadaCasaLumaRsvp() {
               </span>
             </div>
 
-              <form className="mt-6 space-y-5" onSubmit={handleSubmit}>
-                <label className="block">
-                  <span className="mb-2 block text-[10px] uppercase tracking-[0.28em] text-white/50">
-                    Name
-                  </span>
-                  <div className="group relative">
-                    <FiUser
-                      aria-hidden
-                      className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-white/34"
-                      style={{ color: ACCENT }}
-                    />
-                    <input
-                      autoComplete="name"
-                      required
-                      value={name}
-                      onChange={(event) => setName(event.target.value)}
-                      placeholder="Your name"
-                      className="cm-input h-[50px] w-full rounded-none border border-white/12 bg-black/55 px-11 py-3 text-sm text-white outline-none transition placeholder:text-white/28"
-                    />
-                  </div>
-                </label>
-
-                <label className="block">
-                  <span className="mb-2 block text-[10px] uppercase tracking-[0.28em] text-white/50">
-                    Mail
-                  </span>
-                  <div className="group relative">
-                    <FiMail
-                      aria-hidden
-                      className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-white/34"
-                      style={{ color: ACCENT }}
-                    />
-                    <input
-                      type="email"
-                      autoComplete="email"
-                      required
-                      value={email}
-                      onChange={(event) => setEmail(event.target.value)}
-                      placeholder="you@example.com"
-                      className="cm-input h-[50px] w-full rounded-none border border-white/12 bg-black/55 px-11 py-3 text-sm text-white outline-none transition placeholder:text-white/28"
-                    />
-                  </div>
-                </label>
-
-                <label className="block">
-                  <span className="mb-2 block text-[10px] uppercase tracking-[0.28em] text-white/50">
-                    Phone
-                  </span>
-                  <div className="group relative">
-                    <FiPhone
-                      aria-hidden
-                      className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-white/34"
-                      style={{ color: ACCENT }}
-                    />
-                    <input
-                      type="tel"
-                      autoComplete="tel"
-                      required
-                      value={phone}
-                      onChange={(event) => setPhone(event.target.value)}
-                      placeholder="+52 55 0000 0000"
-                      className="cm-input h-[50px] w-full rounded-none border border-white/12 bg-black/55 px-11 py-3 text-sm text-white outline-none transition placeholder:text-white/28"
-                    />
-                  </div>
-                </label>
-
-                <p className="text-xs leading-5 text-white/42">
-                  MX$200 admission + MX$25 AXIS fee = MX$225. One ticket per purchase. Your unique entry QR is emailed after payment confirmation.
-                </p>
-
-                {status === "error" ? (
-                  <div className="border border-white/16 bg-white/[0.04] px-4 py-3 text-sm text-white/76">
-                    {message}
-                  </div>
-                ) : null}
-
-                <button
-                  type="submit"
-                  disabled={!canSubmit}
-                  className="group inline-flex h-[52px] w-full items-center justify-center gap-2 rounded-full px-5 font-bingo text-base uppercase tracking-[0.2em] text-black transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-45"
-                  style={{ background: ACCENT, boxShadow: `0 0 30px ${ACCENT}66` }}
-                >
-                  {status === "submitting" ? (
-                    <>
-                      <FiLoader aria-hidden className="animate-spin" />
-                      Opening checkout
-                    </>
-                  ) : (
-                    <>
-                      Buy ticket
-                      <FiArrowRight aria-hidden className="transition group-hover:translate-x-0.5" />
-                    </>
-                  )}
-                </button>
-              </form>
+            <p className="mt-6 text-xs leading-5 text-white/60">
+              MX$225 per ticket, including the MX$25 AXIS fee. Choose your ticket quantity and enter your details securely on Stripe. Each ticket has its own entry QR, delivered by email after payment.
+            </p>
+            <a
+              href="/api/tickets/checkout?event=posadacasaluma"
+              className="group mt-6 inline-flex h-[52px] w-full items-center justify-center gap-2 rounded-full px-5 font-bingo text-base uppercase tracking-[0.2em] text-black transition hover:brightness-110"
+              style={{ background: ACCENT, boxShadow: `0 0 30px ${ACCENT}66` }}
+            >
+              Buy tickets
+              <FiArrowRight aria-hidden className="transition group-hover:translate-x-0.5" />
+            </a>
           </div>
         </div>
 
@@ -347,11 +212,6 @@ export default function PosadaCasaLumaRsvp() {
           to { opacity: 1; transform: translateY(0); filter: blur(0); }
         }
         .cm-rise { opacity: 0; animation: cm-rise-kf 0.9s cubic-bezier(0.16,1,0.3,1) forwards; }
-        .cm-input:focus {
-          border-color: ${ACCENT};
-          background: rgba(0,0,0,0.7);
-          box-shadow: 0 0 0 1px ${ACCENT}, 0 0 22px ${ACCENT}40;
-        }
         @media (prefers-reduced-motion: reduce) {
           .cm-marquee, .cm-rise { animation: none; }
           .cm-rise { opacity: 1; transform: none; filter: none; }

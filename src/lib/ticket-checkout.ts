@@ -1,6 +1,25 @@
 import { randomBytes } from "node:crypto";
 import type Stripe from "stripe";
-import type { TicketEvent } from "@/src/lib/ticket-events";
+import { ticketEvents, type TicketEvent } from "@/src/lib/ticket-events";
+
+export function createDirectCheckout(stripe: Stripe, event: TicketEvent, id: string, maximum: number, origin: string) {
+  const details = ticketEvents[event];
+  return stripe.checkout.sessions.create({
+    mode: "payment",
+    integration_identifier: `axis_tickets_${Array.from(randomBytes(8), (byte) => String.fromCharCode(97 + byte % 26)).join("")}`,
+    line_items: [{
+      price_data: { currency: "mxn", unit_amount: details.admission + details.fee, product_data: { name: `${details.name} — ticket`, description: "Includes MX$25 AXIS fee per ticket" } },
+      quantity: 1, adjustable_quantity: { enabled: true, minimum: 1, maximum },
+    }],
+    metadata: { ticket_id: id, event_id: event, ticket_quantity_max: String(maximum) },
+    allow_promotion_codes: false,
+    adaptive_pricing: { enabled: false },
+    automatic_tax: { enabled: false },
+    payment_intent_data: { metadata: { ticket_id: id, event_id: event } },
+    expires_at: Math.floor(Date.now() / 1000) + 1800,
+    success_url: `${origin}/tickets/confirmation`, cancel_url: `${origin}/${event}`,
+  }, { idempotencyKey: `ticket-${id}` });
+}
 
 // Reusable prices created in the AXIS live account. Sandbox deployments must
 // provide their own price IDs through the server-only overrides below.

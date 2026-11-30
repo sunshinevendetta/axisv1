@@ -13,7 +13,7 @@ import jsQR from "jsqr";
 import { ticketEmail } from "../src/lib/ticket-email";
 import { POST as sendDemo } from "../app/api/posadademo/route";
 import { POST as redeemDemo } from "../app/api/posadademo/redeem/route";
-import { createAdmissionCheckout, ticketCatalog } from "../src/lib/ticket-checkout";
+import { createAdmissionCheckout, createDirectCheckout, ticketCatalog } from "../src/lib/ticket-checkout";
 
 const directory = await mkdtemp(path.join(tmpdir(), "axis-tickets-test-"));
 process.env.TICKETS_DATA_DIR = directory;
@@ -81,6 +81,15 @@ try {
     assert.equal(request.get("allow_promotion_codes"), "false");
     assert.equal(request.get("adaptive_pricing[enabled]"), "false");
     assert(!Array.from(request.keys()).some((key) => /optional_items|discounts|price_data/.test(key)), "fee cannot become optional or be replaced with browser-supplied pricing");
+  }
+  for (const [event, total] of [["posadacasaluma", 22500], ["festivalsimbiosis", 17500]] as const) {
+    await createDirectCheckout(checkoutClient, event, randomUUID(), 10, "https://axis.show");
+    const request = requests.at(-1)!;
+    assert.equal(request.get("line_items[0][price_data][unit_amount]"), String(total), "per-ticket total includes the mandatory fee");
+    assert.equal(request.get("line_items[0][adjustable_quantity][enabled]"), "true");
+    assert.equal(request.get("line_items[0][adjustable_quantity][minimum]"), "1");
+    assert.equal(request.get("line_items[0][adjustable_quantity][maximum]"), "10");
+    assert.equal(request.get("customer_email"), null, "Stripe collects buyer details directly");
   }
   process.env.STRIPE_SECRET_KEY = "sk_test_placeholder_no_network";
   process.env.STRIPE_WEBHOOK_SECRET = "whsec_test_only";
@@ -190,6 +199,29 @@ try {
   await assert.rejects(withTicketStore((state) => { state.tickets.length = 0; throw new Error("failed operation"); }));
   const saved = JSON.parse(await readFile(path.join(directory, "tickets.json"), "utf8"));
   assert.equal(saved.tickets.length, 26, "failed operations must leave persisted JSON intact");
+  const orderId = randomUUID();
+  await withTicketStore((state) => {
+    for (let index = 0; index < 3; index++) state.tickets.push({ ...ticket(), id: index === 0 ? orderId : `${orderId}-${index}`, orderId, event: "festivalsimbiosis", token: undefined });
+  });
+  const groupSession = { ...paidSession, id: "cs_group", payment_intent: "pi_group", amount_total: 35000,
+    customer_details: { name: "Group buyer", email: "group@example.com", phone: null },
+    metadata: { ticket_id: orderId, event_id: "festivalsimbiosis", ticket_quantity_max: "3" } };
+  const beforeGroup = deliveries;
+  assert.equal((await deliver("checkout.session.completed", groupSession)).status, 200);
+  assert.equal((await deliver("checkout.session.async_payment_succeeded", groupSession)).status, 200);
+  assert.equal(deliveries, beforeGroup + 2, "two-ticket order sends exactly two emails even on retry");
+  const group = await withTicketStore((state) => state.tickets.filter((item) => item.orderId === orderId));
+  assert.equal(group.filter((item) => item.status === "paid").length, 2);
+  assert.equal(group[2].status, "expired", "unused inventory is released");
+  assert.notEqual(group[0].token, group[1].token, "each admission has its own QR");
+  assert.equal(group[0].email, "group@example.com");
+  await deliver("charge.refunded", { payment_intent: "pi_group" });
+  assert.equal(await redeemTicket(group[0].token!, "festivalsimbiosis"), null);
+  assert.equal(await redeemTicket(group[1].token!, "festivalsimbiosis"), null);
+  const expiringId = randomUUID();
+  await withTicketStore((state) => { for (let index = 0; index < 2; index++) state.tickets.push({ ...ticket(), id: index === 0 ? expiringId : `${expiringId}-${index}`, orderId: expiringId }); });
+  await deliver("checkout.session.expired", { id: "cs_expired_group", metadata: { ticket_id: expiringId } });
+  assert(await withTicketStore((state) => state.tickets.filter((item) => item.orderId === expiringId).every((item) => item.status === "expired")));
   console.log("Passed: payment-only QR minting, isolated admin demo email/scans, SMTP retry with stable QR, unique buyer emails, refunds, concurrent inventory and single-use admission.");
 } finally {
   await new Promise<void>((resolve) => smtp.close(() => resolve()));
