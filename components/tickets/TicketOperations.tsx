@@ -44,8 +44,9 @@ export default function TicketOperations() {
 
   return <main className="min-h-screen bg-black px-6 py-10 text-white"><div className="mx-auto max-w-2xl space-y-6">
     <a href="/tickets/check-in" className="text-sm underline">AXIS / Staff check-in</a>
-    <h1 className="text-3xl">Ticket delivery</h1>
-    <label className="block">Staff key<input type="password" autoComplete="off" value={secret} onChange={(event) => { setSecret(event.target.value); setData(null); }} className="mt-2 block w-full rounded border border-white/25 bg-zinc-900 p-3" /></label>
+    <h1 className="text-3xl">Ticket sales and delivery</h1>
+    <p className="text-white/65">Enter your event's staff key to see its sales, admissions and ticket emails.</p>
+    <label className="block">Event staff key<input type="password" autoComplete="off" value={secret} onChange={(event) => { setSecret(event.target.value); setData(null); setMessage(""); }} className="mt-2 block w-full rounded border border-white/25 bg-zinc-900 p-3" /></label>
     <button disabled={busy || !secret} onClick={() => void refresh()} className="rounded-full bg-white px-5 py-3 text-black disabled:opacity-40">{busy ? "Working…" : "Refresh status"}</button>
     <p role="status" aria-live="polite">{message}</p>
     {data ? <>

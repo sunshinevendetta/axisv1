@@ -18,12 +18,22 @@ export function ticketOrigin() {
   return origin.origin;
 }
 export function newTicketToken() { return randomBytes(32).toString("hex"); }
-export function ticketConfiguration() {
+const staffSecretNames: Record<TicketEvent, string> = {
+  posadacasaluma: "TICKETS_POSADA_STAFF_SECRET",
+  festivalsimbiosis: "TICKETS_SIMBIOSIS_STAFF_SECRET",
+};
+
+function eventStaffSecret(event: TicketEvent) {
+  const secret = process.env[staffSecretNames[event]];
+  return secret && /^[\x20-\x7e]{32,}$/.test(secret) ? secret : null;
+}
+
+export function ticketConfiguration(event: TicketEvent) {
   return {
     storage: ticketStorageConfigured(),
     webhook: !!process.env.STRIPE_WEBHOOK_SECRET,
     email: !!(process.env.BREVO_SMTP_USER && process.env.BREVO_SMTP_PASS),
-    staff: !!process.env.TICKETS_STAFF_SECRET && /^[\x20-\x7e]{32,}$/.test(process.env.TICKETS_STAFF_SECRET),
+    staff: !!eventStaffSecret(event),
   };
 }
 
@@ -118,10 +128,19 @@ export async function deliverTickets(ids: string[]) {
   if (failed) throw new Error("Some ticket emails need delivery retries");
 }
 
-export function staffAuthorized(request: Request) {
-  const expected = process.env.TICKETS_STAFF_SECRET;
+export function staffEvent(request: Request): TicketEvent | null {
   const actual = request.headers.get("authorization")?.replace(/^Bearer /, "");
-  return !!expected && expected.length >= 32 && !!actual && Buffer.byteLength(actual) === Buffer.byteLength(expected) && timingSafeEqual(Buffer.from(actual), Buffer.from(expected));
+  if (!actual) return null;
+  const matches = (Object.keys(staffSecretNames) as TicketEvent[]).filter((event) => {
+    const expected = eventStaffSecret(event);
+    return !!expected && Buffer.byteLength(actual) === Buffer.byteLength(expected) && timingSafeEqual(Buffer.from(actual), Buffer.from(expected));
+  });
+  // Misconfigured duplicate keys must never authorize both events.
+  return matches.length === 1 ? matches[0] : null;
+}
+
+export function staffAuthorized(request: Request, event: TicketEvent) {
+  return staffEvent(request) === event;
 }
 export async function fulfillTicket(session: Stripe.Checkout.Session) {
   if (session.payment_status !== "paid" || session.status !== "complete") return;

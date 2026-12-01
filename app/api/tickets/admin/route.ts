@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { deliverTickets, staffAuthorized, ticketConfiguration } from "@/src/lib/tickets";
+import { deliverTickets, staffEvent, ticketConfiguration } from "@/src/lib/tickets";
 import { withTicketStore } from "@/src/lib/ticket-store";
 import { ticketEvents } from "@/src/lib/ticket-events";
 
@@ -9,11 +9,12 @@ export const dynamic = "force-dynamic";
 const headers = { "Cache-Control": "private, no-store" };
 
 export async function GET(request: Request) {
-  if (!staffAuthorized(request)) return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers });
-  const configuration = ticketConfiguration();
+  const eventId = staffEvent(request);
+  if (!eventId) return NextResponse.json({ error: "Event staff key required" }, { status: 401, headers });
+  const configuration = ticketConfiguration(eventId);
   try {
     const summary = await withTicketStore((state) => ({
-      events: Object.entries(ticketEvents).map(([id, event]) => {
+      events: Object.entries(ticketEvents).filter(([id]) => id === eventId).map(([id, event]) => {
         const tickets = state.tickets.filter((ticket) => ticket.event === id && ticket.status !== "expired");
         return {
           id, name: event.name, capacity: event.capacity,
@@ -24,7 +25,7 @@ export async function GET(request: Request) {
           pendingDelivery: tickets.filter((ticket) => ticket.status === "paid" && !ticket.emailedAt).length,
         };
       }),
-      pending: state.tickets.filter((ticket) => ticket.status === "paid" && !ticket.emailedAt).slice(0, 100).map((ticket) => ({
+      pending: state.tickets.filter((ticket) => ticket.event === eventId && ticket.status === "paid" && !ticket.emailedAt).slice(0, 100).map((ticket) => ({
         id: ticket.id, event: ticket.event, sessionId: ticket.sessionId, attempts: ticket.deliveryAttempts || 0,
         error: ticket.deliveryError, inProgress: !!ticket.deliveryLease && Date.parse(ticket.deliveryLease.expiresAt) > Date.now(),
       })),
@@ -36,12 +37,13 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  if (!staffAuthorized(request)) return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers });
+  const eventId = staffEvent(request);
+  if (!eventId) return NextResponse.json({ error: "Event staff key required" }, { status: 401, headers });
   const body = await request.json().catch(() => null);
   if (!body || typeof body.ticketId !== "string" || body.ticketId.length > 250) return NextResponse.json({ error: "Ticket ID required" }, { status: 400, headers });
   try {
     const ticket = await withTicketStore((state) => {
-      const item = state.tickets.find((candidate) => candidate.id === body.ticketId && candidate.status === "paid");
+      const item = state.tickets.find((candidate) => candidate.id === body.ticketId && candidate.event === eventId && candidate.status === "paid");
       if (!item) return null;
       if (body.resend === true && item.emailedAt && Date.parse(item.emailedAt) < Date.now() - 60000 && !item.deliveryLease) delete item.emailedAt;
       return { id: item.id, emailSent: !!item.emailedAt };

@@ -7,7 +7,7 @@ import { reserveTicket, redeemTicket, withTicketStore, type StoredTicket } from 
 import Stripe from "stripe";
 import { createServer } from "node:net";
 import { POST as webhook } from "../app/api/stripe/webhook/route";
-import { newTicketToken, staffAuthorized } from "../src/lib/tickets";
+import { newTicketToken, staffAuthorized, staffEvent } from "../src/lib/tickets";
 import { PNG } from "pngjs";
 import jsQR from "jsqr";
 import { ticketEmail } from "../src/lib/ticket-email";
@@ -17,6 +17,8 @@ import { createAdmissionCheckout, createDirectCheckout, ticketCatalog } from "..
 import { ticketPaymentLinkIds } from "../src/lib/ticket-events";
 import { GET as checkoutRedirect, POST as checkoutLink } from "../app/api/tickets/checkout/route";
 import { GET as orderStatus } from "../app/api/tickets/order/route";
+import { GET as adminStatus, POST as adminDelivery } from "../app/api/tickets/admin/route";
+import { POST as scanTicket } from "../app/api/tickets/redeem/route";
 
 // This script is entirely local: never use connected production storage.
 delete process.env.BLOB_STORE_ID;
@@ -156,7 +158,9 @@ try {
   await deliver("charge.refunded", { payment_intent: "pi_refunded_first" });
   assert.equal((await deliver("checkout.session.completed", { ...paidSession, id: "cs_refunded_first", payment_intent: "pi_refunded_first", metadata: { ticket_id: reversed.id, event_id: reversed.event } })).status, 200);
   assert.equal(deliveries, 2, "out-of-order refund must prevent QR issuance");
-  process.env.TICKETS_STAFF_SECRET = "a".repeat(32);
+  process.env.TICKETS_STAFF_SECRET = "c".repeat(32);
+  process.env.TICKETS_POSADA_STAFF_SECRET = "a".repeat(32);
+  process.env.TICKETS_SIMBIOSIS_STAFF_SECRET = "b".repeat(32);
   const pending = { ...ticket(), event: "festivalsimbiosis", token: undefined };
   await reserveTicket(pending, 200);
   const pendingSession = { ...paidSession, id: "cs_pending", payment_intent: "pi_pending", metadata: { ticket_id: pending.id, event_id: pending.event } };
@@ -171,7 +175,7 @@ try {
   assert.equal(deliveries, 3);
   const unauthorizedDemo = await sendDemo(new Request("http://localhost/api/posadademo", { method: "POST", body: JSON.stringify({ name: "Demo guest", email: "demo@example.com" }) }));
   assert.equal(unauthorizedDemo.status, 401);
-  const demoHeaders = { "Content-Type": "application/json", authorization: `Bearer ${process.env.TICKETS_STAFF_SECRET}` };
+  const demoHeaders = { "Content-Type": "application/json", authorization: `Bearer ${process.env.TICKETS_POSADA_STAFF_SECRET}` };
   const demoResponse = await sendDemo(new Request("http://localhost/api/posadademo", { method: "POST", headers: demoHeaders, body: JSON.stringify({ name: "Demo guest", email: "demo@example.com" }) }));
   assert.equal(demoResponse.status, 200);
   const demo = await demoResponse.json();
@@ -192,7 +196,7 @@ try {
   assert(retryToken, "paid entitlement must persist even when email delivery fails");
   assert.equal((await deliver("checkout.session.completed", retrySession)).status, 200);
   assert.equal(decodeEmailQr(deliveredMessages.at(-1)!), `https://axis.show/tickets/${retryToken}`, "email retry must reuse the original paid QR");
-  assert.equal(staffAuthorized(new Request("http://localhost", { headers: { authorization: `Bearer ${"é".repeat(32)}` } })), false, "Unicode credential mismatch must not throw");
+  assert.equal(staffAuthorized(new Request("http://localhost", { headers: { authorization: `Bearer ${"é".repeat(32)}` } }), "posadacasaluma"), false, "Unicode credential mismatch must not throw");
   const results = await Promise.all(Array.from({ length: 25 }, () => reserveTicket(ticket(), 20)));
   assert.equal(results.filter(Boolean).length, 20, "concurrent purchases must never exceed capacity");
   const token = await withTicketStore((state) => { const item = state.tickets.find((ticket) => ticket.event === "posadacasaluma")!; item.status = "paid"; return item.token; });
@@ -262,7 +266,34 @@ try {
   const beforeReversedLink = deliveries;
   assert.equal((await deliver("checkout.session.completed", refundedLinkSession)).status, 200);
   assert.equal(deliveries, beforeReversedLink, "out-of-order refunds suppress Payment Link ticket emails");
-  console.log("Passed: payment-only QR minting, Payment Link fulfillment, concurrent idempotency, buyer confirmation, SMTP retry, refunds, isolated demos and single-use admission.");
+  const festivalHeaders = { "Content-Type": "application/json", authorization: `Bearer ${process.env.TICKETS_SIMBIOSIS_STAFF_SECRET}` };
+  const posadaRequest = new Request("https://axis.show", { headers: demoHeaders });
+  const festivalRequest = new Request("https://axis.show", { headers: festivalHeaders });
+  assert.equal(staffEvent(posadaRequest), "posadacasaluma");
+  assert.equal(staffEvent(festivalRequest), "festivalsimbiosis");
+  assert.equal(staffAuthorized(posadaRequest, "festivalsimbiosis"), false);
+  assert.equal(staffAuthorized(festivalRequest, "posadacasaluma"), false);
+  assert.equal(staffEvent(new Request("https://axis.show", { headers: { authorization: `Bearer ${process.env.TICKETS_STAFF_SECRET}` } })), null, "the retired shared key has no access");
+  const posadaDashboard = await (await adminStatus(new Request("https://axis.show/api/tickets/admin", { headers: demoHeaders }))).json();
+  assert.equal(posadaDashboard.events.length, 1);
+  assert.equal(posadaDashboard.events[0].id, "posadacasaluma");
+  assert(posadaDashboard.pending.every((item: { event: string }) => item.event === "posadacasaluma"));
+  const festivalDashboard = await (await adminStatus(new Request("https://axis.show/api/tickets/admin", { headers: festivalHeaders }))).json();
+  assert.equal(festivalDashboard.events.length, 1);
+  assert.equal(festivalDashboard.events[0].id, "festivalsimbiosis");
+  assert.equal((await adminDelivery(new Request("https://axis.show/api/tickets/admin", { method: "POST", headers: demoHeaders, body: JSON.stringify({ ticketId: pending.id, resend: true }) }))).status, 404, "Posada cannot resend a Simbiosis ticket");
+  assert.equal((await scanTicket(new Request("https://axis.show/api/tickets/redeem", { method: "POST", headers: demoHeaders, body: JSON.stringify({ event: "festivalsimbiosis", token: issuedToken }) }))).status, 401);
+  assert.equal((await scanTicket(new Request("https://axis.show/api/tickets/redeem", { method: "POST", headers: festivalHeaders, body: JSON.stringify({ event: "posadacasaluma", token: "a".repeat(64) }) }))).status, 401);
+  assert.equal((await sendDemo(new Request("https://axis.show/api/posadademo", { method: "POST", headers: festivalHeaders, body: JSON.stringify({ event: "posadacasaluma", name: "Guest", email: "demo@example.com" }) }))).status, 401);
+  const festivalDemo = await sendDemo(new Request("https://axis.show/api/posadademo", { method: "POST", headers: festivalHeaders, body: JSON.stringify({ event: "festivalsimbiosis", name: "Guest", email: "demo@example.com" }) }));
+  assert.equal(festivalDemo.status, 200);
+  const festivalDemoToken = new URL((await festivalDemo.json()).url).pathname.split("/").pop()!;
+  assert.equal((await redeemDemo(new Request("https://axis.show/api/posadademo/redeem", { method: "POST", headers: demoHeaders, body: JSON.stringify({ event: "posadacasaluma", token: festivalDemoToken }) }))).status, 409);
+  assert.equal((await redeemDemo(new Request("https://axis.show/api/posadademo/redeem", { method: "POST", headers: festivalHeaders, body: JSON.stringify({ event: "festivalsimbiosis", token: festivalDemoToken }) }))).status, 200);
+  process.env.TICKETS_SIMBIOSIS_STAFF_SECRET = process.env.TICKETS_POSADA_STAFF_SECRET;
+  assert.equal(staffEvent(posadaRequest), null, "duplicate event keys fail closed");
+  process.env.TICKETS_SIMBIOSIS_STAFF_SECRET = "b".repeat(32);
+  console.log("Passed: payment-only QR minting, Payment Link fulfillment, event-isolated staff keys, demos, concurrent idempotency, SMTP retry, refunds and single-use admission.");
 } finally {
   await new Promise<void>((resolve) => smtp.close(() => resolve()));
   await rm(directory, { recursive: true, force: true });

@@ -22,7 +22,7 @@ The following resources and settings have been created for Vercel project `axisv
 - Private Vercel Blob store `axis-tickets`, ID `store_NA37SP5MO0mWqKJo`, region `cle1`, connected to the project.
 - `BLOB_STORE_ID` and the store's server-only `BLOB_READ_WRITE_TOKEN`.
 - Production `STRIPE_WEBHOOK_SECRET`, stored as a sensitive environment variable.
-- Production `TICKETS_STAFF_SECRET`, reusing the existing local door credential, stored as sensitive.
+- Production `TICKETS_POSADA_STAFF_SECRET` and `TICKETS_SIMBIOSIS_STAFF_SECRET`: independently generated event keys, stored as sensitive variables. Local copies are in the ignored `.env` file. The old `TICKETS_STAFF_SECRET` is ignored; there is no shared master-key fallback.
 - Production `TICKETS_BASE_URL=https://www.axis.show`.
 - Existing production Brevo SMTP configuration is retained.
 - Stripe webhook `we_1UhY7j1hsgx8g6DfLnLCprEC`, URL `https://www.axis.show/api/stripe/webhook`, **staged disabled until this code is deployed**.
@@ -60,7 +60,7 @@ Stripe receives a retryable error if any ticket emails fail. A repeated webhook 
 
 Server-only mail settings: `BREVO_SMTP_HOST`, `BREVO_SMTP_PORT`, `BREVO_SMTP_USER`, `BREVO_SMTP_PASS`, `CUSTOM_FROM`, and `ADMIN_EMAIL`. Production requires TLS. The logo is explicitly included in server bundles for fulfillment, demo and staff resend routes.
 
-Open `/tickets/admin` with the staff key to inspect configured dependencies, allocations, admissions and pending emails, retry failures, or resend a specific paid ticket. Requested resends keep the original token and have a one-minute cooldown. Staff credentials stay in component memory and are never stored in browser storage. API responses containing ticket information are private and uncached.
+Open `/tickets/admin` with the appropriate event staff key to inspect configured dependencies, allocations, admissions and pending emails, retry failures, or resend a specific paid ticket. Requested resends keep the original token and have a one-minute cooldown. The dashboard automatically shows only the event authorized by the key. Cross-event sales data, pending emails, resends and scans are denied server-side. Identical keys configured for both events fail closed. Staff credentials stay in component memory and are never stored in browser storage. API responses containing ticket information are private and uncached.
 
 Any refund, including a partial refund, or a dispute revokes the entire order under the existing policy. A refund arriving before the paid event is recorded and prevents later issuance of usable access. Automatic dispute reinstatement is deliberately not performed. Do not create replacement entitlements to retry mail.
 
@@ -72,6 +72,6 @@ The configured venue capacity is 200 per event. The staff dashboard reports allo
 
 Open `/tickets/check-in` and choose the event, or open `/tickets/check-in/posadacasaluma` or `/tickets/check-in/festivalsimbiosis`. Both `axis.show` and `www.axis.show` QR URLs are accepted; arbitrary other origins and wrong-event tickets are rejected. Staff must confirm admission only when the guest enters. Viewing or downloading a QR never consumes it. Used and revoked tickets do not display a usable QR. If storage is unavailable, check-in fails closed and explicitly asks staff to retry.
 
-`/posadademo` remains staff-only. Demo messages are marked as demonstrations with no charge and no real admission, and use isolated storage and scanner routes. Sending a demo never creates a live entitlement. Demo deliveries now also persist before SMTP and run outside storage callbacks.
+`/tickets/demo/posadacasaluma` and `/tickets/demo/festivalsimbiosis` require their respective event keys. `/posadademo` remains a Posada demo shortcut. Demo send limits and QR redemption are scoped to the event. Demo messages are marked as demonstrations with no charge and no real admission, and use isolated storage and scanner routes. Sending a demo never creates a live entitlement. Demo deliveries now also persist before SMTP and run outside storage callbacks.
 
 The local regression script `npx tsx scripts/tickets-test.ts` has been extended for Payment Link purchases, concurrent duplicate webhooks, API-key-free signature verification, numbered multi-ticket delivery, confirmation lookup and refunds before issuance. It explicitly clears remote storage settings and captures mail locally. These additions are **not run** under the current no-checks instruction.
