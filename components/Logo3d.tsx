@@ -106,7 +106,7 @@ export default function Logo3D() {
             ref: (node: Element | null) => {
               modelViewerRef.current = node as ModelViewerElement | null;
             },
-            src: "/models/logo.glb",
+            src: "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc",
             "auto-rotate": true,
             "auto-rotate-delay": "0",
             "rotation-per-second": "30deg",

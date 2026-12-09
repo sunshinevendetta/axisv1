@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import ModelViewer from "@/components/arapp/ModelViewer";
+import { detectMediaKind } from "@/src/lib/media-kind";
 import { useAccount, useConnect, useDisconnect } from "wagmi";
 import { type ARAppDrop, type ARAppDropStatus } from "@/src/lib/arapp-catalog";
 
@@ -38,14 +39,6 @@ function connectorLabel(id: string, name: string) {
 type ViewMode = "image" | "model" | "video";
 
 type Props = { drop: ARAppDrop };
-
-function detectMediaKind(url: string) {
-  const normalized = url.split("?")[0].toLowerCase();
-  if (!normalized) return "none";
-  if (normalized.endsWith(".glb") || normalized.endsWith(".gltf")) return "model";
-  if (normalized.endsWith(".mp4") || normalized.endsWith(".webm") || normalized.endsWith(".mov") || normalized.endsWith(".m4v")) return "video";
-  return "other";
-}
 
 export default function ARAppProductPage({ drop }: Props) {
   const [quantity, setQuantity] = useState(1);

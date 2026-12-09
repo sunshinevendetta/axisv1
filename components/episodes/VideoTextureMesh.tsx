@@ -79,7 +79,7 @@ function disposeClonedMaterials(scene: THREE.Object3D) {
 }
 
 export function VideoTextureMesh({ asset, playing, visible, onVideoReadyChange, onVideoError }: Props) {
-  const { scene } = useGLTF(asset.modelUrl || "/assets/3d/bar.glb");
+  const { scene } = useGLTF(asset.modelUrl || "https://api.grove.storage/5904d7a68903e80d646e3908bf591c0fad0b0eeb54acd7957ad07490f0e89b05");
   const clonedScene = useMemo(() => scene.clone(true), [scene]);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const textureRef = useRef<Texture | null>(null);

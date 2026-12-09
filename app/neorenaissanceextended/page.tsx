@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://axis.show/neorenaissanceextended/og-circuit.png",
+        url: "https://api.grove.storage/4c7b75c8fe78ffb554a0adbe2d0f607b5028d91af7a6b0673aea391bbfa9c6c2",
         width: 1672,
         height: 941,
         alt: "Neo Renaissance Mexico Tech Week After Hours circuit",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["https://axis.show/neorenaissanceextended/og-circuit.png"],
+    images: ["https://api.grove.storage/4c7b75c8fe78ffb554a0adbe2d0f607b5028d91af7a6b0673aea391bbfa9c6c2"],
   },
 };
 

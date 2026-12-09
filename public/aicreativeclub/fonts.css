@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Bingo";
-  src: url("/fonts/BINGO.woff2") format("woff2");
+  src: url("https://api.grove.storage/07388d0baa70e823f853e0fafda997b6955938bedbd31cc979072b99feced4fe") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Bingo";
-  src: url("/fonts/BINGO-ITALIC.woff2") format("woff2");
+  src: url("https://api.grove.storage/8eec9b02f3dc6dcc6ff83fc3ff59a42e08045863c8d65c728fc258b27a759cf8") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: "Atelier";
-  src: url("/aicreativeclub/fonts/Atelier.woff2") format("woff2"), url("/aicreativeclub/fonts/Atelier.woff") format("woff");
+  src: url("https://api.grove.storage/c0db2ac43b672a3edc9e61def126ae5dd295d2ee9bfdda4b1f0014c2c744d561") format("woff2"), url("https://api.grove.storage/4cf391f0c9aa26bd3aa9afe4d910dda67e8dbc549c352575693bc63f24f75f78") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: "Afterglow Regular";
-  src: url("/aicreativeclub/fonts/AfterglowRegular.woff2") format("woff2"), url("/aicreativeclub/fonts/AfterglowRegular.woff") format("woff");
+  src: url("https://api.grove.storage/47b753d12376e95c73ce271edc6080f32c0ca528faf1a85d37ccf7764439fa54") format("woff2"), url("https://api.grove.storage/8222afa2316ee7a2b69836a1fd29a180782d4a1a3198b5298c58d1c5208b73e4") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -34,7 +34,7 @@
    No content wrapping or DOM changes are needed. */
 @font-face {
   font-family: "Club Numerals";
-  src: url("/aicreativeclub/fonts/Atelier.woff2") format("woff2"), url("/aicreativeclub/fonts/Atelier.woff") format("woff");
+  src: url("https://api.grove.storage/c0db2ac43b672a3edc9e61def126ae5dd295d2ee9bfdda4b1f0014c2c744d561") format("woff2"), url("https://api.grove.storage/4cf391f0c9aa26bd3aa9afe4d910dda67e8dbc549c352575693bc63f24f75f78") format("woff");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;

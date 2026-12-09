@@ -24,13 +24,13 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: "https://axis.show/tradingarena",
     type: "website",
-    images: ["/tradingarena/baroriente.jpg"],
+    images: ["https://api.grove.storage/b29194f861d74f7a1e6de0d103ab190faf071753b5f47890ecbaeda416a862e0"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Trading Arena · Bar Oriente",
     description: DESCRIPTION,
-    images: ["/tradingarena/baroriente.jpg"],
+    images: ["https://api.grove.storage/b29194f861d74f7a1e6de0d103ab190faf071753b5f47890ecbaeda416a862e0"],
   },
 };
 

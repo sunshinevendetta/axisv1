@@ -408,7 +408,7 @@ export default function AiCreativeClubDeck() {
           bottom: 24px;
           width: 240px;
           height: 240px;
-          background: url("/aicreativeclub/brand/crest-gold.png") center / contain no-repeat;
+          background: url("https://api.grove.storage/ff1e7f18a392a3ec159ebf06f023b47231d0750dffc0585006b154dd58054a09") center / contain no-repeat;
           opacity: 0.07;
           color: rgba(201,160,91, 0.055);
           font-family: "Atelier", Georgia, serif;

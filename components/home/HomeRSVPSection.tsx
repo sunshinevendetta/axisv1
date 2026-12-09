@@ -18,10 +18,10 @@ type TimeSlot = {
 const defaultTimeSlots = defaultTimeSlotsData as TimeSlot[];
 
 const carouselImages = [
-  { src: "/pizzadao/pizzadaoflyer.webp", alt: "Pizza DAO party flyer" },
-  { src: "/pizzadao/berlin1.webp", alt: "Berlin community gathering" },
-  { src: "/pizzadao/berlin2.webp", alt: "Berlin community gathering" },
-  { src: "/pizzadao/berlin3.webp", alt: "Berlin community gathering" },
+  { src: "https://api.grove.storage/aeb8f60206d5be434aa9511df92d376f9668b031772e93be5cbd2dde36895293", alt: "Pizza DAO party flyer" },
+  { src: "https://api.grove.storage/468b77919e0feb873ead8c48cbc24fbf1b62efa8528842a3da808092bca749b9", alt: "Berlin community gathering" },
+  { src: "https://api.grove.storage/21c201c5669321b611da489e993940e469ed4ddd9885474c792abaf5a2d19e2f", alt: "Berlin community gathering" },
+  { src: "https://api.grove.storage/32bd17746ca451bac383fd8b9c4c0f2123b9216de1030f6ad5943ea967af443b", alt: "Berlin community gathering" },
 ];
 
 const inclusions = [

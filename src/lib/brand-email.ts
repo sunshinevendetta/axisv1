@@ -1,21 +1,11 @@
-import fs from "node:fs";
-import path from "node:path";
+import groveMedia from "@/src/content/grove-media.json";
 
 const LOGO_CID = "axis-logo-w";
-
-let cachedLogo: Buffer | null = null;
-
-function loadLogo(): Buffer {
-  if (cachedLogo) return cachedLogo;
-  const filePath = path.join(process.cwd(), "public", "logow.png");
-  cachedLogo = fs.readFileSync(filePath);
-  return cachedLogo;
-}
 
 export function brandLogoAttachment() {
   return {
     filename: "axis-logo.png",
-    content: loadLogo(),
+    path: groveMedia["/logow.png"].url,
     contentType: "image/png",
     cid: LOGO_CID,
     contentDisposition: "inline" as const,
@@ -29,7 +19,7 @@ export function brandLogoSrc(): string {
 export function eventPosterAttachment(event: "posadacasaluma" | "festivalsimbiosis", cid: string) {
   return {
     filename: `${event}-poster.jpg`,
-    content: fs.readFileSync(path.join(process.cwd(), "public", event, "poster.jpg")),
+    path: groveMedia[`/${event}/poster.jpg`].url,
     contentType: "image/jpeg",
     cid,
     contentDisposition: "inline" as const,
@@ -37,15 +27,9 @@ export function eventPosterAttachment(event: "posadacasaluma" | "festivalsimbios
 }
 
 export function clubMexaPosterAttachment(cid: string) {
-  const filePath = path.join(
-    process.cwd(),
-    "public",
-    "clubmexa",
-    "poster.jpg",
-  );
   return {
     filename: "poster.jpg",
-    content: fs.readFileSync(filePath),
+    path: groveMedia["/clubmexa/poster.jpg"].url,
     contentType: "image/jpeg",
     cid,
     contentDisposition: "inline" as const,

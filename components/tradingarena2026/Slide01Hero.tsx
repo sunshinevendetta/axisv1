@@ -192,7 +192,7 @@ export default function Slide01Hero({ t, index }: SlideProps) {
             {/* Brand lockup — AXIS mark above the headline */}
             <div data-hero-logo>
               <Image
-                src="/logow.svg"
+                src="https://api.grove.storage/c7bb10e808aa0521097923764113f0e938b384213c206d417d733e03a8faf39f"
                 alt="AXIS"
                 width={104}
                 height={75}

@@ -82,7 +82,7 @@ function frame(ctx: CanvasRenderingContext2D) {
 }
 
 async function paintFront(card: CollectibleCard, labels: CardLabels) {
-  const [{ body, display }, bottle, logo] = await Promise.all([fonts(), loadImage("/velvique/velvique-bottle.webp"), loadImage("/velvique/velvique-logo.webp")]);
+  const [{ body, display }, bottle, logo] = await Promise.all([fonts(), loadImage("https://api.grove.storage/dd8ca617788973f134f63039129a212a29330b28e6c8568c890b784d027940c9"), loadImage("https://api.grove.storage/317678cf4b70fe4309be9591aa6784c19be06b5c71d1b84380754e2aa074bb01")]);
   const canvas = document.createElement("canvas");
   canvas.width = W;
   canvas.height = H;

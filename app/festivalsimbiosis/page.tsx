@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     url: "https://axis.show/festivalsimbiosis",
     images: [
       {
-        url: "/festivalsimbiosis/poster.jpg",
+        url: "https://api.grove.storage/8880919c3a9048b8caa3b9db1f308af787af8505b51c53b6042652ab131fd58a",
         width: 1024,
         height: 1280,
         alt: "Festival Simbiosis",

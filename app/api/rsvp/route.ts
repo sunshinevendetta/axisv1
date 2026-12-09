@@ -1,9 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
-import { mkdir, writeFile } from "node:fs/promises";
-import path from "node:path";
 import nodemailer from "nodemailer";
 import { appendRsvp, type RsvpEntry } from "@/src/lib/rsvp-store";
 import { brandLogoAttachment, brandShellBilingual } from "@/src/lib/brand-email";
+import { resolvePublicAssetUrl, uploadToGrove } from "@/src/lib/grove";
 
 export const runtime = "nodejs";
 
@@ -235,10 +234,12 @@ export async function POST(req: NextRequest) {
       try {
         const safeName = att.filename.replace(/[^a-zA-Z0-9._-]/g, "_");
         const fileName = `${entry.id}-${safeName}`;
-        const dir = path.join(process.cwd(), "public", "uploads", "rsvp");
-        await mkdir(dir, { recursive: true });
-        await writeFile(path.join(dir, fileName), att.content);
-        entry.logoUrl = `/uploads/rsvp/${fileName}`;
+        const upload = await uploadToGrove({
+          bytes: att.content,
+          fileName,
+          contentType: att.contentType || "application/octet-stream",
+        });
+        entry.logoUrl = resolvePublicAssetUrl(upload);
         log("logo persisted", { logoUrl: entry.logoUrl });
       } catch (logoErr) {
         log("logo persist failed", { error: logoErr instanceof Error ? logoErr.message : String(logoErr) });

@@ -39,7 +39,7 @@ export function EpisodeCanvas({
       <XR store={episodeXRStore}>
         <ambientLight intensity={0.55} />
         <directionalLight position={[4, 5, 3]} intensity={1} />
-        {!arActive && <Environment preset="studio" />}
+        {!arActive && <Environment files="https://api.grove.storage/fe320dc93fa9708c5a52366916571ca6ec96e997efe96c086a062e47bebe3905#environment.hdr" />}
 
         <Suspense fallback={null}>
           {arActive ? (

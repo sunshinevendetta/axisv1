@@ -8,7 +8,7 @@ import React from 'react'
 import { useGLTF } from '@react-three/drei'
 
 export function Model(props) {
-  const { nodes, materials } = useGLTF('/card-compressed-transformed.glb')
+  const { nodes, materials } = useGLTF('https://api.grove.storage/01f138e05ba0a1934832bce0604e11aa0381aa1a49dddc9396be6ece50c2a30b')
   return (
     <group {...props} dispose={null}>
       <group position={[-0.293, -1.618, -0.67]} rotation={[Math.PI / 2, 0, 0]}>
@@ -19,4 +19,4 @@ export function Model(props) {
   )
 }
 
-useGLTF.preload('/card-compressed-transformed.glb')
+useGLTF.preload('https://api.grove.storage/01f138e05ba0a1934832bce0604e11aa0381aa1a49dddc9396be6ece50c2a30b')

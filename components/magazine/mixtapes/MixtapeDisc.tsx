@@ -134,7 +134,7 @@ export default function MixtapeDisc({ accentColor, mixtapeIndex, coverArtUrl }: 
           mixtapeIndex={mixtapeIndex}
           coverArtUrl={coverArtUrl}
         />
-        <Environment preset="city" />
+        <Environment files="https://api.grove.storage/4d34dd26b52530c4206c72ca991182f716f2c56b53112e063f9a0a38773e13c0#environment.hdr" />
       </Suspense>
 
       <OrbitControls

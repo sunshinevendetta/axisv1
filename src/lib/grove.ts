@@ -1,5 +1,5 @@
 export const GROVE_API_BASE = "https://api.grove.storage";
-export const DEFAULT_CHAIN_ID = 8453;
+export const DEFAULT_CHAIN_ID = 232;
 export const DEFAULT_VISIBILITY = "open";
 export const DEFAULT_MUTABILITY = "immutable";
 export const MAX_UPLOAD_SIZE_BYTES = 125 * 1024 * 1024;
@@ -118,6 +118,7 @@ export function normalizeGroveResponse(data: unknown): NormalizedGroveResponse {
     const record = data as Record<string, unknown>;
     const nestedItem = pickNestedItem(record);
     return {
+      ...record,
       storage_key: readValue(record, "storage_key") || readValue(nestedItem ?? {}, "storage_key"),
       gateway_url: readValue(record, "gateway_url") || readValue(nestedItem ?? {}, "gateway_url"),
       uri: readValue(record, "uri") || readValue(nestedItem ?? {}, "uri"),
@@ -125,7 +126,6 @@ export function normalizeGroveResponse(data: unknown): NormalizedGroveResponse {
       items: Array.isArray(record.items)
         ? record.items.filter((item): item is Record<string, unknown> => typeof item === "object" && item !== null && !Array.isArray(item))
         : undefined,
-      ...record,
     };
   }
 
@@ -197,7 +197,7 @@ export function buildAssetMetadata(input: {
     external_url: input.externalUrl || "",
     properties: {
       storage: "Grove",
-      chain: "Base",
+      chain: "Lens",
       chain_id: DEFAULT_CHAIN_ID,
       mutability: DEFAULT_MUTABILITY,
       visibility: DEFAULT_VISIBILITY,
@@ -250,10 +250,13 @@ export function resolvePublicAssetUrl(input: {
   if (firstItem) {
     const nestedGateway = typeof firstItem.gateway_url === "string" ? firstItem.gateway_url : null;
     const nestedUri = typeof firstItem.uri === "string" ? firstItem.uri : null;
-    const nestedStatus = typeof firstItem.status_url === "string" ? firstItem.status_url : null;
 
     if (nestedGateway) {
       return nestedGateway;
+    }
+
+    if (nestedUri?.startsWith("lens://")) {
+      return `${GROVE_API_BASE}/${nestedUri.slice(7)}`;
     }
 
     if (nestedUri?.startsWith("ipfs://")) {
@@ -264,33 +267,36 @@ export function resolvePublicAssetUrl(input: {
       return nestedUri;
     }
 
-    if (nestedStatus) {
-      return nestedStatus;
-    }
   }
 
   if (input.uri?.startsWith("ipfs://")) {
     return `https://ipfs.io/ipfs/${input.uri.slice(7)}`;
   }
 
+  if (input.uri?.startsWith("lens://")) {
+    return `${GROVE_API_BASE}/${input.uri.slice(7)}`;
+  }
+
   if (input.uri) {
     return input.uri;
   }
 
-  return input.status_url || "";
+  return "";
 }
 
 export async function uploadToGrove(input: {
   bytes: Uint8Array;
   fileName: string;
-  chainId?: number;
   contentType: string;
 }): Promise<NormalizedGroveResponse> {
-  const response = await fetch(`${GROVE_API_BASE}/?chain_id=${input.chainId ?? DEFAULT_CHAIN_ID}`, {
+  if (input.bytes.byteLength > MAX_UPLOAD_SIZE_BYTES) {
+    throw new Error("Grove uploads must be 125MB or smaller.");
+  }
+  const response = await fetch(`${GROVE_API_BASE}/?chain_id=${DEFAULT_CHAIN_ID}`, {
     method: "POST",
     headers: {
       "Content-Type": input.contentType,
-      "X-File-Name": input.fileName,
+      "X-File-Name": encodeURIComponent(input.fileName),
     },
     body: input.bytes as BodyInit,
   });

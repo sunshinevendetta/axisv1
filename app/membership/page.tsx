@@ -60,7 +60,7 @@ export default function MembershipPage() {
 
       <div className="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4 sm:px-6 sm:pt-6">
         <PillNav
-          logo="/logo.png"
+          logo="https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f"
           logoAlt="axis logo"
           items={publicNavItems}
           activeHref="/membership"

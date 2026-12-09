@@ -35,7 +35,7 @@ function GlassLogo({
   groupRef: React.RefObject<THREE.Group>;
   scale: number;
 }) {
-  const { nodes } = useGLTF("/models/logo.glb");
+  const { nodes } = useGLTF("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
   const meshes = useMemo(
     () => Object.values(nodes).filter((n) => (n as THREE.Mesh).isMesh) as THREE.Mesh[],
     [nodes],
@@ -447,4 +447,6 @@ export default function Logo3dAsciiGlass() {
   );
 }
 
-useGLTF.preload("/models/logo.glb");
+if (typeof window !== "undefined") {
+  useGLTF.preload("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
+}

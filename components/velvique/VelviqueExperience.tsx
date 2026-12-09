@@ -469,12 +469,12 @@ export default function VelviqueExperience() {
 
       <header className="vq-topbar">
         <Link href="/" aria-label="Go to AXIS home" className="vq-axis">
-          <Image src="/logow.png" alt="AXIS" width={84} height={26} priority />
+          <Image src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f" alt="AXIS" width={84} height={26} priority />
         </Link>
         <span className="vq-cross" aria-hidden>
           ×
         </span>
-        <Image className="vq-brand" src="/velvique/velvique-logo.webp" alt="Velvique" width={688} height={107} priority />
+        <Image className="vq-brand" src="https://api.grove.storage/317678cf4b70fe4309be9591aa6784c19be06b5c71d1b84380754e2aa074bb01" alt="Velvique" width={688} height={107} priority />
         {phase === "worlds" && (
           <span className="vq-progress" aria-live="polite">
             {t.progress(answeredCount, questions.length)}
@@ -486,9 +486,9 @@ export default function VelviqueExperience() {
         {phase === "intro" && (
           <section className="vq-screen vq-intro">
             <div className="vq-bottle" aria-hidden>
-              <Image src="/velvique/velvique-bottle.webp" alt="" width={900} height={1200} priority sizes="(max-width: 720px) 40vw, 300px" />
+              <Image src="https://api.grove.storage/dd8ca617788973f134f63039129a212a29330b28e6c8568c890b784d027940c9" alt="" width={900} height={1200} priority sizes="(max-width: 720px) 40vw, 300px" />
             </div>
-            <Image className="vq-wordmark" src="/velvique/velvique-logo.webp" alt="Velvique" width={688} height={107} priority />
+            <Image className="vq-wordmark" src="https://api.grove.storage/317678cf4b70fe4309be9591aa6784c19be06b5c71d1b84380754e2aa074bb01" alt="Velvique" width={688} height={107} priority />
             <h1 className="vq-h1">{t.introTitle}</h1>
             <p className="vq-copy">{t.introBody}</p>
             <p className="vq-meta">{t.giveaway}</p>
@@ -625,7 +625,7 @@ export default function VelviqueExperience() {
               {webgl && !sceneReady && (
                 <div className="vq-loading" aria-live="polite">
                   <div className="vq-bottle is-small" aria-hidden>
-                    <Image src="/velvique/velvique-bottle.webp" alt="" width={900} height={1200} sizes="64px" />
+                    <Image src="https://api.grove.storage/dd8ca617788973f134f63039129a212a29330b28e6c8568c890b784d027940c9" alt="" width={900} height={1200} sizes="64px" />
                   </div>
                   <p className="vq-meta">{t.openingWorlds}</p>
                 </div>
@@ -739,7 +739,7 @@ export default function VelviqueExperience() {
         {phase === "mixing" && (
           <section className="vq-screen vq-intro" aria-live="polite">
             <div className="vq-bottle is-pouring" aria-hidden>
-              <Image src="/velvique/velvique-bottle.webp" alt="" width={900} height={1200} sizes="120px" />
+              <Image src="https://api.grove.storage/dd8ca617788973f134f63039129a212a29330b28e6c8568c890b784d027940c9" alt="" width={900} height={1200} sizes="120px" />
             </div>
             <h2 className="vq-h2">{t.composingTitle}</h2>
             <p className="vq-copy">{t.composingBody}</p>
@@ -753,7 +753,7 @@ export default function VelviqueExperience() {
                 <VelviqueCollectible card={card} labels={t.card} flipped={flipped} onFlip={flip} />
               ) : webgl ? null : (
                 <div className="vq-bottle" aria-hidden>
-                  <Image src="/velvique/velvique-bottle.webp" alt="" width={900} height={1200} sizes="200px" />
+                  <Image src="https://api.grove.storage/dd8ca617788973f134f63039129a212a29330b28e6c8568c890b784d027940c9" alt="" width={900} height={1200} sizes="200px" />
                 </div>
               )}
             </div>

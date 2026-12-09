@@ -1,5 +1,6 @@
 # Next.js
 .next/
+.next-*/
 out/
 build/
 
@@ -86,6 +87,8 @@ docs/
 !/docs/
 /docs/*
 !/docs/ticket-integration.md
+!/docs/grove-media-migration.md
+!/docs/missing-media-sources.md
 data/admin/
 contracts/
 src/abi/
@@ -99,6 +102,16 @@ scripts/*
 !scripts/build-product-base-i18n.mjs
 !scripts/check-product-decks.mjs
 !scripts/tickets-test.ts
+!scripts/migrate-grove-media.mjs
+!scripts/rewrite-grove-media.mjs
+!scripts/check-grove-media.mjs
+!scripts/migrate-inline-media.mjs
+!scripts/prune-grove-media.mjs
+!scripts/archive-grove-media.mjs
+!scripts/update-article-media.mjs
+!scripts/migrate-remote-media.mjs
+!scripts/prepare-build.mjs
+!scripts/apply-recovered-media.mjs
 data/tickets/
 !scripts/product-deck-specs/
 # *.md is ignored repo-wide above; this one documents the deck pipeline.
@@ -116,8 +129,39 @@ artifacts/
 
 # Local archives for deprecated pitch surfaces
 .local-archive/
+/tmp/
 
 # Stray scratch media at repo root (deck exports, scratch audio)
+# Media originals live only in the ignored local archive; use Grove URLs in code.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.avif
+*.glb
+*.gltf
+*.usdz
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
+*.ogg
+*.woff
+*.woff2
+*.ttf
+*.TTF
+*.otf
+*.OTF
+*.pdf
+*.zip
+*.hdr
+*.exr
+*.ktx
+*.ktx2
 /pbo-*.png
 /v-*.png
 /*.mp3

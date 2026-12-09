@@ -251,7 +251,7 @@ export default function PizzaDayApp({ archiveMode = false }: { archiveMode?: boo
                   height: 28,
                 }}
               >
-                <Image src="/logo.svg" alt="AXIS logo" fill priority sizes="108px" style={{ objectFit: "contain" }} />
+                <Image src="https://api.grove.storage/6f7003919772ae546ef959b1dc08ccc1b2855d4d2b2e381bb1daa4a7c05cc4d7" alt="AXIS logo" fill priority sizes="108px" style={{ objectFit: "contain" }} />
               </span>
             </button>
           </nav>

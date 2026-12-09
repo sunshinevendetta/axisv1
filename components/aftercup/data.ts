@@ -193,7 +193,7 @@ export const DATA = {
       kind: "after",
       title: "Dombrance",
       price: "General $1,200 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/june-12-dombrance.jpg",
+      poster: "https://api.grove.storage/3fbcdee055313482bc900de317df5c3bab4ff2c532887a9d72dffeb369ad5258",
     },
     {
       id: "jun-13-match-1",
@@ -277,7 +277,7 @@ export const DATA = {
       kind: "after",
       title: "Midnight Generation",
       price: "General $1,200 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/june-18-midnight-generation.jpg",
+      poster: "https://api.grove.storage/f5dc652645103141d077a781c9e3896243a98796d97657e63a4bc2f479f94701",
     },
     {
       id: "jun-19-match-1",
@@ -305,7 +305,7 @@ export const DATA = {
       kind: "after",
       title: "HVOB",
       price: "General $1,750 MXN / VIP $2,300 MXN",
-      poster: "/aftercup/posters/june-19-hvob.jpeg",
+      poster: "https://api.grove.storage/bc03732b5a33d4d1ee1dfd7fbad169281fe2da2029f68ad62c16991682846d52",
     },
     {
       id: "jun-20-match-1",
@@ -371,7 +371,7 @@ export const DATA = {
       kind: "after",
       title: "Los Guitarrazos",
       price: "General $1,100 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/june-24-los-guitarrazos.jpg",
+      poster: "https://api.grove.storage/aac0789bf1f172588033b76aee395df5003cc41fd448aa64a300812dfde2a13b",
     },
     {
       id: "jun-25-after",
@@ -381,7 +381,7 @@ export const DATA = {
       kind: "after",
       title: "Barba Azul",
       price: "General $720 MXN",
-      poster: "/aftercup/posters/june-25-barba-azul.jpeg",
+      poster: "https://api.grove.storage/f59f5476ca7b2325233b0bb2c664c31666a09ce4b2c09e0bf8de91ab54a3e611",
     },
     {
       id: "jun-26-match-1",
@@ -409,7 +409,7 @@ export const DATA = {
       kind: "after",
       title: "Kungs",
       price: "General $1,500 MXN / VIP $2,000 MXN",
-      poster: "/aftercup/posters/june-26-kungs.jpg",
+      poster: "https://api.grove.storage/8ebf4a94e23e0d88a932e9a86945ab3fd624bf2b58188d724d1cba9f63dc665a",
     },
     {
       id: "jun-27-match",
@@ -428,7 +428,7 @@ export const DATA = {
       kind: "after",
       title: "SBTRKT",
       price: "General $1,350 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/june-28-sbtrkt.jpg",
+      poster: "https://api.grove.storage/877d7be91b2be01a689e69c409de9c423e03164a5afb0f0359aa6ccad4f1f872",
     },
     {
       id: "jul-03-after",
@@ -438,7 +438,7 @@ export const DATA = {
       kind: "after",
       title: "Todd Terje",
       price: "General $1,500 MXN / VIP $2,000 MXN",
-      poster: "/aftercup/posters/july-3-todd-terje.jpg",
+      poster: "https://api.grove.storage/4094c5b0b981fcf84dcf9d49e08404f43b87faca01520484c0e5a6f9d06cbc87",
     },
     { id: "jul-04-closed", month: "July", date: "04", day: "Saturday", kind: "closed", title: "No event / No hay evento" },
     {
@@ -449,7 +449,7 @@ export const DATA = {
       kind: "after",
       title: "Cut Copy",
       price: "General $1,350 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/july-5-cut-copy.jpg",
+      poster: "https://api.grove.storage/e04ded9a772c739ddf664bfb5351bbcc6fb0c839a11e4f24921d9ecb362ec10c",
     },
     { id: "jul-06-closed", month: "July", date: "06", day: "Monday", kind: "closed", title: "No event / No hay evento" },
     { id: "jul-07-closed", month: "July", date: "07", day: "Tuesday", kind: "closed", title: "No event / No hay evento" },
@@ -462,7 +462,7 @@ export const DATA = {
       kind: "after",
       title: "Echonomist B2B Jenia Tarsol",
       price: "General $1,200 MXN / VIP $1,800 MXN",
-      poster: "/aftercup/posters/july-9-echonomist-b2b-jenia-tarsol.jpeg",
+      poster: "https://api.grove.storage/37d5797a8b9730e98cc3c54a2f3f625d30aa5ee7c9de0feaa5fc6c6271c5c1d0",
     },
   ] satisfies AgendaItem[],
 
@@ -764,7 +764,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Dombrance poster medal during the June 12 After Cup event. / Obten la medalla poster de Dombrance durante After Cup del 12 de junio.",
       payoff: "Dombrance Poster Medal / Medalla poster Dombrance",
-      poster: "/aftercup/posters/june-12-dombrance.jpg",
+      poster: "https://api.grove.storage/3fbcdee055313482bc900de317df5c3bab4ff2c532887a9d72dffeb369ad5258",
     },
     {
       id: "q-014",
@@ -779,7 +779,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Midnight Generation poster medal during the June 18 After Cup event. / Obten la medalla poster de Midnight Generation durante After Cup del 18 de junio.",
       payoff: "Midnight Generation Poster Medal / Medalla poster Midnight Generation",
-      poster: "/aftercup/posters/june-18-midnight-generation.jpg",
+      poster: "https://api.grove.storage/f5dc652645103141d077a781c9e3896243a98796d97657e63a4bc2f479f94701",
     },
     {
       id: "q-015",
@@ -794,7 +794,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the HVOB poster medal during the June 19 After Cup event. / Obten la medalla poster de HVOB durante After Cup del 19 de junio.",
       payoff: "HVOB Poster Medal / Medalla poster HVOB",
-      poster: "/aftercup/posters/june-19-hvob.jpeg",
+      poster: "https://api.grove.storage/bc03732b5a33d4d1ee1dfd7fbad169281fe2da2029f68ad62c16991682846d52",
     },
     {
       id: "q-016",
@@ -809,7 +809,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Los Guitarrazos poster medal during the June 24 After Cup event. / Obten la medalla poster de Los Guitarrazos durante After Cup del 24 de junio.",
       payoff: "Los Guitarrazos Poster Medal / Medalla poster Los Guitarrazos",
-      poster: "/aftercup/posters/june-24-los-guitarrazos.jpg",
+      poster: "https://api.grove.storage/aac0789bf1f172588033b76aee395df5003cc41fd448aa64a300812dfde2a13b",
     },
     {
       id: "q-017",
@@ -824,7 +824,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Barba Azul poster medal during the June 25 After Cup event. / Obten la medalla poster de Barba Azul durante After Cup del 25 de junio.",
       payoff: "Barba Azul Poster Medal / Medalla poster Barba Azul",
-      poster: "/aftercup/posters/june-25-barba-azul.jpeg",
+      poster: "https://api.grove.storage/f59f5476ca7b2325233b0bb2c664c31666a09ce4b2c09e0bf8de91ab54a3e611",
     },
     {
       id: "q-018",
@@ -839,7 +839,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Kungs poster medal during the June 26 After Cup event. / Obten la medalla poster de Kungs durante After Cup del 26 de junio.",
       payoff: "Kungs Poster Medal / Medalla poster Kungs",
-      poster: "/aftercup/posters/june-26-kungs.jpg",
+      poster: "https://api.grove.storage/8ebf4a94e23e0d88a932e9a86945ab3fd624bf2b58188d724d1cba9f63dc665a",
     },
     {
       id: "q-019",
@@ -854,7 +854,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the SBTRKT poster medal during the June 28 After Cup event. / Obten la medalla poster de SBTRKT durante After Cup del 28 de junio.",
       payoff: "SBTRKT Poster Medal / Medalla poster SBTRKT",
-      poster: "/aftercup/posters/june-28-sbtrkt.jpg",
+      poster: "https://api.grove.storage/877d7be91b2be01a689e69c409de9c423e03164a5afb0f0359aa6ccad4f1f872",
     },
     {
       id: "q-020",
@@ -869,7 +869,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Todd Terje poster medal during the July 3 After Cup event. / Obten la medalla poster de Todd Terje durante After Cup del 3 de julio.",
       payoff: "Todd Terje Poster Medal / Medalla poster Todd Terje",
-      poster: "/aftercup/posters/july-3-todd-terje.jpg",
+      poster: "https://api.grove.storage/4094c5b0b981fcf84dcf9d49e08404f43b87faca01520484c0e5a6f9d06cbc87",
     },
     {
       id: "q-021",
@@ -884,7 +884,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Cut Copy poster medal during the July 5 After Cup event. / Obten la medalla poster de Cut Copy durante After Cup del 5 de julio.",
       payoff: "Cut Copy Poster Medal / Medalla poster Cut Copy",
-      poster: "/aftercup/posters/july-5-cut-copy.jpg",
+      poster: "https://api.grove.storage/e04ded9a772c739ddf664bfb5351bbcc6fb0c839a11e4f24921d9ecb362ec10c",
     },
     {
       id: "q-022",
@@ -899,7 +899,7 @@ export const DATA = {
       status: "live",
       desc: "Collect the Echonomist B2B Jenia Tarsol poster medal during the July 9 After Cup event. / Obten la medalla poster de Echonomist B2B Jenia Tarsol durante After Cup del 9 de julio.",
       payoff: "Echonomist B2B Jenia Tarsol Poster Medal / Medalla poster Echonomist B2B Jenia Tarsol",
-      poster: "/aftercup/posters/july-9-echonomist-b2b-jenia-tarsol.jpeg",
+      poster: "https://api.grove.storage/37d5797a8b9730e98cc3c54a2f3f625d30aa5ee7c9de0feaa5fc6c6271c5c1d0",
     },
   ] satisfies Mission[],
 

@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://axis.show/neorenaissance-archipielago/poster-horizontal.png",
+        url: "https://api.grove.storage/04608082b58839246b4f6e85c88dd655f17989f54facf171ba0f3cfd3045f091",
         width: 1396,
         height: 1125,
         alt: "Official Neo Renaissance campaign poster",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["https://axis.show/neorenaissance-archipielago/poster-horizontal.png"],
+    images: ["https://api.grove.storage/04608082b58839246b4f6e85c88dd655f17989f54facf171ba0f3cfd3045f091"],
   },
 };
 

@@ -74,10 +74,10 @@
         ]
       },
       "media": {
-        "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/kt/201e7bb1-f77e-4ac6-84f7-96120456973f.jpg",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/kt/201e7bb1-f77e-4ac6-84f7-96120456973f.jpg",
-        "video": "/assets/3d/episode1/ep1.webm",
-        "model": "/assets/3d/episode1/ep1.glb"
+        "cover": "https://api.grove.storage/3e7419dc9dc743bdda5f75704ba50baff4d63d68115c2c5ab6df7eb44ed856d1",
+        "image": "https://api.grove.storage/3e7419dc9dc743bdda5f75704ba50baff4d63d68115c2c5ab6df7eb44ed856d1",
+        "video": "https://api.grove.storage/0ecf8d6120d3cafc0c8c6363f8790e22f366604ab9da85622859445ca0377d0b",
+        "model": "https://api.grove.storage/f92879c8c30a46b352ee57228d50a73759409aa46c96f673fba252d4c4838dd6"
       },
       "attributes": {
         "status": "locked",
@@ -147,9 +147,9 @@
         ]
       },
       "media": {
-        "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/tm/0a4029f5-b68f-4fdb-a5ec-17607a003a5e.png",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/tm/0a4029f5-b68f-4fdb-a5ec-17607a003a5e.png",
-        "model": "/assets/3d/episode2/ep2.glb"
+        "cover": "https://api.grove.storage/485da2ea9d08f500f565e64d08d8e7f0cd29d8b203c8914f566572e7cd24d34e",
+        "image": "https://api.grove.storage/485da2ea9d08f500f565e64d08d8e7f0cd29d8b203c8914f566572e7cd24d34e",
+        "model": "https://api.grove.storage/18b07af91ca2c91a61ee871cef37b621b9c8e0c89802d0a293ba60a131c6b42b"
       },
       "attributes": {
         "status": "locked",
@@ -216,9 +216,9 @@
         ]
       },
       "media": {
-        "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/75/86fed6fe-4ef4-48e8-bc23-71bafdaab48a.jpg",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/75/86fed6fe-4ef4-48e8-bc23-71bafdaab48a.jpg",
-        "model": "/assets/3d/episode3/ep3.glb"
+        "cover": "https://api.grove.storage/c8b572bc3ae0f16b1bfff9033660a4ef430f9095e0e518587ccdf404243c45ed",
+        "image": "https://api.grove.storage/c8b572bc3ae0f16b1bfff9033660a4ef430f9095e0e518587ccdf404243c45ed",
+        "model": "https://api.grove.storage/18b07af91ca2c91a61ee871cef37b621b9c8e0c89802d0a293ba60a131c6b42b"
       },
       "attributes": {
         "status": "locked",
@@ -286,9 +286,9 @@
         ]
       },
       "media": {
-        "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/qi/e78413a5-32c0-4342-9c8e-53bf0150e55c.jpg",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=500,height=500/event-covers/qi/e78413a5-32c0-4342-9c8e-53bf0150e55c.jpg",
-        "model": "/assets/3d/episode4/ep4.glb"
+        "cover": "https://api.grove.storage/ef0b225af78d785558cd08f9dc3727db8ca959f16c5a0a3054daeb74f8d16f32",
+        "image": "https://api.grove.storage/ef0b225af78d785558cd08f9dc3727db8ca959f16c5a0a3054daeb74f8d16f32",
+        "model": "https://api.grove.storage/18b07af91ca2c91a61ee871cef37b621b9c8e0c89802d0a293ba60a131c6b42b"
       },
       "attributes": {
         "status": "locked",
@@ -359,9 +359,9 @@
         ]
       },
       "media": {
-        "cover": "/pizzadao/pizzadaoflyer.webp",
-        "image": "/pizzadao/pizzadaoflyer.webp",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/aeb8f60206d5be434aa9511df92d376f9668b031772e93be5cbd2dde36895293",
+        "image": "https://api.grove.storage/aeb8f60206d5be434aa9511df92d376f9668b031772e93be5cbd2dde36895293",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "locked",
@@ -423,9 +423,9 @@
         ]
       },
       "media": {
-        "cover": "/ep6.webp",
-        "image": "/ep6.webp",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/ed39a7ddce9b042b5b9658539bb62d4f579288f858b65a461daa56cfaff4714a",
+        "image": "https://api.grove.storage/ed39a7ddce9b042b5b9658539bb62d4f579288f858b65a461daa56cfaff4714a",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "open",
@@ -493,9 +493,9 @@
         ]
       },
       "media": {
-        "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/lo/3fd9faae-033b-4770-b68f-0537c4fbcd45.png",
-        "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/lo/3fd9faae-033b-4770-b68f-0537c4fbcd45.png",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/806beddd001061e5e50345d7c064fe8e94d0da8ba9e51f0f676d5dc1f837a98f",
+        "image": "https://api.grove.storage/806beddd001061e5e50345d7c064fe8e94d0da8ba9e51f0f676d5dc1f837a98f",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "open",
@@ -548,9 +548,9 @@
         ]
       },
       "media": {
-        "cover": "/soon.jpg",
-        "image": "/soon.jpg",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "image": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "paused",
@@ -595,9 +595,9 @@
         ]
       },
       "media": {
-        "cover": "/soon.jpg",
-        "image": "/soon.jpg",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "image": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "paused",
@@ -642,9 +642,9 @@
         ]
       },
       "media": {
-        "cover": "/soon.jpg",
-        "image": "/soon.jpg",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "image": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "paused",
@@ -695,9 +695,9 @@
         ]
       },
       "media": {
-        "cover": "/soon.jpg",
-        "image": "/soon.jpg",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "image": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "paused",
@@ -748,9 +748,9 @@
         ]
       },
       "media": {
-        "cover": "/soon.jpg",
-        "image": "/soon.jpg",
-        "model": "/models/logo.glb"
+        "cover": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "image": "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
+        "model": "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc"
       },
       "attributes": {
         "status": "paused",
@@ -798,8 +798,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/1.jpg",
-        "image": "https://thisartworkdoesnotexist.com/1.jpg"
+        "cover": "https://api.grove.storage/8ea7789b429a6065b86b33bbf1d3ceb98f26d4e0cc2dc7f0b092b1a542d777d8",
+        "image": "https://api.grove.storage/8ea7789b429a6065b86b33bbf1d3ceb98f26d4e0cc2dc7f0b092b1a542d777d8"
       },
       "attributes": {
         "artistTypes": [
@@ -1005,8 +1005,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/3.jpg",
-        "image": "https://thisartworkdoesnotexist.com/3.jpg"
+        "cover": "https://api.grove.storage/d3456fdb4d973e6aacaa56b6410c377421c823a7175ad0b173d93cea3f496f8e",
+        "image": "https://api.grove.storage/d3456fdb4d973e6aacaa56b6410c377421c823a7175ad0b173d93cea3f496f8e"
       },
       "attributes": {
         "artistTypes": [
@@ -1100,8 +1100,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/4.jpg",
-        "image": "https://thisartworkdoesnotexist.com/4.jpg"
+        "cover": "https://api.grove.storage/fd02eca2d7d4b9a4b41c799d6c3d1069531fd8b8f47a1f63f80a869c22c3be17",
+        "image": "https://api.grove.storage/fd02eca2d7d4b9a4b41c799d6c3d1069531fd8b8f47a1f63f80a869c22c3be17"
       },
       "attributes": {
         "artistTypes": [
@@ -1142,8 +1142,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/5.jpg",
-        "image": "https://thisartworkdoesnotexist.com/5.jpg"
+        "cover": "https://api.grove.storage/d3c624e0db13f1f0fbcfaad820032d2e276abd7055e1163eef9e164ed5314a83",
+        "image": "https://api.grove.storage/d3c624e0db13f1f0fbcfaad820032d2e276abd7055e1163eef9e164ed5314a83"
       },
       "attributes": {
         "artistTypes": [
@@ -1478,8 +1478,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/6.jpg",
-        "image": "https://thisartworkdoesnotexist.com/6.jpg"
+        "cover": "https://api.grove.storage/5eee4b7d58c2e0687d1e80dae106c2f0bae3c6013b5a5eee45247d284eac8d47",
+        "image": "https://api.grove.storage/5eee4b7d58c2e0687d1e80dae106c2f0bae3c6013b5a5eee45247d284eac8d47"
       },
       "attributes": {
         "artistTypes": [
@@ -1520,8 +1520,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/7.jpg",
-        "image": "https://thisartworkdoesnotexist.com/7.jpg"
+        "cover": "https://api.grove.storage/06afb2d375dba0f6dfa716123d9c253bcaccdba8551588f582f26f24eca0ab65",
+        "image": "https://api.grove.storage/06afb2d375dba0f6dfa716123d9c253bcaccdba8551588f582f26f24eca0ab65"
       },
       "attributes": {
         "artistTypes": [
@@ -1727,8 +1727,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/10.jpg",
-        "image": "https://thisartworkdoesnotexist.com/10.jpg"
+        "cover": "https://api.grove.storage/0a2458875210b50467b697b5a4dc46ea5ac5bdda12db12582bc8f2cdcf97140d",
+        "image": "https://api.grove.storage/0a2458875210b50467b697b5a4dc46ea5ac5bdda12db12582bc8f2cdcf97140d"
       },
       "attributes": {
         "artistTypes": [
@@ -1769,8 +1769,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/8.jpg",
-        "image": "https://thisartworkdoesnotexist.com/8.jpg"
+        "cover": "https://api.grove.storage/3d56db797587d6f6e06f14c7ea1377a25a30cda9d13ca0335e2a6ffcb8a58bd9",
+        "image": "https://api.grove.storage/3d56db797587d6f6e06f14c7ea1377a25a30cda9d13ca0335e2a6ffcb8a58bd9"
       },
       "attributes": {
         "artistTypes": [
@@ -1926,8 +1926,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/9.jpg",
-        "image": "https://thisartworkdoesnotexist.com/9.jpg"
+        "cover": "https://api.grove.storage/f927c64f94efef2cce8f9e921b22b932faeb0b7f4f21f09652826410e45dafc1",
+        "image": "https://api.grove.storage/f927c64f94efef2cce8f9e921b22b932faeb0b7f4f21f09652826410e45dafc1"
       },
       "attributes": {
         "artistTypes": [
@@ -1968,8 +1968,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/11.jpg",
-        "image": "https://thisartworkdoesnotexist.com/11.jpg"
+        "cover": "https://api.grove.storage/9644e9c752acddf2660509c9dfc2619ca533286cb3c88eae77101681eb3157e0",
+        "image": "https://api.grove.storage/9644e9c752acddf2660509c9dfc2619ca533286cb3c88eae77101681eb3157e0"
       },
       "attributes": {
         "artistTypes": [
@@ -2062,8 +2062,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/12.jpg",
-        "image": "https://thisartworkdoesnotexist.com/12.jpg"
+        "cover": "https://api.grove.storage/5aeabc310143acbb091d49f6a72c49edd616706a1cdf41c855923fbed3e7adc8",
+        "image": "https://api.grove.storage/5aeabc310143acbb091d49f6a72c49edd616706a1cdf41c855923fbed3e7adc8"
       },
       "attributes": {
         "artistTypes": [
@@ -2305,8 +2305,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/13.jpg",
-        "image": "https://thisartworkdoesnotexist.com/13.jpg"
+        "cover": "https://api.grove.storage/3effd579f962c2272bcbb5e5f7ed8f3fee09b6dee634f50149fef20803434651",
+        "image": "https://api.grove.storage/3effd579f962c2272bcbb5e5f7ed8f3fee09b6dee634f50149fef20803434651"
       },
       "attributes": {
         "artistTypes": [
@@ -2347,8 +2347,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/14.jpg",
-        "image": "https://thisartworkdoesnotexist.com/14.jpg"
+        "cover": "https://api.grove.storage/bb24a1fbaecd5c75c90650238a2d9accf2067927ff0cc2f723bee025df6cea3a",
+        "image": "https://api.grove.storage/bb24a1fbaecd5c75c90650238a2d9accf2067927ff0cc2f723bee025df6cea3a"
       },
       "attributes": {
         "artistTypes": [
@@ -2389,8 +2389,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/15.jpg",
-        "image": "https://thisartworkdoesnotexist.com/15.jpg"
+        "cover": "https://api.grove.storage/3e5bf2c46fd196b5afb4737727ae5b73af5525222b1842bf8086e1313e284c11",
+        "image": "https://api.grove.storage/3e5bf2c46fd196b5afb4737727ae5b73af5525222b1842bf8086e1313e284c11"
       },
       "attributes": {
         "artistTypes": [
@@ -2431,8 +2431,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/16.jpg",
-        "image": "https://thisartworkdoesnotexist.com/16.jpg"
+        "cover": "https://api.grove.storage/6e925d8b6983205ff7545fa89976a421995b39d51d1a5a4fd3df2c9e50777ad7",
+        "image": "https://api.grove.storage/6e925d8b6983205ff7545fa89976a421995b39d51d1a5a4fd3df2c9e50777ad7"
       },
       "attributes": {
         "artistTypes": [
@@ -2553,8 +2553,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/17.jpg",
-        "image": "https://thisartworkdoesnotexist.com/17.jpg"
+        "cover": "https://api.grove.storage/d11dfc5397912dcf5d719de087f66e3ece794ec649982ac37ab61f7c46e4b256",
+        "image": "https://api.grove.storage/d11dfc5397912dcf5d719de087f66e3ece794ec649982ac37ab61f7c46e4b256"
       },
       "attributes": {
         "artistTypes": [
@@ -2891,8 +2891,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/20.jpg",
-        "image": "https://thisartworkdoesnotexist.com/20.jpg"
+        "cover": "https://api.grove.storage/feffcf024e112387b113c0f0d31380ffa4f2dc99716b0b29cd005483a1949b05",
+        "image": "https://api.grove.storage/feffcf024e112387b113c0f0d31380ffa4f2dc99716b0b29cd005483a1949b05"
       },
       "attributes": {
         "artistTypes": [
@@ -2933,8 +2933,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/19.jpg",
-        "image": "https://thisartworkdoesnotexist.com/19.jpg"
+        "cover": "https://api.grove.storage/25fb9c04be87ce4a95cd1dd87a784866d96cc2f756576ee6c89ec12519da0101",
+        "image": "https://api.grove.storage/25fb9c04be87ce4a95cd1dd87a784866d96cc2f756576ee6c89ec12519da0101"
       },
       "attributes": {
         "artistTypes": [
@@ -3155,8 +3155,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/21.jpg",
-        "image": "https://thisartworkdoesnotexist.com/21.jpg"
+        "cover": "https://api.grove.storage/807b6b45711b3d8488f9394a8bf35a62c220b4577d444cab48bed276c454e818",
+        "image": "https://api.grove.storage/807b6b45711b3d8488f9394a8bf35a62c220b4577d444cab48bed276c454e818"
       },
       "attributes": {
         "artistTypes": [
@@ -3197,8 +3197,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/22.jpg",
-        "image": "https://thisartworkdoesnotexist.com/22.jpg"
+        "cover": "https://api.grove.storage/f67a5313f04bac2de311cdc3b67e2d7fa407a74bb27ff385ad1faa439e862420",
+        "image": "https://api.grove.storage/f67a5313f04bac2de311cdc3b67e2d7fa407a74bb27ff385ad1faa439e862420"
       },
       "attributes": {
         "artistTypes": [
@@ -3358,8 +3358,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/23.jpg",
-        "image": "https://thisartworkdoesnotexist.com/23.jpg"
+        "cover": "https://api.grove.storage/b84fa87c7a3c3ae957c51145ac8fb21996b69c524e82c8a80054b766320dea12",
+        "image": "https://api.grove.storage/b84fa87c7a3c3ae957c51145ac8fb21996b69c524e82c8a80054b766320dea12"
       },
       "attributes": {
         "artistTypes": [
@@ -3522,8 +3522,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/24.jpg",
-        "image": "https://thisartworkdoesnotexist.com/24.jpg"
+        "cover": "https://api.grove.storage/d6889570a245a33f800ff23d03bccd95882a475e19e984d906527ff4fe65c8bb",
+        "image": "https://api.grove.storage/d6889570a245a33f800ff23d03bccd95882a475e19e984d906527ff4fe65c8bb"
       },
       "attributes": {
         "artistTypes": [
@@ -3564,8 +3564,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/25.jpg",
-        "image": "https://thisartworkdoesnotexist.com/25.jpg"
+        "cover": "https://api.grove.storage/d589ab18fa91fecb4f07e392548915ad154b3665ba0e49aa1cef99073fa503bc",
+        "image": "https://api.grove.storage/d589ab18fa91fecb4f07e392548915ad154b3665ba0e49aa1cef99073fa503bc"
       },
       "attributes": {
         "artistTypes": [
@@ -3930,8 +3930,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/26.jpg",
-        "image": "https://thisartworkdoesnotexist.com/26.jpg"
+        "cover": "https://api.grove.storage/d1efe136132dfbaa9b89425b502f6d529f42220a719bc5930d88ce7d8d1cc7d1",
+        "image": "https://api.grove.storage/d1efe136132dfbaa9b89425b502f6d529f42220a719bc5930d88ce7d8d1cc7d1"
       },
       "attributes": {
         "artistTypes": [
@@ -3972,8 +3972,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/27.jpg",
-        "image": "https://thisartworkdoesnotexist.com/27.jpg"
+        "cover": "https://api.grove.storage/a9b6749dc14743bf25cde9261153629ccda6e7afa8d7c50094dd0362dc69de45",
+        "image": "https://api.grove.storage/a9b6749dc14743bf25cde9261153629ccda6e7afa8d7c50094dd0362dc69de45"
       },
       "attributes": {
         "artistTypes": [
@@ -4014,8 +4014,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/28.jpg",
-        "image": "https://thisartworkdoesnotexist.com/28.jpg"
+        "cover": "https://api.grove.storage/b818269b26542329a09af6b5529ed23a777709e7af438512a5f7f0cd068b2b00",
+        "image": "https://api.grove.storage/b818269b26542329a09af6b5529ed23a777709e7af438512a5f7f0cd068b2b00"
       },
       "attributes": {
         "artistTypes": [
@@ -4177,8 +4177,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/29.jpg",
-        "image": "https://thisartworkdoesnotexist.com/29.jpg"
+        "cover": "https://api.grove.storage/4ae1038a9c7de981351d9ab2d1ed8c2038c067b2e95fe5eb258ee415b1b79102",
+        "image": "https://api.grove.storage/4ae1038a9c7de981351d9ab2d1ed8c2038c067b2e95fe5eb258ee415b1b79102"
       },
       "attributes": {
         "artistTypes": [
@@ -4545,8 +4545,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/30.jpg",
-        "image": "https://thisartworkdoesnotexist.com/30.jpg"
+        "cover": "https://api.grove.storage/6e17285606a56dc9b8836d1e21a889ba4d9a33dbac229064ea28b43d81cdb99c",
+        "image": "https://api.grove.storage/6e17285606a56dc9b8836d1e21a889ba4d9a33dbac229064ea28b43d81cdb99c"
       },
       "attributes": {
         "artistTypes": [
@@ -4704,8 +4704,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/32.jpg",
-        "image": "https://thisartworkdoesnotexist.com/32.jpg"
+        "cover": "https://api.grove.storage/888a37295978f17455388b0989eab527f2df1ac0ede66d305e1d59370f8b3b6b",
+        "image": "https://api.grove.storage/888a37295978f17455388b0989eab527f2df1ac0ede66d305e1d59370f8b3b6b"
       },
       "attributes": {
         "artistTypes": [
@@ -4879,8 +4879,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/33.jpg",
-        "image": "https://thisartworkdoesnotexist.com/33.jpg"
+        "cover": "https://api.grove.storage/86c1780dede322c12ceb71d17c223f354064bf9540c80fbe32b62db74e166fa0",
+        "image": "https://api.grove.storage/86c1780dede322c12ceb71d17c223f354064bf9540c80fbe32b62db74e166fa0"
       },
       "attributes": {
         "artistTypes": [
@@ -4963,8 +4963,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/35.jpg",
-        "image": "https://thisartworkdoesnotexist.com/35.jpg"
+        "cover": "https://api.grove.storage/162492cfad9440a785837d559ac54949431dd3e35f443547e47d0f19be2f0cb6",
+        "image": "https://api.grove.storage/162492cfad9440a785837d559ac54949431dd3e35f443547e47d0f19be2f0cb6"
       },
       "attributes": {
         "artistTypes": [
@@ -5005,8 +5005,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/36.jpg",
-        "image": "https://thisartworkdoesnotexist.com/36.jpg"
+        "cover": "https://api.grove.storage/44931b1e02a184ccf6ce5a7b4d5275f62014cdde46be18292e86b41f29818b2f",
+        "image": "https://api.grove.storage/44931b1e02a184ccf6ce5a7b4d5275f62014cdde46be18292e86b41f29818b2f"
       },
       "attributes": {
         "artistTypes": [
@@ -5100,8 +5100,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/37.jpg",
-        "image": "https://thisartworkdoesnotexist.com/37.jpg"
+        "cover": "https://api.grove.storage/a914ce582c2a3dd4d042724a49a8090880381a27e961b431eb519d14c438359d",
+        "image": "https://api.grove.storage/a914ce582c2a3dd4d042724a49a8090880381a27e961b431eb519d14c438359d"
       },
       "attributes": {
         "artistTypes": [
@@ -5142,8 +5142,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/38.jpg",
-        "image": "https://thisartworkdoesnotexist.com/38.jpg"
+        "cover": "https://api.grove.storage/904c5fb9cf8f886dd0f33b355b8ec96135b3c78c5e7f55277e235e5bba7a17ac",
+        "image": "https://api.grove.storage/904c5fb9cf8f886dd0f33b355b8ec96135b3c78c5e7f55277e235e5bba7a17ac"
       },
       "attributes": {
         "artistTypes": [
@@ -5260,8 +5260,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/39.jpg",
-        "image": "https://thisartworkdoesnotexist.com/39.jpg"
+        "cover": "https://api.grove.storage/431219014d4817007abfe7765cc59627d49206754551c98ef048aeef9324680c",
+        "image": "https://api.grove.storage/431219014d4817007abfe7765cc59627d49206754551c98ef048aeef9324680c"
       },
       "attributes": {
         "artistTypes": [
@@ -5302,8 +5302,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/40.jpg",
-        "image": "https://thisartworkdoesnotexist.com/40.jpg"
+        "cover": "https://api.grove.storage/820c4529c00611cd44a0508a507dbcfefed43707c46e24fe3285a1e0cc5fc40a",
+        "image": "https://api.grove.storage/820c4529c00611cd44a0508a507dbcfefed43707c46e24fe3285a1e0cc5fc40a"
       },
       "attributes": {
         "artistTypes": [
@@ -5497,8 +5497,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/41.jpg",
-        "image": "https://thisartworkdoesnotexist.com/41.jpg"
+        "cover": "https://api.grove.storage/4b5eeffae10a97541318d23bb6fc0484f7539db7c40404a81a092a95dc9204fe",
+        "image": "https://api.grove.storage/4b5eeffae10a97541318d23bb6fc0484f7539db7c40404a81a092a95dc9204fe"
       },
       "attributes": {
         "artistTypes": [
@@ -5582,8 +5582,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/42.jpg",
-        "image": "https://thisartworkdoesnotexist.com/42.jpg"
+        "cover": "https://api.grove.storage/3250ae37afdf56ff5d8067edb4aa61211c78c3a4ab18e2893147cb4337f1e474",
+        "image": "https://api.grove.storage/3250ae37afdf56ff5d8067edb4aa61211c78c3a4ab18e2893147cb4337f1e474"
       },
       "attributes": {
         "artistTypes": [
@@ -5693,8 +5693,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/43.jpg",
-        "image": "https://thisartworkdoesnotexist.com/43.jpg"
+        "cover": "https://api.grove.storage/c70cc1411ba357f3576efcabf1eade1ee591df99213584e7c71f5fafbf10eec5",
+        "image": "https://api.grove.storage/c70cc1411ba357f3576efcabf1eade1ee591df99213584e7c71f5fafbf10eec5"
       },
       "attributes": {
         "artistTypes": [
@@ -5997,8 +5997,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/46.jpg",
-        "image": "https://thisartworkdoesnotexist.com/46.jpg"
+        "cover": "https://api.grove.storage/deb0ecf352600c13ad4ff4513f9c0b1027535255a1cae024c7f7a24c4ea8c363",
+        "image": "https://api.grove.storage/deb0ecf352600c13ad4ff4513f9c0b1027535255a1cae024c7f7a24c4ea8c363"
       },
       "attributes": {
         "artistTypes": [
@@ -6391,8 +6391,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/48.jpg",
-        "image": "https://thisartworkdoesnotexist.com/48.jpg"
+        "cover": "https://api.grove.storage/a47bf809875d81d174024451f50dbe1297b2da04dba27e73e531dcf68899f81c",
+        "image": "https://api.grove.storage/a47bf809875d81d174024451f50dbe1297b2da04dba27e73e531dcf68899f81c"
       },
       "attributes": {
         "artistTypes": [
@@ -6433,8 +6433,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/49.jpg",
-        "image": "https://thisartworkdoesnotexist.com/49.jpg"
+        "cover": "https://api.grove.storage/0d95783c43313ee4d5ad34f554efed1dc184ca533b09b123cda605d7ce87bab5",
+        "image": "https://api.grove.storage/0d95783c43313ee4d5ad34f554efed1dc184ca533b09b123cda605d7ce87bab5"
       },
       "attributes": {
         "artistTypes": [
@@ -6595,8 +6595,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/50.jpg",
-        "image": "https://thisartworkdoesnotexist.com/50.jpg"
+        "cover": "https://api.grove.storage/0146ec77f2af78b8ee4e249c6755c66c677a3ecade39f83a42095ff7a6706751",
+        "image": "https://api.grove.storage/0146ec77f2af78b8ee4e249c6755c66c677a3ecade39f83a42095ff7a6706751"
       },
       "attributes": {
         "artistTypes": [
@@ -6679,8 +6679,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/52.jpg",
-        "image": "https://thisartworkdoesnotexist.com/52.jpg"
+        "cover": "https://api.grove.storage/2a69fe0cc492b9593b2970e187cfb5c5af1ba6fe83822c7e8f0b1fc2f0797763",
+        "image": "https://api.grove.storage/2a69fe0cc492b9593b2970e187cfb5c5af1ba6fe83822c7e8f0b1fc2f0797763"
       },
       "attributes": {
         "artistTypes": [
@@ -6751,8 +6751,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/53.jpg",
-        "image": "https://thisartworkdoesnotexist.com/53.jpg"
+        "cover": "https://api.grove.storage/850d0a3eb6c3ae1b155245b61b3165ad16e601c4f3e622dd726a7b1fd0807adc",
+        "image": "https://api.grove.storage/850d0a3eb6c3ae1b155245b61b3165ad16e601c4f3e622dd726a7b1fd0807adc"
       },
       "attributes": {
         "artistTypes": [
@@ -6840,8 +6840,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/54.jpg",
-        "image": "https://thisartworkdoesnotexist.com/54.jpg"
+        "cover": "https://api.grove.storage/a5df9191002a7772e483dadc4df98dcbc5cfc3cb17cca6d80fc156168d23ef8f",
+        "image": "https://api.grove.storage/a5df9191002a7772e483dadc4df98dcbc5cfc3cb17cca6d80fc156168d23ef8f"
       },
       "attributes": {
         "artistTypes": [
@@ -6882,8 +6882,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/55.jpg",
-        "image": "https://thisartworkdoesnotexist.com/55.jpg"
+        "cover": "https://api.grove.storage/f0331a8b1eec3e9513b750513ab2e05d9e11149621652b49ce2c7d5290469cd2",
+        "image": "https://api.grove.storage/f0331a8b1eec3e9513b750513ab2e05d9e11149621652b49ce2c7d5290469cd2"
       },
       "attributes": {
         "artistTypes": [
@@ -7152,8 +7152,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/56.jpg",
-        "image": "https://thisartworkdoesnotexist.com/56.jpg"
+        "cover": "https://api.grove.storage/fc60f2b68eecf360e9457360f85437d88fffd2f0357b8f0a3f857372cf395d9f",
+        "image": "https://api.grove.storage/fc60f2b68eecf360e9457360f85437d88fffd2f0357b8f0a3f857372cf395d9f"
       },
       "attributes": {
         "artistTypes": [
@@ -7315,8 +7315,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/57.jpg",
-        "image": "https://thisartworkdoesnotexist.com/57.jpg"
+        "cover": "https://api.grove.storage/c3ac812068745e85ad4f19cb5cb452f37d9ace76784cf94d34e5177a7a8a9717",
+        "image": "https://api.grove.storage/c3ac812068745e85ad4f19cb5cb452f37d9ace76784cf94d34e5177a7a8a9717"
       },
       "attributes": {
         "artistTypes": [
@@ -7357,8 +7357,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/58.jpg",
-        "image": "https://thisartworkdoesnotexist.com/58.jpg"
+        "cover": "https://api.grove.storage/a84a8816e013c26626c97a38e72dbd2e86ab60088b8e917ccdea6fd20cfe3a40",
+        "image": "https://api.grove.storage/a84a8816e013c26626c97a38e72dbd2e86ab60088b8e917ccdea6fd20cfe3a40"
       },
       "attributes": {
         "artistTypes": [
@@ -7449,8 +7449,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/59.jpg",
-        "image": "https://thisartworkdoesnotexist.com/59.jpg"
+        "cover": "https://api.grove.storage/395419b717ca5ffbcf2fced9cc1afb96010566bf4ad9b1fae6dc8387d00b46b1",
+        "image": "https://api.grove.storage/395419b717ca5ffbcf2fced9cc1afb96010566bf4ad9b1fae6dc8387d00b46b1"
       },
       "attributes": {
         "artistTypes": [
@@ -7531,8 +7531,8 @@
         ]
       },
       "media": {
-        "cover": "https://thisartworkdoesnotexist.com/60.jpg",
-        "image": "https://thisartworkdoesnotexist.com/60.jpg"
+        "cover": "https://api.grove.storage/a678c9848da440dfca8a4036aa71a13f113d813d4024061adcc84fd39c539ae9",
+        "image": "https://api.grove.storage/a678c9848da440dfca8a4036aa71a13f113d813d4024061adcc84fd39c539ae9"
       },
       "attributes": {
         "artistTypes": [
@@ -7918,8 +7918,8 @@
         ]
       },
       "media": {
-        "cover": "https://example.com/tectonic-recordings.jpg",
-        "image": "https://example.com/tectonic-recordings.jpg"
+        "cover": "https://api.grove.storage/9a40f71fb0f61bea97abd61aa2364370bcf3504166f537994ea0c4ef90b0c733",
+        "image": "https://api.grove.storage/9a40f71fb0f61bea97abd61aa2364370bcf3504166f537994ea0c4ef90b0c733"
       },
       "attributes": {
         "category": "PROFILE",
@@ -8011,8 +8011,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreibwxrnckjk7klqs27v4yajzwo5gp7lbshuflezkxy2xy3prn7az54",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreibwxrnckjk7klqs27v4yajzwo5gp7lbshuflezkxy2xy3prn7az54"
+        "cover": "https://api.grove.storage/9a308db2daa94cd2e5575b82425cf6494200ee6d5144990a9310cc1ea007d228",
+        "image": "https://api.grove.storage/9a308db2daa94cd2e5575b82425cf6494200ee6d5144990a9310cc1ea007d228"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8050,8 +8050,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreih7pqaccvb3offihsayjrl42lwlgyovu3vshwwx6kr32hnl4o7mse",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreih7pqaccvb3offihsayjrl42lwlgyovu3vshwwx6kr32hnl4o7mse"
+        "cover": "https://api.grove.storage/73367ce17a9422ce7ce01bdd75c2b2789f0908c6bf0986fe40891dba58c2f248",
+        "image": "https://api.grove.storage/73367ce17a9422ce7ce01bdd75c2b2789f0908c6bf0986fe40891dba58c2f248"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8089,8 +8089,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiboe37ec4rm26tkn4suoqzbtgmv22gfx4cif7pvpotpgu6bbwbboq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiboe37ec4rm26tkn4suoqzbtgmv22gfx4cif7pvpotpgu6bbwbboq"
+        "cover": "https://api.grove.storage/cf7aeac834887fb521a9524921d8cb9c5c0ae1447a62797ae2ef64fc15a56d74",
+        "image": "https://api.grove.storage/cf7aeac834887fb521a9524921d8cb9c5c0ae1447a62797ae2ef64fc15a56d74"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8128,8 +8128,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmNa27kuhpB5rz2fokg482Lzygj6FqZ3x1JCSVsrUPg9M1",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmNa27kuhpB5rz2fokg482Lzygj6FqZ3x1JCSVsrUPg9M1"
+        "cover": "https://api.grove.storage/7a7ebafd8fb76ac8f5f0b4f457ccda0a33d367567bc7cd0b01d96d24c4550109",
+        "image": "https://api.grove.storage/7a7ebafd8fb76ac8f5f0b4f457ccda0a33d367567bc7cd0b01d96d24c4550109"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8167,8 +8167,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmPa2zubUUpoPoAh1eg8nJskbUGwA829oG7xdNgP3heJxW",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmPa2zubUUpoPoAh1eg8nJskbUGwA829oG7xdNgP3heJxW"
+        "cover": "https://api.grove.storage/4eee9c51511daa39f88a2ad155ad8aa18d6ff360bf422b4eec2c7917180deb36",
+        "image": "https://api.grove.storage/4eee9c51511daa39f88a2ad155ad8aa18d6ff360bf422b4eec2c7917180deb36"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8206,8 +8206,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/5b671c9c876d704fea05a603164ac31db15da6728e60c12e02870a6b1c00a546.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/5b671c9c876d704fea05a603164ac31db15da6728e60c12e02870a6b1c00a546.jpg"
+        "cover": "https://api.grove.storage/f2a5cef7d9f348a1392778e5d3003cb5e218ab3ddeed4694794174be970d490f",
+        "image": "https://api.grove.storage/f2a5cef7d9f348a1392778e5d3003cb5e218ab3ddeed4694794174be970d490f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8245,8 +8245,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/6a565c3524e1055a6cceae31a6221638f31810a186aa9be1e939818224284bbc.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/6a565c3524e1055a6cceae31a6221638f31810a186aa9be1e939818224284bbc.jpg"
+        "cover": "https://api.grove.storage/0583a644664fc4795fc3ae98d6ef2237801f7016a9ac129fe87342d7df2fe303",
+        "image": "https://api.grove.storage/0583a644664fc4795fc3ae98d6ef2237801f7016a9ac129fe87342d7df2fe303"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8284,8 +8284,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/b52300c5b6657fd28ccead3a4a038a8c9531a7a3290be42287cf7a01605a0522.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/b52300c5b6657fd28ccead3a4a038a8c9531a7a3290be42287cf7a01605a0522.jpg"
+        "cover": "https://api.grove.storage/b3b043fdf99b848e790e259862c2fb4acc28ae9b722b2a86009a8d415122cc80",
+        "image": "https://api.grove.storage/b3b043fdf99b848e790e259862c2fb4acc28ae9b722b2a86009a8d415122cc80"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8323,8 +8323,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/5ecbd702e8500f4ddef01424f72006fad62e1d323d7c98bce166dc8df30f4941.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/5ecbd702e8500f4ddef01424f72006fad62e1d323d7c98bce166dc8df30f4941.jpg"
+        "cover": "https://api.grove.storage/40e4a2695e3271812d040d62e8c1f292d106e60945ab8aaa2734ef076e6be28c",
+        "image": "https://api.grove.storage/40e4a2695e3271812d040d62e8c1f292d106e60945ab8aaa2734ef076e6be28c"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8362,8 +8362,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreid7etwfehzejdsuxgsg4idtjl5o2uja2j7kwjz2o7rotf437jryum",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreid7etwfehzejdsuxgsg4idtjl5o2uja2j7kwjz2o7rotf437jryum"
+        "cover": "https://api.grove.storage/fc11f08d5416f6e974ae97a6cc8992201b37cc0398a58ddba42945846e4128a8",
+        "image": "https://api.grove.storage/fc11f08d5416f6e974ae97a6cc8992201b37cc0398a58ddba42945846e4128a8"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8401,8 +8401,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreicixhcejz76dgjit6fjuokzsxxeccghnj6wtd65olpuuhmgjmb5em",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreicixhcejz76dgjit6fjuokzsxxeccghnj6wtd65olpuuhmgjmb5em"
+        "cover": "https://api.grove.storage/dbe5699add11fbf4162b53867f1fbc8b34b72e96beeedecf61557a338301e55d",
+        "image": "https://api.grove.storage/dbe5699add11fbf4162b53867f1fbc8b34b72e96beeedecf61557a338301e55d"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8440,8 +8440,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreid4hkgggn5q6l4riqu2wnr4hp2h5r7hl4h5x2r6iff7aehs6u5ecm",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreid4hkgggn5q6l4riqu2wnr4hp2h5r7hl4h5x2r6iff7aehs6u5ecm"
+        "cover": "https://api.grove.storage/2dde3f79f7f1ed0576795f886082b353f005ec56d41d67d2b39ebfb4b4a14bac",
+        "image": "https://api.grove.storage/2dde3f79f7f1ed0576795f886082b353f005ec56d41d67d2b39ebfb4b4a14bac"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8479,8 +8479,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiacbqwtlkxurwab33heqflsh77ogj3enyn2t524ept7kkd3upzcxe",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiacbqwtlkxurwab33heqflsh77ogj3enyn2t524ept7kkd3upzcxe"
+        "cover": "https://api.grove.storage/2317e2090212a45031463bed39e443ae74db7cba848ebe370c9908def9bd9953",
+        "image": "https://api.grove.storage/2317e2090212a45031463bed39e443ae74db7cba848ebe370c9908def9bd9953"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8518,8 +8518,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreidujcf74mopngw4jaracxlngtvsi63aysbrcaxfxl53cmnrkhsdtu",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreidujcf74mopngw4jaracxlngtvsi63aysbrcaxfxl53cmnrkhsdtu"
+        "cover": "https://api.grove.storage/cc8375431e23f5a4358307ef6c3d550a610e2d7fd4112e376aaacf12f9e558c6",
+        "image": "https://api.grove.storage/cc8375431e23f5a4358307ef6c3d550a610e2d7fd4112e376aaacf12f9e558c6"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8557,8 +8557,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreidarkgti76ytogg22gxfnsi2kh2jljimc33kcgnswqma6r6t6gvre",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreidarkgti76ytogg22gxfnsi2kh2jljimc33kcgnswqma6r6t6gvre"
+        "cover": "https://api.grove.storage/14975af0507aad901c1731c59b581ebec15b214166044638d0b1788c9f80b676",
+        "image": "https://api.grove.storage/14975af0507aad901c1731c59b581ebec15b214166044638d0b1788c9f80b676"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8596,8 +8596,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiak5g2lmu3j5a3kdltkkzzhl2ekajcza4qpqsxmy5zjmvnwbb7vri",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiak5g2lmu3j5a3kdltkkzzhl2ekajcza4qpqsxmy5zjmvnwbb7vri"
+        "cover": "https://api.grove.storage/06bf9ebf40e77f462a0719a970985f64fb4e4974d57467868ce6c618a2207222",
+        "image": "https://api.grove.storage/06bf9ebf40e77f462a0719a970985f64fb4e4974d57467868ce6c618a2207222"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8635,8 +8635,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreif53nadwbv2cyc4csta5wokap4hwuhnxwqraqr7kz6cftqvdkdovy",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreif53nadwbv2cyc4csta5wokap4hwuhnxwqraqr7kz6cftqvdkdovy"
+        "cover": "https://api.grove.storage/d0c378216e4436097b4c50f66f7c0633f58ad027fc2a9c78aa0d67a0af800267",
+        "image": "https://api.grove.storage/d0c378216e4436097b4c50f66f7c0633f58ad027fc2a9c78aa0d67a0af800267"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8674,8 +8674,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreif53nadwbv2cyc4csta5wokap4hwuhnxwqraqr7kz6cftqvdkdovy",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreif53nadwbv2cyc4csta5wokap4hwuhnxwqraqr7kz6cftqvdkdovy"
+        "cover": "https://api.grove.storage/d0c378216e4436097b4c50f66f7c0633f58ad027fc2a9c78aa0d67a0af800267",
+        "image": "https://api.grove.storage/d0c378216e4436097b4c50f66f7c0633f58ad027fc2a9c78aa0d67a0af800267"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8713,8 +8713,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiddlmvtdsrhrj7vn3exjynt6szteqd5lnov7kbg5idpjijrh5kov4",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiddlmvtdsrhrj7vn3exjynt6szteqd5lnov7kbg5idpjijrh5kov4"
+        "cover": "https://api.grove.storage/4912b326d9ebb11b4679706504fd1c611c7108a15218832d55a15467d7ba9803",
+        "image": "https://api.grove.storage/4912b326d9ebb11b4679706504fd1c611c7108a15218832d55a15467d7ba9803"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8752,8 +8752,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreignd34xbftov3aeszfling67z6ezrnfpo2nluisj7yzagz5jhsmf4",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreignd34xbftov3aeszfling67z6ezrnfpo2nluisj7yzagz5jhsmf4"
+        "cover": "https://api.grove.storage/fa20c0d107bfdfe5737dadc5e5ce8eea9818829aac08fc7375f1e96b729aff21",
+        "image": "https://api.grove.storage/fa20c0d107bfdfe5737dadc5e5ce8eea9818829aac08fc7375f1e96b729aff21"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8791,8 +8791,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreid63kjnlwmitkybzabyc4yxf2h5rphpv2phpt33wacqcdrkosduoa",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreid63kjnlwmitkybzabyc4yxf2h5rphpv2phpt33wacqcdrkosduoa"
+        "cover": "https://api.grove.storage/098f8ec270996a115deb218ae5e0ad1cdc84d8d22126d953b1c7d4b4afaa981b",
+        "image": "https://api.grove.storage/098f8ec270996a115deb218ae5e0ad1cdc84d8d22126d953b1c7d4b4afaa981b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8830,8 +8830,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreibowfqu4xrsphkzfiwxhvz6qxvshesz2yc2nhxtpgx3uqrc7mjhte",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreibowfqu4xrsphkzfiwxhvz6qxvshesz2yc2nhxtpgx3uqrc7mjhte"
+        "cover": "https://api.grove.storage/76929391d7f233adacfcf563f184ed843f4824a5d3b717b2b701390885b015e3",
+        "image": "https://api.grove.storage/76929391d7f233adacfcf563f184ed843f4824a5d3b717b2b701390885b015e3"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8869,8 +8869,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreicrde35z6dabvszocesw7zj63ous7gh2pc4347r6q64ubnxrsolky",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreicrde35z6dabvszocesw7zj63ous7gh2pc4347r6q64ubnxrsolky"
+        "cover": "https://api.grove.storage/1397bcccd298827cb6042c6d37bb0f6b3b6af6289197da373bb9122a2885c455",
+        "image": "https://api.grove.storage/1397bcccd298827cb6042c6d37bb0f6b3b6af6289197da373bb9122a2885c455"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8908,8 +8908,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreibryyb2l4ur4v4ngxfjuwnklcahj7xdnsrk4sgihy7fl3db4a4lgu",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreibryyb2l4ur4v4ngxfjuwnklcahj7xdnsrk4sgihy7fl3db4a4lgu"
+        "cover": "https://api.grove.storage/b20c954660b0b5c9ead93d55250edca006d6fd843215ac810f56090cd749c791",
+        "image": "https://api.grove.storage/b20c954660b0b5c9ead93d55250edca006d6fd843215ac810f56090cd749c791"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8947,8 +8947,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/afccb2178e6694cde3c9b7d757106a49a576554432adabe52bed7c493f217725.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/afccb2178e6694cde3c9b7d757106a49a576554432adabe52bed7c493f217725.jpg"
+        "cover": "https://api.grove.storage/db6f5c6880386d2f06985192c5b1763fc8736e02e5c2a713bd736211e7bb05b8",
+        "image": "https://api.grove.storage/db6f5c6880386d2f06985192c5b1763fc8736e02e5c2a713bd736211e7bb05b8"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -8986,8 +8986,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/b2a198f7324b9a9150d6062b6623e14f09de43d813c05c80f6df546ebc1ee12b.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/b2a198f7324b9a9150d6062b6623e14f09de43d813c05c80f6df546ebc1ee12b.jpg"
+        "cover": "https://api.grove.storage/f8ff23bff58ae119b0b1729f67f84385eb3e59fecc5b29e38c6867c1a68bd2d4",
+        "image": "https://api.grove.storage/f8ff23bff58ae119b0b1729f67f84385eb3e59fecc5b29e38c6867c1a68bd2d4"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9025,8 +9025,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/515ec593b51a16e0186696014904721a89081fe31dd9015aa2cb33195b911455.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/515ec593b51a16e0186696014904721a89081fe31dd9015aa2cb33195b911455.jpg"
+        "cover": "https://api.grove.storage/c96272758bf3860c4e271a3ec1d80bcba23a0f4a8360b2e00165ab0f10eaa76a",
+        "image": "https://api.grove.storage/c96272758bf3860c4e271a3ec1d80bcba23a0f4a8360b2e00165ab0f10eaa76a"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9064,8 +9064,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/9e04d612ce1c84f3d052c2f5c9785a986b53bb96adc41a6a383c5789887a3f1f.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/9e04d612ce1c84f3d052c2f5c9785a986b53bb96adc41a6a383c5789887a3f1f.jpg"
+        "cover": "https://api.grove.storage/dadfc4ed5e18469752efa45d34a3cd505b5779af8b5c4f517affd00c8d60f35d",
+        "image": "https://api.grove.storage/dadfc4ed5e18469752efa45d34a3cd505b5779af8b5c4f517affd00c8d60f35d"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9103,8 +9103,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreide3ve3xlkgubm5fl6l23c5ua7ticj5bw4c6gvdz7yocz3pfhul6i",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreide3ve3xlkgubm5fl6l23c5ua7ticj5bw4c6gvdz7yocz3pfhul6i"
+        "cover": "https://api.grove.storage/fefc08501bea058aca31477f0f1cf51c5abd9d5d43a4520e8c3da6d2cb7acf8f",
+        "image": "https://api.grove.storage/fefc08501bea058aca31477f0f1cf51c5abd9d5d43a4520e8c3da6d2cb7acf8f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9142,8 +9142,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmYc16ka4XG4k5dnpcpqMbBvJkAZBuEXF4n6t9h4KxuaUU",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmYc16ka4XG4k5dnpcpqMbBvJkAZBuEXF4n6t9h4KxuaUU"
+        "cover": "https://api.grove.storage/58e4bee24a3ce6f98f1dd3d76f41d3464be98464e7d18b7b787a83b1ae492752",
+        "image": "https://api.grove.storage/58e4bee24a3ce6f98f1dd3d76f41d3464be98464e7d18b7b787a83b1ae492752"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9181,8 +9181,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qmc3TgLkDBYFgyAeYgAQTgm9tEG9SeMtSaB8woToJeqwjm",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qmc3TgLkDBYFgyAeYgAQTgm9tEG9SeMtSaB8woToJeqwjm"
+        "cover": "https://api.grove.storage/91fd9da3775253588f2c2bc6beb5dcab4dd15445d2ce09ba0377ac7691c23c1b",
+        "image": "https://api.grove.storage/91fd9da3775253588f2c2bc6beb5dcab4dd15445d2ce09ba0377ac7691c23c1b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9220,8 +9220,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmVv13VcQ4SvoTeNqXkBc1PfXi7wYQeKn9xCgVJ5efXRAX",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmVv13VcQ4SvoTeNqXkBc1PfXi7wYQeKn9xCgVJ5efXRAX"
+        "cover": "https://api.grove.storage/f983e999d18e6e6c58a4ec84696f6e6a5b6c5eeebb05d418560bd3850ce1dd23",
+        "image": "https://api.grove.storage/f983e999d18e6e6c58a4ec84696f6e6a5b6c5eeebb05d418560bd3850ce1dd23"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9259,8 +9259,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmQ9UdXaYhdps2iWYekhzrCUhQ4syyaaivM7yEa18CShhi",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmQ9UdXaYhdps2iWYekhzrCUhQ4syyaaivM7yEa18CShhi"
+        "cover": "https://api.grove.storage/78bf196b46574974ae97b6159a58a06cdc1540bdc9f8f183e4756bba71a149c3",
+        "image": "https://api.grove.storage/78bf196b46574974ae97b6159a58a06cdc1540bdc9f8f183e4756bba71a149c3"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9298,8 +9298,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qme1rGraUp9uB6zP61DtATVqfSHCSgYm2eTrLM2rAACy3p",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qme1rGraUp9uB6zP61DtATVqfSHCSgYm2eTrLM2rAACy3p"
+        "cover": "https://api.grove.storage/323cc31a8ea7f4653719974fcb0feb1e93be80a6a3208a3fd1c6864ba3712113",
+        "image": "https://api.grove.storage/323cc31a8ea7f4653719974fcb0feb1e93be80a6a3208a3fd1c6864ba3712113"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9337,8 +9337,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmP9FMyDKHzRYthrrfwETPmdGaprfxt3bkXUTyEbLU9xRW",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmP9FMyDKHzRYthrrfwETPmdGaprfxt3bkXUTyEbLU9xRW"
+        "cover": "https://api.grove.storage/859e0c1928da959731c72637f1311c3f272509c390225b7f984ed5005b1d1149",
+        "image": "https://api.grove.storage/859e0c1928da959731c72637f1311c3f272509c390225b7f984ed5005b1d1149"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9376,8 +9376,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/a66fede372149068b620364799ad4228c4fc39e4dee90d6743a320ba20542b62.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/a66fede372149068b620364799ad4228c4fc39e4dee90d6743a320ba20542b62.jpg"
+        "cover": "https://api.grove.storage/1e869b68118df3bd04f23973c69ddc01f62522176b1928da8130664da114215b",
+        "image": "https://api.grove.storage/1e869b68118df3bd04f23973c69ddc01f62522176b1928da8130664da114215b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9415,8 +9415,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/13d7fe686afe8e573f65d302359f9203d2a88799957d256e8a981a53cacaac5f.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/13d7fe686afe8e573f65d302359f9203d2a88799957d256e8a981a53cacaac5f.jpg"
+        "cover": "https://api.grove.storage/61d28f9923504d62fb51e6a0073a88e96d6680c2c3080609292c20fd3ca59f39",
+        "image": "https://api.grove.storage/61d28f9923504d62fb51e6a0073a88e96d6680c2c3080609292c20fd3ca59f39"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9454,8 +9454,8 @@
         ]
       },
       "media": {
-        "cover": "https://ik.imagekit.io/lens/media-snapshot/fa5c73d640d132e8e1457996c37606bd5c5acf40a9bb72671b3ef6953f12272e.jpg",
-        "image": "https://ik.imagekit.io/lens/media-snapshot/fa5c73d640d132e8e1457996c37606bd5c5acf40a9bb72671b3ef6953f12272e.jpg"
+        "cover": "https://api.grove.storage/b594283961671630272c9a0a9029c57d4a057c15b48e3ccef14c185f781badb7",
+        "image": "https://api.grove.storage/b594283961671630272c9a0a9029c57d4a057c15b48e3ccef14c185f781badb7"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9493,8 +9493,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmZaRpwB6TmwLQ4gr1S8YuLTDL82TCbEzcvKo9xRMef9oS",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmZaRpwB6TmwLQ4gr1S8YuLTDL82TCbEzcvKo9xRMef9oS"
+        "cover": "https://api.grove.storage/ffd233d8bbe80cdaf435e55f4048d4bc1a8f058b104b7a561c482df6bef3b0a4",
+        "image": "https://api.grove.storage/ffd233d8bbe80cdaf435e55f4048d4bc1a8f058b104b7a561c482df6bef3b0a4"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9532,8 +9532,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreidmyech6kjeboe7urvxm2qp7nrh6t2nhw3c5kuuwhtejhy7invhza",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreidmyech6kjeboe7urvxm2qp7nrh6t2nhw3c5kuuwhtejhy7invhza"
+        "cover": "https://api.grove.storage/45d4f49692d7c6383b1771195b704b72381009b52cc2574bf91d31b62d72deeb",
+        "image": "https://api.grove.storage/45d4f49692d7c6383b1771195b704b72381009b52cc2574bf91d31b62d72deeb"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9571,8 +9571,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreic4vhqeow37wqmqxb4q6rmlxuxmwq7ga22rny34dovnb6o5oeea64",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreic4vhqeow37wqmqxb4q6rmlxuxmwq7ga22rny34dovnb6o5oeea64"
+        "cover": "https://api.grove.storage/781499993815a33d6db35789651dbb68398f235425f78f7b04ea456990815e18",
+        "image": "https://api.grove.storage/781499993815a33d6db35789651dbb68398f235425f78f7b04ea456990815e18"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9610,8 +9610,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreibryyb2l4ur4v4ngxfjuwnklcahj7xdnsrk4sgihy7fl3db4a4lgu",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreibryyb2l4ur4v4ngxfjuwnklcahj7xdnsrk4sgihy7fl3db4a4lgu"
+        "cover": "https://api.grove.storage/b20c954660b0b5c9ead93d55250edca006d6fd843215ac810f56090cd749c791",
+        "image": "https://api.grove.storage/b20c954660b0b5c9ead93d55250edca006d6fd843215ac810f56090cd749c791"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9649,8 +9649,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmbgAjwRX1CsW6zPRhSHMkYjoY9cYTgfBHHXrUneQV2fzr",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmbgAjwRX1CsW6zPRhSHMkYjoY9cYTgfBHHXrUneQV2fzr"
+        "cover": "https://api.grove.storage/ada0c9ea6406cdbf968cbe9261db2913581f11a566de2d67c0b702b6efd2c4ba",
+        "image": "https://api.grove.storage/ada0c9ea6406cdbf968cbe9261db2913581f11a566de2d67c0b702b6efd2c4ba"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9688,8 +9688,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreie4l26cihpsqzixn6rpiteo2pxtdlcbuirxrlqp5o7ztujmxwodxe",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreie4l26cihpsqzixn6rpiteo2pxtdlcbuirxrlqp5o7ztujmxwodxe"
+        "cover": "https://api.grove.storage/0530c62f6c5953ce8e6a1ba96dfad7785ec4c8e29e05c42fab81ce710bc77863",
+        "image": "https://api.grove.storage/0530c62f6c5953ce8e6a1ba96dfad7785ec4c8e29e05c42fab81ce710bc77863"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9727,8 +9727,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreie4l26cihpsqzixn6rpiteo2pxtdlcbuirxrlqp5o7ztujmxwodxe",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreie4l26cihpsqzixn6rpiteo2pxtdlcbuirxrlqp5o7ztujmxwodxe"
+        "cover": "https://api.grove.storage/0530c62f6c5953ce8e6a1ba96dfad7785ec4c8e29e05c42fab81ce710bc77863",
+        "image": "https://api.grove.storage/0530c62f6c5953ce8e6a1ba96dfad7785ec4c8e29e05c42fab81ce710bc77863"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9766,8 +9766,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiahjurqpa2u3ahy4qiwe4upgjmpkdvc46tbntlrex7nnfj523nzpq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiahjurqpa2u3ahy4qiwe4upgjmpkdvc46tbntlrex7nnfj523nzpq"
+        "cover": "https://api.grove.storage/3f3db8ade57ba21f12c29aab07e08c488bdad5f0b9cbed181ed801fed5f0c7b4",
+        "image": "https://api.grove.storage/3f3db8ade57ba21f12c29aab07e08c488bdad5f0b9cbed181ed801fed5f0c7b4"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9805,8 +9805,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreiez3qfb7g2lwwpimuqgteh6sovxjilkabchyzcuwfreczwc2hjmsq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreiez3qfb7g2lwwpimuqgteh6sovxjilkabchyzcuwfreczwc2hjmsq"
+        "cover": "https://api.grove.storage/7a92aec8e8252a901632c045e88a139befc52c1a43db6258c13e753b812cbd36",
+        "image": "https://api.grove.storage/7a92aec8e8252a901632c045e88a139befc52c1a43db6258c13e753b812cbd36"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9844,8 +9844,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreibvbmm4xiy4fbzjq6zy4o2skwyu7wdxba3aqxpmml25kbcu7hrclq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreibvbmm4xiy4fbzjq6zy4o2skwyu7wdxba3aqxpmml25kbcu7hrclq"
+        "cover": "https://api.grove.storage/310c4440a5c5ce685f339796cb134e553c3ba9816ed2bf7654bbd522ed58f7ff",
+        "image": "https://api.grove.storage/310c4440a5c5ce685f339796cb134e553c3ba9816ed2bf7654bbd522ed58f7ff"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9883,8 +9883,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qmf2qWS48jYNs9LgEiSB9RNtmDvwdSZsoajhkERXo6sXGH",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qmf2qWS48jYNs9LgEiSB9RNtmDvwdSZsoajhkERXo6sXGH"
+        "cover": "https://api.grove.storage/57afa8a7e2ccea9d1db0e04bb02b81127e7116b4186370078134f518e84719c9",
+        "image": "https://api.grove.storage/57afa8a7e2ccea9d1db0e04bb02b81127e7116b4186370078134f518e84719c9"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9922,8 +9922,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmP62TA4w2MmJahEdytBQEaq5wdyYKKh1hPgXq4ZM4vvxf",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmP62TA4w2MmJahEdytBQEaq5wdyYKKh1hPgXq4ZM4vvxf"
+        "cover": "https://api.grove.storage/d40408032ec17df9b36a257b19788ad94ab2720c777c4b011562e8b93c995174",
+        "image": "https://api.grove.storage/d40408032ec17df9b36a257b19788ad94ab2720c777c4b011562e8b93c995174"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -9961,8 +9961,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qma1KWxWh8XDo3U5sVWB36zdUiyKwzmPQ9vukAxQciKa5B",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qma1KWxWh8XDo3U5sVWB36zdUiyKwzmPQ9vukAxQciKa5B"
+        "cover": "https://api.grove.storage/3ba25b5367d04ee977b2a861a4b98b465b7891a4416547cd53b5061cb0f79883",
+        "image": "https://api.grove.storage/3ba25b5367d04ee977b2a861a4b98b465b7891a4416547cd53b5061cb0f79883"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10000,8 +10000,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmYca94igHuLn5wMJDsXp7LVHXdbcAZtxZFYcUCWaYw75F",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmYca94igHuLn5wMJDsXp7LVHXdbcAZtxZFYcUCWaYw75F"
+        "cover": "https://api.grove.storage/734abdb38b8e560eb67c325f8e9eab8c2cc3e1398c1292d02ef8942069f846eb",
+        "image": "https://api.grove.storage/734abdb38b8e560eb67c325f8e9eab8c2cc3e1398c1292d02ef8942069f846eb"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10039,8 +10039,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmWAMRC7hLNSByCJodoRuF2TTrh3mS2GRdMQDKT5LBQrH4",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmWAMRC7hLNSByCJodoRuF2TTrh3mS2GRdMQDKT5LBQrH4"
+        "cover": "https://api.grove.storage/fb7013b91fbd845833f442fcb37df94a63430133ccc64c1cf3415131805f70bd",
+        "image": "https://api.grove.storage/fb7013b91fbd845833f442fcb37df94a63430133ccc64c1cf3415131805f70bd"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10078,8 +10078,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmUbehaJcSrZrDFatzmd8oMQyCdDaL9XxwixDfWSxguMXF",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmUbehaJcSrZrDFatzmd8oMQyCdDaL9XxwixDfWSxguMXF"
+        "cover": "https://api.grove.storage/45c19b5f8613f8751a392781b82d6b215a0ef20ae6d53669098231caa4f397f4",
+        "image": "https://api.grove.storage/45c19b5f8613f8751a392781b82d6b215a0ef20ae6d53669098231caa4f397f4"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10117,8 +10117,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmX89ftSF3BUCKTr7MDZALbE1QNgWGgxH5JTH3aTMBXRVL",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmX89ftSF3BUCKTr7MDZALbE1QNgWGgxH5JTH3aTMBXRVL"
+        "cover": "https://api.grove.storage/e80ab03274017e1895db6199c8a04ffbd6734e10bb0cd544a0fcf4d792626842",
+        "image": "https://api.grove.storage/e80ab03274017e1895db6199c8a04ffbd6734e10bb0cd544a0fcf4d792626842"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10156,8 +10156,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmeCQ1ry4TU6vnzey5n8LvLLWGy9NEcGiTDa1V6YKVdixR",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmeCQ1ry4TU6vnzey5n8LvLLWGy9NEcGiTDa1V6YKVdixR"
+        "cover": "https://api.grove.storage/6b9ecb6eb118e7f2b3b42c7dd24288f4d2a2b411d3b2758437c07ab16417e51b",
+        "image": "https://api.grove.storage/6b9ecb6eb118e7f2b3b42c7dd24288f4d2a2b411d3b2758437c07ab16417e51b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10195,8 +10195,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafybeigzlqlw2d3hdkuf2yfy3sry3kpqtcqry5mwb2fpkfguiple3fmqgu",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafybeigzlqlw2d3hdkuf2yfy3sry3kpqtcqry5mwb2fpkfguiple3fmqgu"
+        "cover": "https://api.grove.storage/a7903380b8812ffe592312871d408dc3d33c8a8790301b620e8c95d4780ab4a0",
+        "image": "https://api.grove.storage/a7903380b8812ffe592312871d408dc3d33c8a8790301b620e8c95d4780ab4a0"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10234,8 +10234,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmfQw3GcUABmYJxCeRwP2XiBBEyGzvgpxs4BDS13KLPB9T",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmfQw3GcUABmYJxCeRwP2XiBBEyGzvgpxs4BDS13KLPB9T"
+        "cover": "https://api.grove.storage/9f572a26d8de7dc47329b4d28cb2d7f61ebfeaba12b47fe61e776bd827124b4f",
+        "image": "https://api.grove.storage/9f572a26d8de7dc47329b4d28cb2d7f61ebfeaba12b47fe61e776bd827124b4f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10273,8 +10273,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafybeiacresaab27mattxr3t5vg3pv2yjwr4dmeq4cxe256bs64qalsfri",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafybeiacresaab27mattxr3t5vg3pv2yjwr4dmeq4cxe256bs64qalsfri"
+        "cover": "https://api.grove.storage/2e5e901363acef4bd78e54e6855c51aa3de115f95d755a42078adca4e4571f89",
+        "image": "https://api.grove.storage/2e5e901363acef4bd78e54e6855c51aa3de115f95d755a42078adca4e4571f89"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10312,8 +10312,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmVmFw5C91oFwJwNX7Emiz3p3vyhf8jpXLRqVgJKAMeu8d",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmVmFw5C91oFwJwNX7Emiz3p3vyhf8jpXLRqVgJKAMeu8d"
+        "cover": "https://api.grove.storage/e7fae70679004ee530249e980aa73342824c9934dfcf2f87a9f9a19d18470150",
+        "image": "https://api.grove.storage/e7fae70679004ee530249e980aa73342824c9934dfcf2f87a9f9a19d18470150"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10351,8 +10351,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmcXLAeUtMpjXnuJFBaqRJ9UyvKwV7re52zRcYTXYEmf7R",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmcXLAeUtMpjXnuJFBaqRJ9UyvKwV7re52zRcYTXYEmf7R"
+        "cover": "https://api.grove.storage/42b8b76a27371931a0b14d798e99280637d6ae24afc6cd58b6bd89443dac9055",
+        "image": "https://api.grove.storage/42b8b76a27371931a0b14d798e99280637d6ae24afc6cd58b6bd89443dac9055"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10390,8 +10390,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmZ62Sg1X3r17GuSw2G7srhRhRtAZ5CTneC9SC1jxJXt6V",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmZ62Sg1X3r17GuSw2G7srhRhRtAZ5CTneC9SC1jxJXt6V"
+        "cover": "https://api.grove.storage/e9f79acee5397b9adb98dfd5e0e93bd77a15b5679d05a1be2ee2a24d96c6341e",
+        "image": "https://api.grove.storage/e9f79acee5397b9adb98dfd5e0e93bd77a15b5679d05a1be2ee2a24d96c6341e"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10429,8 +10429,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafybeibwn44quaelaxgsqim66zasluy3pbpg6mkga54bxyudodufvbc2py",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafybeibwn44quaelaxgsqim66zasluy3pbpg6mkga54bxyudodufvbc2py"
+        "cover": "https://api.grove.storage/93889467a58c9800da49424b306b75525ae7c94bb27be6818bf966a6b96d15ad",
+        "image": "https://api.grove.storage/93889467a58c9800da49424b306b75525ae7c94bb27be6818bf966a6b96d15ad"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10468,8 +10468,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmNkSZee6VxTGD4oHf5zod2H2MFv1kyF5hzJoBs7hwnG5e",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmNkSZee6VxTGD4oHf5zod2H2MFv1kyF5hzJoBs7hwnG5e"
+        "cover": "https://api.grove.storage/5ce9afea4935989ef679c4d201609e0ddfe1d6f30a249c61f7fc227aab78b504",
+        "image": "https://api.grove.storage/5ce9afea4935989ef679c4d201609e0ddfe1d6f30a249c61f7fc227aab78b504"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10507,8 +10507,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreic66cq6xamccmk2bfd5l5qnokgvcne7re7ghxvgpytxzndnfgwhpy",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreic66cq6xamccmk2bfd5l5qnokgvcne7re7ghxvgpytxzndnfgwhpy"
+        "cover": "https://api.grove.storage/c1a8dd8f5ec30e1bb4bf74b01843a6233156a557956a6e9b80bb7b993d38e863",
+        "image": "https://api.grove.storage/c1a8dd8f5ec30e1bb4bf74b01843a6233156a557956a6e9b80bb7b993d38e863"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10546,8 +10546,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafybeibjdnn3ouvjircmcof6zgd4p2ba46sfvzax4caqk5k6i2gcxnrwji",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafybeibjdnn3ouvjircmcof6zgd4p2ba46sfvzax4caqk5k6i2gcxnrwji"
+        "cover": "https://api.grove.storage/0ae1e3a0f77a88ab4f4f16f2bb7066a9412613c2abfcd7fc27c554e4591a9616",
+        "image": "https://api.grove.storage/0ae1e3a0f77a88ab4f4f16f2bb7066a9412613c2abfcd7fc27c554e4591a9616"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10585,8 +10585,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmTCsj5PUPmehJ4t74eyStXWPWhJyrD2y6VJSQd2bzSB5f",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmTCsj5PUPmehJ4t74eyStXWPWhJyrD2y6VJSQd2bzSB5f"
+        "cover": "https://api.grove.storage/0bc0f31fe6620d29c6b6b0654b52d9b4da55a3c43d7e4878b162111bbec39f1a",
+        "image": "https://api.grove.storage/0bc0f31fe6620d29c6b6b0654b52d9b4da55a3c43d7e4878b162111bbec39f1a"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10624,8 +10624,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmedHg3xCs6dqkPzqp5XVmwaJnRNS6SbHXgvBHFLqbUA9x",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmedHg3xCs6dqkPzqp5XVmwaJnRNS6SbHXgvBHFLqbUA9x"
+        "cover": "https://api.grove.storage/2edb2b0c313ce68c3bf654abbdde20643ed6fa8d397b5be6094edc66b26a26f3",
+        "image": "https://api.grove.storage/2edb2b0c313ce68c3bf654abbdde20643ed6fa8d397b5be6094edc66b26a26f3"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10663,8 +10663,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qmcz1EM62mqePS699ViRZ5Prowc25jW3edN4Eh5aFLXRMQ",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qmcz1EM62mqePS699ViRZ5Prowc25jW3edN4Eh5aFLXRMQ"
+        "cover": "https://api.grove.storage/90c8b444e50e8a82507dd88634c7347e6c2ffeeca0ac361aa1ceccc3aa8c2a47",
+        "image": "https://api.grove.storage/90c8b444e50e8a82507dd88634c7347e6c2ffeeca0ac361aa1ceccc3aa8c2a47"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10702,8 +10702,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmQ7wwJDc1ifQRPujSzuGjAt9piJfrT48ZzewwY4YaLz1G",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmQ7wwJDc1ifQRPujSzuGjAt9piJfrT48ZzewwY4YaLz1G"
+        "cover": "https://api.grove.storage/d7706e8e77b88f0ea3a94978580327ddaa295bb49095ce6b7bf345f885bf314f",
+        "image": "https://api.grove.storage/d7706e8e77b88f0ea3a94978580327ddaa295bb49095ce6b7bf345f885bf314f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10741,8 +10741,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmWrmmmXByA98u5hNJLju8CQoRr6j5NXJnoX75XAa7UydG",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmWrmmmXByA98u5hNJLju8CQoRr6j5NXJnoX75XAa7UydG"
+        "cover": "https://api.grove.storage/5ebf8231e67ffce280eba438239361329a9b18518f4972f0ea55a4661b078ab7",
+        "image": "https://api.grove.storage/5ebf8231e67ffce280eba438239361329a9b18518f4972f0ea55a4661b078ab7"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10780,8 +10780,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmZ1WKeGVsdzG8pHNbXA3BpUjJty6aeb94xmrCqQdEgQei",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmZ1WKeGVsdzG8pHNbXA3BpUjJty6aeb94xmrCqQdEgQei"
+        "cover": "https://api.grove.storage/a5dae43801a398a9640a71a8098f04290018a499b12acab48310003215ca2c2b",
+        "image": "https://api.grove.storage/a5dae43801a398a9640a71a8098f04290018a499b12acab48310003215ca2c2b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10819,8 +10819,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmbJv35DvsUUdS1AyxbzsYZdr85TZFR7y8fYnFmyhYwu9p",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmbJv35DvsUUdS1AyxbzsYZdr85TZFR7y8fYnFmyhYwu9p"
+        "cover": "https://api.grove.storage/f4fe54d468bb72d9cb55c1e07a035d92e826baeee96e0bdca9432024b70ad7e8",
+        "image": "https://api.grove.storage/f4fe54d468bb72d9cb55c1e07a035d92e826baeee96e0bdca9432024b70ad7e8"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10858,8 +10858,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmUXKbpTS96Z81RELL3w1qggwW5PDAet6DM3j4iBmDD6Gz",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmUXKbpTS96Z81RELL3w1qggwW5PDAet6DM3j4iBmDD6Gz"
+        "cover": "https://api.grove.storage/985cd4171e7c261a99e85d1753ab6c1ebfe86c4cb078f379cb2ec67383650637",
+        "image": "https://api.grove.storage/985cd4171e7c261a99e85d1753ab6c1ebfe86c4cb078f379cb2ec67383650637"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10897,8 +10897,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmfRPLx94Lrofps217tpJWSjgGAHrcSb4tQu7HxwwjoCds",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmfRPLx94Lrofps217tpJWSjgGAHrcSb4tQu7HxwwjoCds"
+        "cover": "https://api.grove.storage/029c2eddafd0a5853b1780bbb57ef8062ad60a80fd750ddd904e55f8054d3fa8",
+        "image": "https://api.grove.storage/029c2eddafd0a5853b1780bbb57ef8062ad60a80fd750ddd904e55f8054d3fa8"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10936,8 +10936,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmTfYnY8SJUL1GyUKdqdYNeGuhV67aexoK1a2HfbVYnBTN",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmTfYnY8SJUL1GyUKdqdYNeGuhV67aexoK1a2HfbVYnBTN"
+        "cover": "https://api.grove.storage/f9e29507a7be752eed9f4c2812e1ca3a305326f4575ce88168455493f13b7ac3",
+        "image": "https://api.grove.storage/f9e29507a7be752eed9f4c2812e1ca3a305326f4575ce88168455493f13b7ac3"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -10975,8 +10975,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmSmnBXHhysYadsiDa8e8jK7zeezNBcUjFaHgi1Ro1cNKy",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmSmnBXHhysYadsiDa8e8jK7zeezNBcUjFaHgi1Ro1cNKy"
+        "cover": "https://api.grove.storage/a97f48ecaceb59cb6fc5dbbb666def7fa3566f03d8d2d1c45de06add8721f209",
+        "image": "https://api.grove.storage/a97f48ecaceb59cb6fc5dbbb666def7fa3566f03d8d2d1c45de06add8721f209"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11014,8 +11014,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaLV1hueveiGhcMARzjLx7RiJvNJa1kr6sJVR7XN7pkCq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaLV1hueveiGhcMARzjLx7RiJvNJa1kr6sJVR7XN7pkCq"
+        "cover": "https://api.grove.storage/3e57788564cffd0c7e65780eb88812650fd42488afa67cd1b34c79534bc7f4db",
+        "image": "https://api.grove.storage/3e57788564cffd0c7e65780eb88812650fd42488afa67cd1b34c79534bc7f4db"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11053,8 +11053,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaQLWP5ECcTrL8kvhqyCqKiHsj99NYzGLH7i6hAduxwqq",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaQLWP5ECcTrL8kvhqyCqKiHsj99NYzGLH7i6hAduxwqq"
+        "cover": "https://api.grove.storage/f4a4563158326fb3ecb9fd76cd522de95dd60a05b5ad84f9b134a99152375c39",
+        "image": "https://api.grove.storage/f4a4563158326fb3ecb9fd76cd522de95dd60a05b5ad84f9b134a99152375c39"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11092,8 +11092,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmT1qpWFAxYaDm8awbdam4QLM23T4GfjimckKmt2WrA8xs",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmT1qpWFAxYaDm8awbdam4QLM23T4GfjimckKmt2WrA8xs"
+        "cover": "https://api.grove.storage/ee1883d02d791710de907f3a011bf62d175ea0485fc7b1daabaf8a7b0026170c",
+        "image": "https://api.grove.storage/ee1883d02d791710de907f3a011bf62d175ea0485fc7b1daabaf8a7b0026170c"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11131,8 +11131,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmPg3dokHjCVkAge5A1HYuD6P2y1tqfTzW2wGxU7EXMo7e",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmPg3dokHjCVkAge5A1HYuD6P2y1tqfTzW2wGxU7EXMo7e"
+        "cover": "https://api.grove.storage/9f1998897cbd3186c15e034b3eab7709f8e3811b02e29bfc9e020c070856874f",
+        "image": "https://api.grove.storage/9f1998897cbd3186c15e034b3eab7709f8e3811b02e29bfc9e020c070856874f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11170,8 +11170,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaySoF98zPR2fo2e5CESFJFanbsFdH4Xrh9Y4Uvi796a4",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaySoF98zPR2fo2e5CESFJFanbsFdH4Xrh9Y4Uvi796a4"
+        "cover": "https://api.grove.storage/44f5080dca25736c5d209b5bcd4ce45e61f9cc41b73b0e92deca0c202f279807",
+        "image": "https://api.grove.storage/44f5080dca25736c5d209b5bcd4ce45e61f9cc41b73b0e92deca0c202f279807"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11209,8 +11209,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qmc8U6wCRC7sDMRyCoTFvd1SFiWszYYuaffvyho7cecgxe",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qmc8U6wCRC7sDMRyCoTFvd1SFiWszYYuaffvyho7cecgxe"
+        "cover": "https://api.grove.storage/596be47cf4946c5ab34ccb22cbc6dbffaae25c3021114747d7f9cadac6718084",
+        "image": "https://api.grove.storage/596be47cf4946c5ab34ccb22cbc6dbffaae25c3021114747d7f9cadac6718084"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11248,8 +11248,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmSES6dXmNBevxoCtBGtLkCcKZUoDQcp5ATL9fKBUPLeZB",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmSES6dXmNBevxoCtBGtLkCcKZUoDQcp5ATL9fKBUPLeZB"
+        "cover": "https://api.grove.storage/8578e6ee7325304f0720f7106a9c94dfbb96538f136308bc792d865159a9bd16",
+        "image": "https://api.grove.storage/8578e6ee7325304f0720f7106a9c94dfbb96538f136308bc792d865159a9bd16"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11287,8 +11287,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmQ2KKsX197mWoXGVgxygxUHXQZBbGCjPPW3njH328FT5B",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmQ2KKsX197mWoXGVgxygxUHXQZBbGCjPPW3njH328FT5B"
+        "cover": "https://api.grove.storage/e5b5f956d771b9a0368de8e0b0588a5e9260f49d90d511276da7817be65f6df1",
+        "image": "https://api.grove.storage/e5b5f956d771b9a0368de8e0b0588a5e9260f49d90d511276da7817be65f6df1"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11326,8 +11326,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmUYBfeTDCuzDDs9vbw68kibPqat1SzWqw27FsZmwJ2vt7",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmUYBfeTDCuzDDs9vbw68kibPqat1SzWqw27FsZmwJ2vt7"
+        "cover": "https://api.grove.storage/ccc41b4a5859bccdf3fe58fa5eeed5bfcd390dfbf8765446b4e6eb114f89415f",
+        "image": "https://api.grove.storage/ccc41b4a5859bccdf3fe58fa5eeed5bfcd390dfbf8765446b4e6eb114f89415f"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11365,8 +11365,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qmc8ax2Pbn9W7aznqRd5xitBNj52kFAvD9qTnvi9u5M2Ws",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qmc8ax2Pbn9W7aznqRd5xitBNj52kFAvD9qTnvi9u5M2Ws"
+        "cover": "https://api.grove.storage/dd7333d3dc5e117b7d71740e67fbeb338ed2f5e23f9ddcafbd09ff1089665b09",
+        "image": "https://api.grove.storage/dd7333d3dc5e117b7d71740e67fbeb338ed2f5e23f9ddcafbd09ff1089665b09"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11404,8 +11404,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmPgiNCcQFjCigsAG6s4VcATUa8wGZksuQdQsx2KJKLBue",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmPgiNCcQFjCigsAG6s4VcATUa8wGZksuQdQsx2KJKLBue"
+        "cover": "https://api.grove.storage/6d5c8acbf686700fa750f313c3621e37e077fff93612a289f59bc681abac7c1c",
+        "image": "https://api.grove.storage/6d5c8acbf686700fa750f313c3621e37e077fff93612a289f59bc681abac7c1c"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11443,8 +11443,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmVyHhfetGUCL9ijDXnd4gTHFCBZUHvwzDZaQ282eohG94",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmVyHhfetGUCL9ijDXnd4gTHFCBZUHvwzDZaQ282eohG94"
+        "cover": "https://api.grove.storage/462acbf9cd3483be0a0314e6030c3c2a038cfe6fe9f0d109a61468d2dbd3af86",
+        "image": "https://api.grove.storage/462acbf9cd3483be0a0314e6030c3c2a038cfe6fe9f0d109a61468d2dbd3af86"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11482,8 +11482,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmXzoA4ghQajKxdep9a53bbkzndsUhcZe4JdwfMnBFhv71",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmXzoA4ghQajKxdep9a53bbkzndsUhcZe4JdwfMnBFhv71"
+        "cover": "https://api.grove.storage/46e5ba72d3da0870be91e26cb62c795c0ccbcfca33400cf83a582a7f2fbd9618",
+        "image": "https://api.grove.storage/46e5ba72d3da0870be91e26cb62c795c0ccbcfca33400cf83a582a7f2fbd9618"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11521,8 +11521,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaxXaWwsfYSYQMGwotpo6jiKs9agbRFgHxWmWSXRXRFZH",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaxXaWwsfYSYQMGwotpo6jiKs9agbRFgHxWmWSXRXRFZH"
+        "cover": "https://api.grove.storage/6d2f0d28ffd92048ad0f99764365c2d785edb0c8fa777da3476c446bc1f985af",
+        "image": "https://api.grove.storage/6d2f0d28ffd92048ad0f99764365c2d785edb0c8fa777da3476c446bc1f985af"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11560,8 +11560,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/Qme8684kQDw1uML5r58mJDWyN9om66JwskamXCob7UA6mD",
-        "image": "https://gw.ipfs-lens.dev/ipfs/Qme8684kQDw1uML5r58mJDWyN9om66JwskamXCob7UA6mD"
+        "cover": "https://api.grove.storage/43509a604837d74b4bf498c86b2c31c15da867022d88de156c533893661a826c",
+        "image": "https://api.grove.storage/43509a604837d74b4bf498c86b2c31c15da867022d88de156c533893661a826c"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11599,8 +11599,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmUYVvH8XMUz1rgbzrGT6wjaZJDL1cZuqp17zNkpEqLD7Q",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmUYVvH8XMUz1rgbzrGT6wjaZJDL1cZuqp17zNkpEqLD7Q"
+        "cover": "https://api.grove.storage/3009e1dbd294e59d47d40a30f980a4db6a001916669f79ac8450d0f2317d1016",
+        "image": "https://api.grove.storage/3009e1dbd294e59d47d40a30f980a4db6a001916669f79ac8450d0f2317d1016"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11638,8 +11638,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmU6aHWTmver8EzXuoq8qiH8fqaQh4jy5tCkJSfp1Q9YDL",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmU6aHWTmver8EzXuoq8qiH8fqaQh4jy5tCkJSfp1Q9YDL"
+        "cover": "https://api.grove.storage/013b85c88d48a4552f04311481754d97e0c6e3f4843d81259f858b25009a2285",
+        "image": "https://api.grove.storage/013b85c88d48a4552f04311481754d97e0c6e3f4843d81259f858b25009a2285"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11677,8 +11677,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaKeURjLns8QQ5gK4XZRFbtdeqdsq6Wukvu6vDB2A6ffv",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaKeURjLns8QQ5gK4XZRFbtdeqdsq6Wukvu6vDB2A6ffv"
+        "cover": "https://api.grove.storage/be320286dcfe45c0641519b0cceabc12b2bed4e49effa2d4f3b684a776dfcdba",
+        "image": "https://api.grove.storage/be320286dcfe45c0641519b0cceabc12b2bed4e49effa2d4f3b684a776dfcdba"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11716,8 +11716,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafybeif4amkkovdtpv6lduxlfifjgkrr63lkst6jvrvlq4bf7blxyf7g6m",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafybeif4amkkovdtpv6lduxlfifjgkrr63lkst6jvrvlq4bf7blxyf7g6m"
+        "cover": "https://api.grove.storage/fa7e3f6f5145169214b5bbc376355cac03f6c93d4bf357f22dfd59d7ed5ea295",
+        "image": "https://api.grove.storage/fa7e3f6f5145169214b5bbc376355cac03f6c93d4bf357f22dfd59d7ed5ea295"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11755,8 +11755,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmTripu6gwou84TvtQ9rTkPQw5X6s22JmcDG9FbFKkJS46",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmTripu6gwou84TvtQ9rTkPQw5X6s22JmcDG9FbFKkJS46"
+        "cover": "https://api.grove.storage/91d8a86d2b99d1a7ffce41ce49fb5c3a7e778ed252d55675a2d40598cf8ac412",
+        "image": "https://api.grove.storage/91d8a86d2b99d1a7ffce41ce49fb5c3a7e778ed252d55675a2d40598cf8ac412"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11794,8 +11794,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmaAAXbdRRb9cWQ1XszAVGmbq6mv1FhTwaXm7NE9bL48F7",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmaAAXbdRRb9cWQ1XszAVGmbq6mv1FhTwaXm7NE9bL48F7"
+        "cover": "https://api.grove.storage/249237ce9b0fb56d321d299899c19cf282a83fcf0cb6f80c24c8f1a267d4f9b6",
+        "image": "https://api.grove.storage/249237ce9b0fb56d321d299899c19cf282a83fcf0cb6f80c24c8f1a267d4f9b6"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11833,8 +11833,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmY6evAFqxQw2AnNUKEJXURKXEBUZTqNH7XJPkNwrKRU1Z",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmY6evAFqxQw2AnNUKEJXURKXEBUZTqNH7XJPkNwrKRU1Z"
+        "cover": "https://api.grove.storage/bf99a1163226309dc2c22eb1da2253063b23df481ed450589bc67880ae29413a",
+        "image": "https://api.grove.storage/bf99a1163226309dc2c22eb1da2253063b23df481ed450589bc67880ae29413a"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11872,8 +11872,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmZe9HLMvczhTdyuaP4n3VrPKsrGuTKC7H1Z5AmSh3V5sa",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmZe9HLMvczhTdyuaP4n3VrPKsrGuTKC7H1Z5AmSh3V5sa"
+        "cover": "https://api.grove.storage/1b7bec9905406e46672ef4cc4d8bcf4093b5e2c46ab49c08471126904da240c1",
+        "image": "https://api.grove.storage/1b7bec9905406e46672ef4cc4d8bcf4093b5e2c46ab49c08471126904da240c1"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11911,8 +11911,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmcX7aditYswUFYJ2epTV3kPwtcqZ1vazuCucJWttbthuw",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmcX7aditYswUFYJ2epTV3kPwtcqZ1vazuCucJWttbthuw"
+        "cover": "https://api.grove.storage/6dfb280b663f74711d129605e572706c13db8fb8e449a71edbcf3aca43d1a7bf",
+        "image": "https://api.grove.storage/6dfb280b663f74711d129605e572706c13db8fb8e449a71edbcf3aca43d1a7bf"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11950,8 +11950,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmVTaAW88BqyQKCmvHGfF84ygmacLA5YzanE9kF7Kx8AHF",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmVTaAW88BqyQKCmvHGfF84ygmacLA5YzanE9kF7Kx8AHF"
+        "cover": "https://api.grove.storage/4199f76d20373c3619b93ee5ab2f16da739af0fe5966d6ae884f8c48c6dfb71b",
+        "image": "https://api.grove.storage/4199f76d20373c3619b93ee5ab2f16da739af0fe5966d6ae884f8c48c6dfb71b"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -11989,8 +11989,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmPsNkHFLeCy26297ifPNDh4sY9eNz7CH6mtFRKQ8dG9bu",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmPsNkHFLeCy26297ifPNDh4sY9eNz7CH6mtFRKQ8dG9bu"
+        "cover": "https://api.grove.storage/a96357fa08cddac3eb4bc192e4976da51cbf20d9ca1828447d8041fd7c3669b5",
+        "image": "https://api.grove.storage/a96357fa08cddac3eb4bc192e4976da51cbf20d9ca1828447d8041fd7c3669b5"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -12028,8 +12028,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/bafkreianfmpvhmx5afukfbybodkf6rlcqir776erv775mz6k3yukktnnd4",
-        "image": "https://gw.ipfs-lens.dev/ipfs/bafkreianfmpvhmx5afukfbybodkf6rlcqir776erv775mz6k3yukktnnd4"
+        "cover": "https://api.grove.storage/cc88f3b48305de6ede01081f98945954a3ea7856ad0cf65d8092b5c7c42e3f76",
+        "image": "https://api.grove.storage/cc88f3b48305de6ede01081f98945954a3ea7856ad0cf65d8092b5c7c42e3f76"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -12067,8 +12067,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmbEDFTjLYqSigmpGg42jors1xmiQCBtqLmsxyFnhYnVFA",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmbEDFTjLYqSigmpGg42jors1xmiQCBtqLmsxyFnhYnVFA"
+        "cover": "https://api.grove.storage/d808023ef3cddc438f249f682cd2f75e76b8197caa58f82f927a0defd3e8ac96",
+        "image": "https://api.grove.storage/d808023ef3cddc438f249f682cd2f75e76b8197caa58f82f927a0defd3e8ac96"
       },
       "attributes": {
         "category": "ARTICLE",
@@ -12106,8 +12106,8 @@
         ]
       },
       "media": {
-        "cover": "https://gw.ipfs-lens.dev/ipfs/QmfLULaBPUPYhjpgWLcbEFJUtrLAf6dciMd9PvKAKbwkHc",
-        "image": "https://gw.ipfs-lens.dev/ipfs/QmfLULaBPUPYhjpgWLcbEFJUtrLAf6dciMd9PvKAKbwkHc"
+        "cover": "https://api.grove.storage/6b8ccd824f039206e0263e8d1468a5fa5184e1c34a20210b683c1513299a3511",
+        "image": "https://api.grove.storage/6b8ccd824f039206e0263e8d1468a5fa5184e1c34a20210b683c1513299a3511"
       },
       "attributes": {
         "category": "ARTICLE",

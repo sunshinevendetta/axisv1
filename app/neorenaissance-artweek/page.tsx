@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://axis.show/neorenaissance-artweek/poster-horizontal.png",
+        url: "https://api.grove.storage/aab8004b729924329cf4221a0dcc427776144119cce134421acc10d9e2c874d2",
         width: 1402,
         height: 1122,
         alt: "Official Neo Renaissance campaign poster",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["https://axis.show/neorenaissance-artweek/poster-horizontal.png"],
+    images: ["https://api.grove.storage/aab8004b729924329cf4221a0dcc427776144119cce134421acc10d9e2c874d2"],
   },
 };
 

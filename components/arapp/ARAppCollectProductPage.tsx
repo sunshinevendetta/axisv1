@@ -17,6 +17,7 @@ import { encodeFunctionData } from "viem";
 import { base, baseSepolia } from "wagmi/chains";
 import { type ARAppCollectDrop, type ARAppCollectStatus, type EpisodeConfig } from "@/src/lib/arapp-collect";
 import ModelViewer from "@/components/arapp/ModelViewer";
+import { detectMediaKind } from "@/src/lib/media-kind";
 
 const PAYMASTER_URL = process.env.NEXT_PUBLIC_PAYMASTER_URL;
 
@@ -73,14 +74,6 @@ function getCallsStatusId(value: { id?: string } | string | undefined): string {
 type ViewMode = "image" | "model" | "video";
 
 type Props = { drop: ARAppCollectDrop; episode: EpisodeConfig; isContractDeployed?: boolean };
-
-function detectMediaKind(url: string) {
-  const normalized = url.split("?")[0].toLowerCase();
-  if (!normalized) return "none";
-  if (normalized.endsWith(".glb") || normalized.endsWith(".gltf")) return "model";
-  if (normalized.endsWith(".mp4") || normalized.endsWith(".webm") || normalized.endsWith(".mov") || normalized.endsWith(".m4v")) return "video";
-  return "other";
-}
 
 export default function ARAppCollectProductPage({ drop, episode, isContractDeployed = false }: Props) {
   const [isMounted, setIsMounted] = useState(false);

@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Bingo";
-  src: url("/fonts/BINGO.woff2") format("woff2"), url("/fonts/BINGO.TTF") format("truetype");
+  src: url("https://api.grove.storage/07388d0baa70e823f853e0fafda997b6955938bedbd31cc979072b99feced4fe") format("woff2"), url("https://api.grove.storage/59e91b4bb7cd2b4bd64785bfeda357819c9f2782dab6991af9904ba2a2b2a5ee") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Bingo";
-  src: url("/fonts/BINGO-ITALIC.woff2") format("woff2");
+  src: url("https://api.grove.storage/8eec9b02f3dc6dcc6ff83fc3ff59a42e08045863c8d65c728fc258b27a759cf8") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;

@@ -14,7 +14,7 @@ const PROPOSAL_JSON_LD = {
     },
   },
   author: { "@type": "Organization", name: "AXIS", url: "https://axis.show" },
-  image: "https://axis.show/tradingtournament/baroriente.jpg",
+  image: "https://api.grove.storage/b29194f861d74f7a1e6de0d103ab190faf071753b5f47890ecbaeda416a862e0",
 };
 
 export default function TradingTournamentContent() {

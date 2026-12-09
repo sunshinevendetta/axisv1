@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     url: "https://axis.show/posadacasaluma",
     images: [
       {
-        url: "/posadacasaluma/poster.jpg",
+        url: "https://api.grove.storage/a4ca0277c7b8378ecad0dd877db4e0fa3e78ce302cf0693a207a2e7606374874",
         width: 800,
         height: 1200,
         alt: "Posada Casa Luma",

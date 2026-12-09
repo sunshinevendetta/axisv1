@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import type { CircleMarker as CircleMarkerType, Map as LeafletMap } from "leaflet";
-import "leaflet/dist/leaflet.css";
+import type { FeatureCollection } from "geojson";
+import "./leaflet.css";
 
 const COUNTRY_CENTROIDS: Record<string, [number, number]> = {
   GB: [54, -2], DE: [51, 10], NL: [52, 5], FR: [46, 2], BE: [50, 4], PL: [52, 20],
@@ -68,11 +69,21 @@ export default function WorldMap({ countryPlays, height = 180, mode = "compact",
       });
       mapRef.current = map;
 
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png", {
-        attribution: "&copy; OpenStreetMap &copy; CARTO",
-        subdomains: "abcd",
-        maxZoom: 19,
-      }).addTo(map);
+      // Vector geography keeps the basemap on Grove without external image tiles.
+      void fetch("https://api.grove.storage/aca42f7c238e2e53a12474ada81b334432e365d6c4829a3282729e39b4cd2a3b")
+        .then((response) => {
+          if (!response.ok) throw new Error("Map geography could not be loaded");
+          return response.json() as Promise<FeatureCollection>;
+        })
+        .then((geography) => {
+          if (cancelled) return;
+          L.geoJSON(geography, {
+            style: { color: "#292d36", weight: 0.7, fillColor: "#171b23", fillOpacity: 1 },
+            interactive: false,
+            attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+          }).addTo(map).bringToBack();
+        })
+        .catch((error: unknown) => console.error("World map:", error));
 
       for (const [code, intensity] of entries) {
         const [lat, lon] = COUNTRY_CENTROIDS[code];

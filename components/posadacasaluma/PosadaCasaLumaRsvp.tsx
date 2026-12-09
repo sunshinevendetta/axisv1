@@ -20,7 +20,7 @@ export default function PosadaCasaLumaRsvp() {
     <main className="relative isolate min-h-screen w-full overflow-hidden bg-black text-white">
       <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
         <Image
-          src="/posadacasaluma/poster.jpg"
+          src="https://api.grove.storage/a4ca0277c7b8378ecad0dd877db4e0fa3e78ce302cf0693a207a2e7606374874"
           alt=""
           fill
           priority
@@ -39,7 +39,7 @@ export default function PosadaCasaLumaRsvp() {
           className="absolute inset-0 opacity-[0.16] mix-blend-overlay"
           style={{
             backgroundImage:
-              "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\")",
+              "url(\"https://api.grove.storage/88a96954953f036cbc244b910b1fe22c6def390199b5cad8ada4199aafec1af4\")",
           }}
         />
         <div className="absolute inset-0 opacity-[0.05] [background-image:repeating-linear-gradient(0deg,#fff_0,#fff_1px,transparent_1px,transparent_3px)]" />
@@ -66,7 +66,7 @@ export default function PosadaCasaLumaRsvp() {
             aria-label="Go to AXIS home"
             className="inline-flex items-center gap-2.5 text-[10px] uppercase tracking-[0.34em] text-white/60 transition hover:text-white"
           >
-            <Image src="/logow.png" alt="" width={84} height={26} className="h-6 w-auto opacity-90" priority />
+            <Image src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f" alt="" width={84} height={26} className="h-6 w-auto opacity-90" priority />
           </Link>
           <span
             className="rounded-full border px-3 py-1 text-[9px] uppercase tracking-[0.3em] backdrop-blur"
@@ -106,8 +106,8 @@ export default function PosadaCasaLumaRsvp() {
           >
             <div className="relative h-full w-full overflow-hidden rounded-[26px] bg-black/30 backdrop-blur-sm">
               <ModelViewer
-                src="/posadacasaluma/poster.glb"
-                poster="/posadacasaluma/poster.jpg"
+                src="https://api.grove.storage/fcfc509b18543ffb410024a0e8a7bb3f10c111318ba52b93ae20fd3fa7d518f3"
+                poster="https://api.grove.storage/a4ca0277c7b8378ecad0dd877db4e0fa3e78ce302cf0693a207a2e7606374874"
                 alt="PosadaCasaLuma 3D poster"
                 className="!rounded-[26px] !bg-transparent"
               />

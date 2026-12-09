@@ -53,7 +53,7 @@ const EVENT_SERIES_JSON_LD = {
     name: "AXIS",
     url: "https://axis.show",
   },
-  image: "https://axis.show/neorenaissanceextended/og-circuit.png",
+  image: "https://api.grove.storage/4c7b75c8fe78ffb554a0adbe2d0f607b5028d91af7a6b0673aea391bbfa9c6c2",
   subEvent: CIRCUIT_EVENTS,
 };
 

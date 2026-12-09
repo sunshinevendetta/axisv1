@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "prebuild": "node -e \"require('node:fs').rmSync('.next', { recursive: true, force: true, maxRetries: 5, retryDelay: 250 })\"",
+    "prebuild": "npm run media:check && node scripts/prepare-build.mjs",
+    "media:check": "node scripts/check-grove-media.mjs",
+    "postbuild": "node scripts/check-grove-media.mjs --build",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

@@ -94,7 +94,7 @@ export default function Logo3dProjectionClaude() {
 
     const loader = new GLTFLoader();
     loader.load(
-      "/models/logo.glb",
+      "https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc",
       (gltf) => {
         gltf.scene.traverse((child) => {
           if (!(child instanceof THREE.Mesh)) return;

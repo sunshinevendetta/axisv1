@@ -2,11 +2,7 @@ import type { NextConfig } from "next";
 import path from "path";
 
 const nextConfig: NextConfig = {
-  outputFileTracingIncludes: {
-    "/api/stripe/webhook": ["./public/logow.png"],
-    "/api/tickets/admin": ["./public/logow.png"],
-    "/api/posadademo": ["./public/logow.png"],
-  },
+  distDir: process.env.AXIS_NEXT_DIST_DIR || ".next",
   async headers() {
     return ["/tickets/:path*", "/posadademo/:path*", "/api/tickets/:path*", "/api/posadademo/:path*"].map((source) => ({ source, headers: [
       { key: "Referrer-Policy", value: "no-referrer" },
@@ -17,6 +13,7 @@ const nextConfig: NextConfig = {
   eslint: { ignoreDuringBuilds: true },
   transpilePackages: ["hydra-synth", "jsmediatags"],
   images: {
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "images.lumacdn.com" },
       // NFT metadata image hosts

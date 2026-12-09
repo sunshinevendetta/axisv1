@@ -108,7 +108,7 @@ export async function POST(req: NextRequest) {
             <tr>
               <td align="center" style="padding: 40px 0 20px;">
                 <img
-                  src="https://axis.show/logow.png"
+                  src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f"
                   alt="AXIS Logo"
                   width="180"
                   style="display:block; max-width:180px; height:auto;"

@@ -1,3 +1,62 @@
+function groveMediaUrl(key) {
+  var urls = {
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/intervene.png": "https://api.grove.storage/8e0934bb2dfc7f0747fb6ebb8e7682a10f330d8d092dda8ccc5d750ebdfce027",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/intervene.svg": "https://api.grove.storage/63d04e87d36bd431796797a7cdc10cf761d5554475c9c36024bf3f3d627fa3a4",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/check-in.png": "https://api.grove.storage/2b5c4b2e3b8b8bad1e2707bc36b539c06162e754173d8a32efb6151666ed0adb",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/check-in.svg": "https://api.grove.storage/c98b50a84f296f050879d2cd5c412cddcb81bb38fe85298f6d1099c8099b170d",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/complete.png": "https://api.grove.storage/56ad61f3bfc1aa351e9ce22fd3f96c6c437488cc8c3443fd31e7a9831bd91f93",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/complete.svg": "https://api.grove.storage/2790b9afec312171fed9e92624dfe4c49bb4e79f5645758b01f47a53429376f6",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/collect.png": "https://api.grove.storage/5bc5eca77a117d9c423fcdc67623c05c8d73073c7694934febf749f15233a5a4",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/collect.svg": "https://api.grove.storage/61aaa96f216c2d2f388e1086711c4141476e9f10d26dde94010ad80000f13c8e",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/connect.png": "https://api.grove.storage/349afb0fc966dcc966eb55beaa2ebf9c832c9014e357d09f9b7b4e806c5e319b",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/connect.svg": "https://api.grove.storage/21ed15b6f1814d9ebe73f4eb72f14b60d4fabab3f4dcf17c4a4e309aa58a7e2c",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/create.png": "https://api.grove.storage/b2558f7498eaf9791988397d109e4874a50a767ab2fb84eb56f9c8bdca74049e",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/create.svg": "https://api.grove.storage/15e5708b5c4b385c71e8fd9a3d61a139ddf1e01bb1bb4f3202af23daee3a0d36",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/stream.png": "https://api.grove.storage/4242e205448241632988332b5ccbe3539acfb9c4cd24c53bb82f5aa34870d59b",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/stream.svg": "https://api.grove.storage/d3c15b78c30a6237fe404a96b3e872611b3b5883be45781ce0d142b7bfa5df59",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/collector.png": "https://api.grove.storage/5626111801b355c1984e8378d438f6d09a8ac3a72563460e961309a32ac258e3",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/collector.svg": "https://api.grove.storage/0f334b5fd6c37bbc3a4c6f4ba9941a84442d78ad9a54a5815a5b279c5d5cb9f7",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/operator.png": "https://api.grove.storage/15611c2763e9d1b099424e3c1a42ea819709983a905cbc79302e0b9eaf7b4be2",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/operator.svg": "https://api.grove.storage/63127426d467b11c7a7ab9b0023f8abea6c02c78caf1d7fb197236ffdce95d9d",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-black.png": "https://api.grove.storage/f092748720fc54e3f432085cd227721b391058fd84b16479cba5677aa3877fd8",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-ivory.png": "https://api.grove.storage/0fa9121458799884379b6d4a97356a806c275a0122e7a97d9d3c4693c81c9ff9",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-white.png": "https://api.grove.storage/9ca75239905fdaf47120ba031064045374d9333a2a642a0cd563852d42048c94",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/social/square-mission.png": "https://api.grove.storage/436d3ed6da819f9b09a05bf22bb968768ec498af937b4fe792c0a236805beb32",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/vote.png": "https://api.grove.storage/a88a652489c141c9b817a93d2b512ce00e384e0293231af54f0741761608e653",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/missions/vote.svg": "https://api.grove.storage/8d4514b94fdab81681289ace19be707f3dfbbc5e1686cace532ec15b3680aa4a",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/builder.svg": "https://api.grove.storage/1ed9b8d2cd208079c46ab28de7144f03a2aee8b45f15d8ab8ba564d72ec91afd",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/creator.png": "https://api.grove.storage/c2afd902b2465b7d51cc4d9e32e7023a9f8ab7274eff58fa2592ebf49a72fa3b",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/creator.svg": "https://api.grove.storage/508e64c36c58448d1b0fcdeae30b268f6e68577c2f80538cd367b51195d27723",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/partner.png": "https://api.grove.storage/faf58365dfc7efc3b83f97f8bd2b873c6dcd492fb2cbd1564bce7971e6b653b0",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/partner.svg": "https://api.grove.storage/8337e6a099e06a3b2858fa539b9ee231ff7531b726a632c5418579dfa7a57add",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-gold.png": "https://api.grove.storage/5eb37f90293b746c658a7251f90cea235a9be6ed8dc461a198962b8a225e70eb",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-navy.png": "https://api.grove.storage/37bd34fc126902dcf588aa58d189e6ec5be778d4bbaba0bbb55759d0806fd4e6",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/logos/axis-mark-sage.png": "https://api.grove.storage/b41251481ccd86b6b560249a948c4e77c450b1aa0f34927334322de1c9cd4e83",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/artist.png": "https://api.grove.storage/2d3b2a619c0a0e41473167379800234ef2eea976041c6230a3895cb49cb3e203",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/artist.svg": "https://api.grove.storage/54d2ca1fa449b31426b8c504f7297a9bd1841462316439a570e9687b05ae1c5e",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/social/story-master.png": "https://api.grove.storage/02ca236c55a5e6b181bbeff23513fe1ec064800c6e98822ac838318684b83303",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/social/stream-cover.png": "https://api.grove.storage/addce33136d4a8fa57384dce933aea3e1f08d9f697f75114fc5bd5eb93fe9835",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/agent.png": "https://api.grove.storage/2f831ee8b2474bea708196f7f135d6303a2baee4040612215d94e40365516f04",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/agent.svg": "https://api.grove.storage/7fc12e9e73093a5b870ed7ffc60cd2d7887bbcb6a70b7333c0ef4180b104e57e",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/guest.png": "https://api.grove.storage/0b16ceca0c10a3f949e46b0d155a4b809338372526aff26392fb132415d63c9d",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/guest.svg": "https://api.grove.storage/a042d1a04110cc38ac481e52b70980ce1627e97fb2eaaee5a567984b057f498f",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/press.png": "https://api.grove.storage/02e29f6fa67d2ca885e6d821dcfbc5e175168af2271ed92faba2f6a038a4775d",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/badges/roles/press.svg": "https://api.grove.storage/20df5a0d40089658e1b7c5781d670d9b2c0cb7479bd57d93f34774a9c5072a4a",
+  "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets/social/feed-artist.png": "https://api.grove.storage/db501904177c666932c89d0ed9001843d95419b5ca0f7d22b62a3641fd63d166",
+  "/aicreativeclub/past-events/event-01.webp": "https://api.grove.storage/5f457e87af541cdca24ea7ec1783be78a43f65274d56b1686f2755ab4e30c5f1",
+  "/aicreativeclub/past-events/event-02.webp": "https://api.grove.storage/261201329e890d25800d2fab949687b9088f61026b29c825154c45af4cf2d89e",
+  "/aicreativeclub/past-events/event-03.webp": "https://api.grove.storage/3ce3c9b96da927608669d492e076f908e4d045eec678c56b668a4a1ec239655c",
+  "/aicreativeclub/past-events/event-04.webp": "https://api.grove.storage/9031efc039d7c82a6efac056a80f7ea7f659d36cf39a0fa859a58b7b950702c9",
+  "/aicreativeclub/past-events/event-05.webp": "https://api.grove.storage/0960a676cb6b980f632b24f67142490da49c07036752d863a5a2e519bc787a0c",
+  "/aicreativeclub/past-events/event-06.webp": "https://api.grove.storage/2ff621bebda03990dbe5af1065b28c2b127d68ed3a2f810501fa9b2924b10464",
+  "/aicreativeclub/past-events/event-07.webp": "https://api.grove.storage/9cbd0d7ac2e65a5ee193666257985791fa2139c845c45253eaab89d0e10bcb4d",
+  "/aicreativeclub/past-events/event-08.webp": "https://api.grove.storage/6eab2f1dae2b1e73faa7c1c494589cf15459efe1115e68f629e5b2ad644e1015",
+  "/aicreativeclub/past-events/event-09.webp": "https://api.grove.storage/ffb3f181ac5401d1ce566b35e9511f3f39e46f8c47e016ed9b3dd90c8207eaeb",
+  "/aicreativeclub/past-events/event-10.webp": "https://api.grove.storage/149d1281b77d0b4e6d61e2f311b9e1f296105c652246a804c2de0ea8d644af9f"
+};
+  if (!urls[key]) throw new Error("Unknown Grove media: " + key);
+  return urls[key];
+}
 (function () {
   "use strict";
 
@@ -5,11 +64,11 @@
   var root = "/neorenaissance-bar-oriente/brand-assets/axis_neo_renaissance_brand_assets";
   var orientation = document.documentElement.dataset.orientation || "horizontal";
   var poster = orientation === "vertical"
-    ? "/neorenaissance-bar-oriente/poster-vertical.png"
-    : "/neorenaissance-bar-oriente/poster-horizontal.png";
+    ? "https://api.grove.storage/67c5073494d87180a18a7e0cc3310ad5b526d90cb1af8f55f013b9f05ded2b5b"
+    : "https://api.grove.storage/04608082b58839246b4f6e85c88dd655f17989f54facf171ba0f3cfd3045f091";
 
   function axisMark(tone) {
-    return '<img class="axis-mark" src="' + root + '/logos/axis-mark-' + tone + '.png" alt="AXIS">';
+    return '<img class="axis-mark" src="' + groveMediaUrl(root + '/logos/axis-mark-' + tone + '.png') + '" alt="AXIS">';
   }
 
   function frameTop(number, label, tone) {
@@ -106,7 +165,7 @@
   function roleBadge(role, extraClass) {
     var slug = role.toLowerCase();
     return '<button class="role-badge concept-trigger ' + (extraClass || "") + '" type="button" data-role="' + role + '" data-concept-id="role-' + slug + '" aria-label="Open ' + role.toLowerCase() + ' role details" data-reveal>' +
-      '<img loading="lazy" src="' + root + '/badges/roles/' + slug + '.svg" alt="' + role + ' role badge">' +
+      '<img loading="lazy" src="' + groveMediaUrl(root + '/badges/roles/' + slug + '.svg') + '" alt="' + role + ' role badge">' +
       '<span class="role-caption">' + role + '</span>' +
     '</button>';
   }
@@ -373,7 +432,7 @@
       '</div>' +
       '<div class="idea-visual">' +
         '<div class="idea-plate">' +
-          '<img src="/bgfr.png" alt="Winged classical figure among clouds and streams of binary code">' +
+          '<img src="https://api.grove.storage/19a84a72cd1a9914ab642933795ab0089e179e6d614d22495ad62e86aa7b2c54" alt="Winged classical figure among clouds and streams of binary code">' +
           '<div class="dither-screen" aria-hidden="true"></div>' + orbitalSvg("idea-orbit") +
           '<i class="idea-frost" aria-hidden="true"></i>' +
           '<canvas class="idea-decode" aria-hidden="true"></canvas>' +
@@ -384,7 +443,7 @@
 
     '<section class="fr-slide fr-event" data-slide-id="event" data-scene="event-map" data-label="The event">' +
       frameTop("03", "event") +
-      '<div class="event-photo" data-crystallize><img loading="lazy" src="/neorenaissance-bar-oriente/event-crowd.jpg" alt="Crowd and screen installation inside the event environment"><div class="dither-screen" aria-hidden="true"></div></div>' +
+      '<div class="event-photo" data-crystallize><img loading="lazy" src="https://api.grove.storage/b29194f861d74f7a1e6de0d103ab190faf071753b5f47890ecbaeda416a862e0" alt="Crowd and screen installation inside the event environment"><div class="dither-screen" aria-hidden="true"></div></div>' +
       '<div class="fr-reading event-heading">' +
         '<span class="eyebrow" data-reveal data-i18n="event.kicker">THE EVENT</span>' +
         '<h2 data-reveal>' + event.displayDate.toUpperCase() + '</h2>' +
@@ -470,7 +529,7 @@
       '<div class="components-copy"><span class="eyebrow" data-reveal>EXPERIENCE COMPONENTS</span><h2 data-reveal>THE FORMAT STARTS WITH THE GUEST.</h2><p data-reveal>Every activity is distributed across four blocks. Nothing exists as isolated logo placement.</p>' +
         '<div class="components-activities" data-reveal><span>ACTIVITY TYPES ON THE FLOOR</span><div>' + missions.map(function (name) {
           var slug = name.toLowerCase();
-          return conceptNode("mission-badge", "mission-" + slug, '<img loading="lazy" src="' + root + '/badges/missions/' + slug + '.svg" alt="' + name + ' activity badge"><span>' + name + '</span>', name.toLowerCase() + " activity");
+          return conceptNode("mission-badge", "mission-" + slug, '<img loading="lazy" src="' + groveMediaUrl(root + '/badges/missions/' + slug + '.svg') + '" alt="' + name + ' activity badge"><span>' + name + '</span>', name.toLowerCase() + " activity");
         }).join("") + '</div></div>' +
       '</div>' +
       '<div class="components-diagram" data-crystallize>' +

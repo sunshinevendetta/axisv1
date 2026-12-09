@@ -14,7 +14,7 @@ export default function TopBar({}: Props) {
     <div className="topbar">
       <div className="topbar-pill">
         <PillNav
-          logo="/logo.png"
+          logo="https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f"
           logoAlt="AXIS"
           items={publicNavItems}
           activeHref="/graph/v0"

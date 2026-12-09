@@ -24,7 +24,7 @@ const EVENT_JSON_LD = {
     name: "AXIS",
     url: "https://axis.show",
   },
-  image: "https://axis.show/aicreativeclub/poster.jpg",
+  image: "https://api.grove.storage/e34e72fd303d42c35037bf7af257bf27c0b7db6881a745682ac4051ba897d9b6",
 };
 
 export default function AiCreativeClubPlanContent() {

@@ -11,7 +11,7 @@ const walletConnectMetadata = {
   name: "AXIS",
   description: "AXIS founder membership and submission flows on Base.",
   url: "https://axis.show",
-  icons: ["https://axis.show/favicon.png"],
+  icons: ["https://api.grove.storage/ec27890d92136b54872d89604db0b969279064bd6d0efb47ec39d39c3f2932bb"],
 };
 
 export function getConfig() {

@@ -29,7 +29,7 @@ const EVENTS_JSON_LD = {
         { "@type": "Person", name: "Malu GO (Maria Luz Gomez Oliva)", sameAs: "https://www.instagram.com/malugomezoliva" },
       ],
       organizer: { "@type": "Organization", name: "AXIS", url: "https://axis.show" },
-      image: "https://axis.show/fifa/25jun.webp",
+      image: "https://api.grove.storage/d7a43ecc3f86cb23a73f5e3297f904d2560296b4ec4235c5a8d97bd2d774d634",
     },
   ],
 };

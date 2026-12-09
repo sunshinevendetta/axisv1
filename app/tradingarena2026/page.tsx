@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: "https://axis.show/tradingarena2026",
     type: "website",
-    images: ["/tradingarena/axis-logo.png"],
+    images: ["https://api.grove.storage/7718d42573acf68d5afc4e2d4de5f277b619f183da7d490028d78f0d0d52b5d3"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Trading Arena 2026 · Venue Proposal",
     description: DESCRIPTION,
-    images: ["/tradingarena/axis-logo.png"],
+    images: ["https://api.grove.storage/7718d42573acf68d5afc4e2d4de5f277b619f183da7d490028d78f0d0d52b5d3"],
   },
 };
 

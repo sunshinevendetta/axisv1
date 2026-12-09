@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/okxproposal/25jun.webp",
+        url: "https://api.grove.storage/8627088d5c81e76744a8317321641356bebd9cd0b64935bd0c1878e37387dcc7",
         width: 1200,
         height: 630,
         alt: "AXIS at Bar Oriente, June 25",

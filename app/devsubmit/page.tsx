@@ -11,7 +11,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Why © AXIS",
     title: "Unusual places, real reactions",
     description: "© AXIS brings onchain OGs and first-time users into the same live experience.",
-    imageSrc: "/ep3.webp",
+    imageSrc: "https://api.grove.storage/9b4ac4920770166bde2066f7e9cc0ea98fff01d7f16ba3cf7e3d9ce253d6c70e",
     imageAlt: "AXIS live activation scene",
   },
   {
@@ -19,7 +19,7 @@ const bentoCards: BentoCardProps[] = [
     label: "The Ecosystem",
     title: "Yearly seasons, monthly episodes",
     description: "Art, music, apps, and brands share the same activation calendar.",
-    imageSrc: "/ep1-5.webp",
+    imageSrc: "https://api.grove.storage/13244da9ae9cba867fa86f37805b8e8131b8b3c0a950da0d81e928b8e5811c01",
     imageAlt: "AXIS ecosystem overview",
   },
   {
@@ -27,7 +27,7 @@ const bentoCards: BentoCardProps[] = [
     label: "The Method",
     title: "Controlled chaos beats boring demos",
     description: "Test MVPs with real people, not just crypto natives. Behavior exposes friction faster than panels or staged demos.",
-    imageSrc: "/ep1.jpg",
+    imageSrc: "https://api.grove.storage/56227af91ba2c2cce6299a82cffc33c1a466400aae5124b6fb327ed2150f4e81",
     imageAlt: "AXIS field test activation",
   },
   {
@@ -35,7 +35,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Activation Model",
     title: "People use it instead of just watch",
     description: "With a small contribution, devs can sponsor one or many app-led experiences. We build mechanics around your apps, merch, rewards, food, drinks, entry, and live participation, with part of that going back to attendees as in-app credits, bonuses, or airdrops.",
-    imageSrc: "/ep1.webp",
+    imageSrc: "https://api.grove.storage/297290613d8aef79cc98d027a471f7c9be02e8824bd5173f4b7ff616112dcc3d",
     imageAlt: "AXIS activation model",
   },
   {
@@ -43,7 +43,7 @@ const bentoCards: BentoCardProps[] = [
     label: "What To Send",
     title: "Send the clearest live link",
     description: "App, demo, landing page, waitlist, or offer plus the action you want users to take.",
-    imageSrc: "/poster.jpg",
+    imageSrc: "https://api.grove.storage/0380e421800feb086f1eb3a2fa298f7b8b6fca5cc457b46d1b049b6764695ef4",
     imageAlt: "AXIS submission guidance visual",
   },
   {
@@ -51,7 +51,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Outcome",
     title: "Feedback you can actually use",
     description: "Get pain points, ideas, photos, videos, and testimonials. Part of the contribution can fund gas or user credits.",
-    imageSrc: "/soon.jpg",
+    imageSrc: "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
     imageAlt: "AXIS feedback and launch preview",
   },
   {
@@ -59,7 +59,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Example Mechanic",
     title: "Token check-in rewards",
     description: "An app rewards attendees with tokens when they check in at the event.",
-    imageSrc: "/ep3.png",
+    imageSrc: "https://api.grove.storage/f391f8fba95cca30baab2210afa969afa890636b5291fbcef3b26185e80cc577",
     imageAlt: "AXIS token check-in mechanic",
   },
   {
@@ -67,7 +67,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Example Mechanic",
     title: "Games unlock real rewards",
     description: "A game activation lets players win drinks, merch, or access perks during the event.",
-    imageSrc: "/ep3.jpg",
+    imageSrc: "https://api.grove.storage/eaef62d7725543d1d6be2febdf180db755303e4dc3c5e25db566dd43cd5c4118",
     imageAlt: "AXIS game reward mechanic",
   },
   {
@@ -75,7 +75,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Example Mechanic",
     title: "Waitlists unlock spaces",
     description: "A signup or waitlist interaction unlocks access to installations or special rooms.",
-    imageSrc: "/ep1-5.jpg",
+    imageSrc: "https://api.grove.storage/916e03230f0f6c2d7edf42af87a52c8eaa6586b269dd27cd3936b4724296f02f",
     imageAlt: "AXIS waitlist access mechanic",
   },
   {
@@ -83,7 +83,7 @@ const bentoCards: BentoCardProps[] = [
     label: "Example Mechanic",
     title: "Wallet interactions",
     description: "Wallet actions distribute onchain collectibles live during the event.",
-    imageSrc: "/ep1-5.webp",
+    imageSrc: "https://api.grove.storage/13244da9ae9cba867fa86f37805b8e8131b8b3c0a950da0d81e928b8e5811c01",
     imageAlt: "AXIS wallet interaction mechanic",
   },
 ];
@@ -93,7 +93,7 @@ export default function DevSubmitPage() {
     <div className="min-h-screen bg-black text-white">
       <div className="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4 sm:px-6 sm:pt-6">
         <PillNav
-          logo="/logo.png"
+          logo="https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f"
           logoAlt="AXIS logo"
           items={publicNavItems}
           activeHref="/#submit"

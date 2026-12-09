@@ -131,7 +131,7 @@ export default function Slide08Close({ t, index }: SlideProps) {
           <div className="mt-7 flex flex-wrap items-end justify-between gap-4">
             <span data-wordmark className="inline-block">
               <Image
-                src="/logow.svg"
+                src="https://api.grove.storage/c7bb10e808aa0521097923764113f0e938b384213c206d417d733e03a8faf39f"
                 alt="AXIS"
                 width={150}
                 height={109}

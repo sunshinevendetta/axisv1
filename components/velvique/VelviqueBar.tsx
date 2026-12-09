@@ -125,12 +125,12 @@ export default function VelviqueBar() {
       <div aria-hidden className="vq-bg" />
       <header className="vq-topbar">
         <Link href="/" aria-label="Go to AXIS home" className="vq-axis">
-          <Image src="/logow.png" alt="AXIS" width={84} height={26} priority />
+          <Image src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f" alt="AXIS" width={84} height={26} priority />
         </Link>
         <span className="vq-cross" aria-hidden>
           ×
         </span>
-        <Image className="vq-brand" src="/velvique/velvique-logo.webp" alt="Velvique" width={688} height={107} priority />
+        <Image className="vq-brand" src="https://api.grove.storage/317678cf4b70fe4309be9591aa6784c19be06b5c71d1b84380754e2aa074bb01" alt="Velvique" width={688} height={107} priority />
         <span className="vq-kicker">Bar</span>
         <span className="vq-kicker vq-step">
           {queue.length} cards · {done.length} served

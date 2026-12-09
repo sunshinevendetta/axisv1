@@ -90,26 +90,20 @@ const LANGUAGES: Array<{
   label: string;
   native: string;
 }> = [
-  { code: "zh", flag: "/flags/cn.svg", label: "Chinese (Simplified)", native: "简体中文" },
-  { code: "zh-Hant", flag: "/flags/tw.svg", label: "Chinese (Traditional)", native: "繁體中文" },
-  { code: "en", flag: "/flags/us.svg", label: "English", native: "English" },
-  { code: "es", flag: "/flags/mx.svg", label: "Spanish", native: "Español" },
+  { code: "zh", flag: "https://api.grove.storage/65a214bc1fb53e85b8aed73275f4afc0101abce7f7af834d1ac091c506878987", label: "Chinese (Simplified)", native: "简体中文" },
+  { code: "zh-Hant", flag: "https://api.grove.storage/d141d8a8a5788d10b6e0029aa7e2e79984d07c6e800172f1a44d7d47588da5d8", label: "Chinese (Traditional)", native: "繁體中文" },
+  { code: "en", flag: "https://api.grove.storage/8883d80723461c972aad73cc8abba4221b7804b30288f91467caa8dfff926fda", label: "English", native: "English" },
+  { code: "es", flag: "https://api.grove.storage/dfca4a7e3de4f8ad94fb5e918ab2b2d27b7cc512f2053003c3b3563b764fed8e", label: "Spanish", native: "Español" },
 ];
 
 type FlagImages = Array<HTMLImageElement | null>;
 
-/** Rasterise a flag. The SVGs carry only a viewBox, which Canvas will not size. */
+/** Load Grove flags directly for the canvas language selector. */
 async function loadFlag(src: string): Promise<HTMLImageElement | null> {
   try {
-    const response = await fetch(src);
-    if (!response.ok) return null;
-    let markup = await response.text();
-    if (!/<svg[^>]*\swidth=/.test(markup)) {
-      const box = markup.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
-      if (box) markup = markup.replace("<svg", `<svg width="${box[1]}" height="${box[2]}"`);
-    }
-    const image = new window.Image();
-    image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(markup)}`;
+    const image = new window.Image(32, 24);
+    image.crossOrigin = "anonymous";
+    image.src = src;
     await image.decode();
     return image;
   } catch {

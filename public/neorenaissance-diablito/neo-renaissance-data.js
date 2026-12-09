@@ -110,7 +110,7 @@
     pixelord: Object.freeze({
       name: "Pixelord",
       monogram: "PX",
-      monogramMedia: Object.freeze({ type: "image", src: "/neorenaissance-diablito/pixelord.jpg", alt: "Pixelord" }),
+      monogramMedia: Object.freeze({ type: "image", src: "https://api.grove.storage/0d1f275d5049fce3e6f4ba34ca4aa385524b19011be3cc4ea61bb179b2586f8f", alt: "Pixelord" }),
       kind: "ARTIST",
       tag: "ARTIST",
       role: "Producer, audiovisual artist",

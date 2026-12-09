@@ -110,7 +110,7 @@
     pixelord: Object.freeze({
       name: "Pixelord",
       monogram: "PX",
-      monogramMedia: Object.freeze({ type: "image", src: "/neorenaissance-bar-oriente/pixelord.jpg", alt: "Pixelord" }),
+      monogramMedia: Object.freeze({ type: "image", src: "https://api.grove.storage/0d1f275d5049fce3e6f4ba34ca4aa385524b19011be3cc4ea61bb179b2586f8f", alt: "Pixelord" }),
       kind: "ARTIST",
       tag: "ARTIST",
       role: "Producer, audiovisual artist",
@@ -155,7 +155,7 @@
     "the-public": Object.freeze({
       name: "The Public",
       monogram: "250",
-      monogramMedia: Object.freeze({ type: "image", src: "/neorenaissance-bar-oriente/event-crowd.jpg", alt: "The crowd at Bar Oriente" }),
+      monogramMedia: Object.freeze({ type: "image", src: "https://api.grove.storage/b29194f861d74f7a1e6de0d103ab190faf071753b5f47890ecbaeda416a862e0", alt: "The crowd at Bar Oriente" }),
       kind: "EVERY GUEST",
       tag: "EVERY GUEST",
       role: "Everyone in the room",

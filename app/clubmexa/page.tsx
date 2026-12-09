@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     url: "https://axis.show/clubmexa",
     images: [
       {
-        url: "/logo.png",
+        url: "https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f",
         width: 1200,
         height: 630,
         alt: "AXIS",

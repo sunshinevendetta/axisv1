@@ -23,7 +23,7 @@ const EVENT_JSON_LD = {
     "name": "AXIS",
     "url": "https://axis.show"
   },
-  "image": "https://axis.show/neorenaissanceextended/poster-horizontal.png"
+  "image": "https://api.grove.storage/04608082b58839246b4f6e85c88dd655f17989f54facf171ba0f3cfd3045f091"
 };
 
 export default function NeoRenaissancePlanContent() {

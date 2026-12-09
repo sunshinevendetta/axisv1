@@ -10,7 +10,7 @@ export type ARAppDrop = {
   remaining: number;
   status: ARAppDropStatus;
   image: string;
-  /** Path to the ERC-1155 collectible GLB inside public/assets/3d/episodeN/ */
+  /** Immutable Grove URL; empty until this collectible's model is uploaded. */
   model: string;
   episode: number;
   format: string;
@@ -41,8 +41,8 @@ export const arappDrops: ARAppDrop[] = [
     edition: "Open for episode window",
     remaining: 188,
     status: "live",
-    image: "/ep3.webp",
-    model: "/assets/3d/episode1/ep1-0.glb",
+    image: "https://api.grove.storage/9b4ac4920770166bde2066f7e9cc0ea98fff01d7f16ba3cf7e3d9ce253d6c70e",
+    model: "",
     episode: 1,
     format: "Dynamic AR access collectible",
     surface: "Scene unlock + collector badge",
@@ -65,8 +65,8 @@ export const arappDrops: ARAppDrop[] = [
     edition: "222 editions",
     remaining: 94,
     status: "member-access",
-    image: "/ep1-5.webp",
-    model: "/assets/3d/episode1/ep1-1.glb",
+    image: "https://api.grove.storage/13244da9ae9cba867fa86f37805b8e8131b8b3c0a950da0d81e928b8e5811c01",
+    model: "",
     episode: 1,
     format: "Edition collectible",
     surface: "Still + animated metadata layers",
@@ -89,8 +89,8 @@ export const arappDrops: ARAppDrop[] = [
     edition: "333 editions",
     remaining: 333,
     status: "coming-soon",
-    image: "/ep1.webp",
-    model: "/assets/3d/episode2/ep2-0.glb",
+    image: "https://api.grove.storage/297290613d8aef79cc98d027a471f7c9be02e8824bd5173f4b7ff616112dcc3d",
+    model: "",
     episode: 2,
     format: "Wearable skin",
     surface: "Avatar-linked cosmetic",
@@ -113,8 +113,8 @@ export const arappDrops: ARAppDrop[] = [
     edition: "64 signed copies",
     remaining: 0,
     status: "sold-out",
-    image: "/poster.jpg",
-    model: "/assets/3d/episode2/ep2-1.glb",
+    image: "https://api.grove.storage/0380e421800feb086f1eb3a2fa298f7b8b6fca5cc457b46d1b049b6764695ef4",
+    model: "",
     episode: 2,
     format: "Archive collectible",
     surface: "Poster + provenance layer",

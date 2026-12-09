@@ -45,7 +45,6 @@ type GlassMesh = {
 
 const DEFAULT_CONFIG: Record<Mode, GlassConfig> = {
   lens: {
-    modelPath: "/assets/3d/lens.glb",
     scale: 0.25,
     ior: 1.15,
     thickness: 5,
@@ -55,7 +54,7 @@ const DEFAULT_CONFIG: Record<Mode, GlassConfig> = {
     anisotropy: 0.01,
   },
   bar: {
-    modelPath: "/assets/3d/bar.glb",
+    modelPath: "https://api.grove.storage/5904d7a68903e80d646e3908bf591c0fad0b0eeb54acd7957ad07490f0e89b05",
     scale: 1.35,
     ior: 2,
     thickness: 14,
@@ -76,7 +75,6 @@ const DEFAULT_CONFIG: Record<Mode, GlassConfig> = {
     rotationAmplitudeY: 0.03,
   },
   cube: {
-    modelPath: "/assets/3d/cube.glb",
     scale: 0.16,
     ior: 1.35,
     thickness: 8,
@@ -112,15 +110,15 @@ export default function FluidGlass({
       <directionalLight position={[-3, 3, 6]} intensity={2.2} color="#ffffff" />
       <pointLight position={[3, -2, 4]} intensity={1.2} color="#d9d9d9" />
       <spotLight position={[0, 4, 8]} intensity={1.8} angle={0.45} penumbra={1} color="#ffffff" />
-      <Environment preset="city" />
-      <GlassModel config={config} />
+      <Environment files="https://api.grove.storage/4d34dd26b52530c4206c72ca991182f716f2c56b53112e063f9a0a38773e13c0#environment.hdr" />
+      {config.modelPath ? <GlassModel config={config} modelPath={config.modelPath} /> : null}
     </Canvas>
   );
 }
 
-function GlassModel({ config }: { config: GlassConfig }) {
+function GlassModel({ config, modelPath }: { config: GlassConfig; modelPath: string }) {
   const groupRef = useRef<THREE.Group>(null);
-  const { scene } = useGLTF(config.modelPath ?? "/assets/3d/bar.glb");
+  const { scene } = useGLTF(modelPath);
 
   const meshes = useMemo<GlassMesh[]>(() => {
     const extracted: GlassMesh[] = [];
@@ -189,4 +187,6 @@ function GlassModel({ config }: { config: GlassConfig }) {
   );
 }
 
-useGLTF.preload("/assets/3d/bar.glb");
+if (typeof window !== "undefined") {
+  useGLTF.preload("https://api.grove.storage/5904d7a68903e80d646e3908bf591c0fad0b0eeb54acd7957ad07490f0e89b05");
+}

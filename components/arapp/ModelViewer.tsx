@@ -33,7 +33,7 @@ export default function ModelViewer({
   autoReveal = false,
 }: Props) {
   const [ready, setReady] = useState(false);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState(!src);
   const ref = useRef<HTMLElement>(null);
   const activateAR = () => {
     const element = ref.current as (HTMLElement & { activateAR?: () => Promise<void> | void }) | null;
@@ -41,6 +41,11 @@ export default function ModelViewer({
   };
 
   useEffect(() => {
+    if (!src) {
+      setError(true);
+      return;
+    }
+    setError(false);
     if (!ready) return;
     fetch(src, { method: "HEAD" })
       .then((response) => {
@@ -50,13 +55,7 @@ export default function ModelViewer({
   }, [ready, src]);
 
   if (error) {
-    return (
-      <div className={`flex flex-col items-center justify-center rounded-2xl border border-dashed border-white/10 bg-white/[0.02] ${className}`}>
-        <div className="text-[9px] uppercase tracking-[0.28em] text-white/24">3D Model</div>
-        <div className="mt-2 text-[11px] text-white/36">Drop .glb into</div>
-        <div className="mt-1 font-mono text-[10px] text-white/28">{src}</div>
-      </div>
-    );
+    return null;
   }
 
   return (

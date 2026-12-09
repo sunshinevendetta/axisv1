@@ -70,7 +70,7 @@ export default function ClubMexaRsvp() {
     <main className="relative isolate min-h-screen w-full overflow-hidden bg-black text-white">
       <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
         <Image
-          src="/clubmexa/bg.jpg"
+          src="https://api.grove.storage/0625a8f9f77313c333dd5d266e3d97dd4a4576abfd19ac6aa1467ff75e749766"
           alt=""
           fill
           priority
@@ -89,7 +89,7 @@ export default function ClubMexaRsvp() {
           className="absolute inset-0 opacity-[0.16] mix-blend-overlay"
           style={{
             backgroundImage:
-              "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\")",
+              "url(\"https://api.grove.storage/88a96954953f036cbc244b910b1fe22c6def390199b5cad8ada4199aafec1af4\")",
           }}
         />
         <div className="absolute inset-0 opacity-[0.05] [background-image:repeating-linear-gradient(0deg,#fff_0,#fff_1px,transparent_1px,transparent_3px)]" />
@@ -116,7 +116,7 @@ export default function ClubMexaRsvp() {
             aria-label="Go to AXIS home"
             className="inline-flex items-center gap-2.5 text-[10px] uppercase tracking-[0.34em] text-white/60 transition hover:text-white"
           >
-            <Image src="/logow.png" alt="" width={84} height={26} className="h-6 w-auto opacity-90" priority />
+            <Image src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f" alt="" width={84} height={26} className="h-6 w-auto opacity-90" priority />
           </Link>
           <span
             className="rounded-full border px-3 py-1 text-[9px] uppercase tracking-[0.3em] backdrop-blur"
@@ -156,8 +156,8 @@ export default function ClubMexaRsvp() {
           >
             <div className="relative h-full w-full overflow-hidden rounded-[26px] bg-black/30 backdrop-blur-sm">
               <ModelViewer
-                src="/clubmexa/poster.glb"
-                poster="/clubmexa/poster.jpg"
+                src="https://api.grove.storage/c06e54c04cd864c320a42a45af2dbbaa6ebbf2d127c996c90108611c10ec9c96"
+                poster="https://api.grove.storage/25e4974e4de0d77e1f33a9e213dbc1b94b3c229b7c90913a68d69163b6af6550"
                 alt="Club Mexa 3D poster"
                 className="!rounded-[26px] !bg-transparent"
               />
@@ -359,9 +359,9 @@ export default function ClubMexaRsvp() {
 
         {/* sponsor logos */}
         <div className="mt-10 flex items-center justify-center gap-5 opacity-65">
-          <Image src="/clubmexa/highvibelogo.png" alt="High Vibe" width={70} height={26} className="h-7 w-auto" />
+          <Image src="https://api.grove.storage/35248f1c9d8b20588cfc6296864099a91ac59a253717e08c8b0045cc9f4b52a5" alt="High Vibe" width={70} height={26} className="h-7 w-auto" />
           <span className="h-5 w-px bg-white/20" />
-          <Image src="/clubmexa/logo.png" alt="MEXA Cocina del Alma" width={70} height={26} className="h-7 w-auto" />
+          <Image src="https://api.grove.storage/fff365ba3546dfa94c120bbcadcc793b8b175016f7513e337fe80f4d4bf49487" alt="MEXA Cocina del Alma" width={70} height={26} className="h-7 w-auto" />
         </div>
       </div>
 

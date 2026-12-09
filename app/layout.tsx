@@ -1,31 +1,6 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
 import { Providers } from "@/components/Providers";
 import "./globals.css";
-
-const bodyFont = localFont({
-  src: "../public/fonts/BINGO.woff2",
-  variable: "--font-body",
-  display: "swap",
-});
-
-const displayFont = localFont({
-  src: "../public/fonts/AGURA.woff2",
-  variable: "--font-display",
-  display: "swap",
-});
-
-const bebasNeue = localFont({
-  src: "../public/fonts/PRENOPTICA.woff2",
-  variable: "--font-bebas",
-  display: "swap",
-});
-
-const notoSansKR = localFont({
-  src: "../public/fonts/PRENOPTICA.woff2",
-  variable: "--font-noto-kr",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://axis.show"),
@@ -46,7 +21,7 @@ export const metadata: Metadata = {
     description: "Unexpected art experiences, digital culture, live episodes, and collectible releases from AXIS.",
     images: [
       {
-        url: "/logo.png",
+        url: "https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f",
         width: 1200,
         height: 630,
         alt: "AXIS",
@@ -57,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AXIS",
     description: "Unexpected art experiences, digital culture, live episodes, and collectible releases from AXIS.",
-    images: ["/logo.png"],
+    images: ["https://api.grove.storage/7d761b6aa971a268ce8de9c9c3eddc26e5948a1d6845d39894c726b866967e3f"],
   },
   robots: {
     index: true,
@@ -65,11 +40,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/favicon.png", type: "image/png" },
+      { url: "https://api.grove.storage/ec27890d92136b54872d89604db0b969279064bd6d0efb47ec39d39c3f2932bb", sizes: "any" },
+      { url: "https://api.grove.storage/ec27890d92136b54872d89604db0b969279064bd6d0efb47ec39d39c3f2932bb", type: "image/png" },
     ],
-    shortcut: ["/favicon.ico"],
-    apple: ["/favicon.png"],
+    shortcut: ["https://api.grove.storage/ec27890d92136b54872d89604db0b969279064bd6d0efb47ec39d39c3f2932bb"],
+    apple: ["https://api.grove.storage/ec27890d92136b54872d89604db0b969279064bd6d0efb47ec39d39c3f2932bb"],
   },
 };
 
@@ -80,7 +55,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${bodyFont.variable} ${displayFont.variable} ${bebasNeue.variable} ${notoSansKR.variable} pb-8 font-sans antialiased`} suppressHydrationWarning>
+      <body className="pb-8 font-sans antialiased" suppressHydrationWarning>
         <Providers>{children}</Providers>
       </body>
     </html>

@@ -8,7 +8,7 @@ import * as THREE from "three";
 import PrismBackground from "./backgrounds/PrismBackground";
 
 function BetterLogoGlass() {
-  const { nodes } = useGLTF("/models/logo.glb");
+  const { nodes } = useGLTF("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
   const groupRef = useRef<THREE.Group>(null);
   const controlsRef = useRef<OrbitControlsImpl>(null);
   const idleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -127,7 +127,7 @@ export default function Logo3DGlass() {
         >
           <ambientLight intensity={0.35} />
           <directionalLight position={[4, 5, 6]} intensity={1.5} />
-          <Environment preset="city" />
+          <Environment files="https://api.grove.storage/4d34dd26b52530c4206c72ca991182f716f2c56b53112e063f9a0a38773e13c0#environment.hdr" />
           <Suspense fallback={null}>
             <GlassScene onLoaded={() => setModelLoaded(true)} />
           </Suspense>
@@ -157,4 +157,6 @@ export default function Logo3DGlass() {
   );
 }
 
-useGLTF.preload("/models/logo.glb");
+if (typeof window !== "undefined") {
+  useGLTF.preload("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
+}

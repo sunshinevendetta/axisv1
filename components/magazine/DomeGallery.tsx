@@ -49,12 +49,12 @@ type ItemDef = {
 };
 
 const DEFAULT_IMAGES: ImageItem[] = [
-  { src: "https://images.unsplash.com/photo-1755331039789-7e5680e26e8f?q=80&w=774&auto=format&fit=crop", alt: "Abstract art" },
-  { src: "https://images.unsplash.com/photo-1755569309049-98410b94f66d?q=80&w=772&auto=format&fit=crop", alt: "Modern sculpture" },
-  { src: "https://images.unsplash.com/photo-1755497595318-7e5e3523854f?q=80&w=774&auto=format&fit=crop", alt: "Digital artwork" },
-  { src: "https://images.unsplash.com/photo-1755353985163-c2a0fe5ac3d8?q=80&w=774&auto=format&fit=crop", alt: "Contemporary art" },
-  { src: "https://images.unsplash.com/photo-1745965976680-d00be7dc0377?q=80&w=774&auto=format&fit=crop", alt: "Geometric pattern" },
-  { src: "https://images.unsplash.com/photo-1752588975228-21f44630bb3c?q=80&w=774&auto=format&fit=crop", alt: "Textured surface" },
+  { src: "https://api.grove.storage/a63efa9ae82508109b6a8532508dd93c681865ce9f6b54b8358a5a7c37be0c63", alt: "Abstract art" },
+  { src: "https://api.grove.storage/c3a0c8c1f0c7cc57f203b3f15fb4d2f558b8909488c9865702281776aa02e712", alt: "Modern sculpture" },
+  { src: "https://api.grove.storage/bb5c414faa27ffec9731e8e8a0423385a3ca6cf3cfe886cf5ea42dc162608c2a", alt: "Digital artwork" },
+  { src: "https://api.grove.storage/93d1aa1bbe04ec9c9d906684e836f1cd10ffa4c3d3083b2dad38e1296447a6b3", alt: "Contemporary art" },
+  { src: "https://api.grove.storage/e8c9132e9560d665adaa74a9d579f49841b40e11e41a8c74e81704bc0defe830", alt: "Geometric pattern" },
+  { src: "https://api.grove.storage/0bcfeab3ec8757508dd5931e16331e90cbe52564b9aa531f6c1d0edfd55f392e", alt: "Textured surface" },
 ];
 
 const DEFAULTS = {

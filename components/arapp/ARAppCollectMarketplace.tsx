@@ -58,7 +58,7 @@ export default function ARAppCollectMarketplace() {
         return {
           ...episode,
           artworkCount: drops.length,
-          previewImage: drops[0]?.image ?? "/soon.jpg",
+          previewImage: drops[0]?.image ?? "https://api.grove.storage/89a4a0c9ba7d562d654a1c149f6336c65ca5e3df724cd68ce6c3496eb4b1a18b",
         };
       }),
     [],

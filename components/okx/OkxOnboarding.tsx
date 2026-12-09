@@ -104,7 +104,7 @@ const missions: Mission[] = [
   {
     id: "verify",
     drink: "01",
-    asset: "/okx/drink-01.webp",
+    asset: "https://api.grove.storage/4ade08ab2069d7f79dc2de1244823ff44f3748d2b45deb1d85a0c68de291eba7",
     ctaUrl: "https://bit.ly/baroriente",
     uidDeeplink: "okx://",
     ctaLabel: {
@@ -157,7 +157,7 @@ const missions: Mission[] = [
     },
     uidGuide: [
       {
-        image: "/okx/init.jpg",
+        image: "https://api.grove.storage/9bb76e858a80c15617eeb2964ff6d1b974c8431f9bae76d0fb2d0a7a9d331c06",
         title: {
           es: "Abre el menú de perfil",
           en: "Open the profile menu",
@@ -176,7 +176,7 @@ const missions: Mission[] = [
         },
       },
       {
-        image: "/okx/second.jpg",
+        image: "https://api.grove.storage/7085ee77c739277d49b77fc9ed3f505519d4afd194ac285783f0353f7cbf8ebc",
         title: {
           es: "Entra a Account settings",
           en: "Enter Account settings",
@@ -195,7 +195,7 @@ const missions: Mission[] = [
         },
       },
       {
-        image: "/okx/exampleuid.jpg",
+        image: "https://api.grove.storage/839e52e99894773b8c2dbb4dd6decf7a88e9379bbd67e44b935999b95e4cea46",
         featured: true,
         title: {
           es: "Toma screenshot de esta pantalla mostrando TU PERFIL",
@@ -219,8 +219,8 @@ const missions: Mission[] = [
   {
     id: "outcomes",
     drink: "02",
-    asset: "/okx/drink-02.webp",
-    videoSrc: "/okx/outcome.mp4",
+    asset: "https://api.grove.storage/051be1d6bb6de045eea3025e469b0d127bb35aca1514618576bbb666a598545b",
+    videoSrc: "https://api.grove.storage/326746b964ab4c3b262125de281c123785d6561c5130ea7f1f19da3d099095ca",
     videoLabel: {
       es: "Guia rapida de OKX Outcomes",
       en: "Quick OKX Outcomes guide",
@@ -273,7 +273,7 @@ const missions: Mission[] = [
   {
     id: "ar",
     drink: "03",
-    asset: "/okx/drink-03.webp",
+    asset: "https://api.grove.storage/c7f87bde0681fa7fcbcc22817ec8a24d57edcbb45039be947b8b32b8985c3111",
     title: {
       es: "3rd drink",
       en: "3rd drink",
@@ -922,9 +922,9 @@ export default function OkxOnboarding() {
 
       <header className="okx-topbar okx-rise">
         <Link href="/" aria-label="Go to AXIS home" className="okx-axis">
-          <Image src="/logow.png" alt="" width={92} height={28} priority />
+          <Image src="https://api.grove.storage/d2c60cf9d0f1634da69319274f33bb9abfb546b8dc82e4a8866e54c05d69792f" alt="" width={92} height={28} priority />
         </Link>
-        <Image src="/okxproposal/okx-logo.svg" alt="OKX" width={96} height={29} priority />
+        <Image src="https://api.grove.storage/937414502bc2c9d13a9529c6b42471bd223b017c4d606932296b6caee4797a8a" alt="OKX" width={96} height={29} priority />
         <div className="okx-lang-flags" aria-label={t.language}>
           {flags.map((item) => (
             <button
@@ -953,8 +953,8 @@ export default function OkxOnboarding() {
 
         <div className="okx-model-shell okx-rise">
           <ModelViewer
-            src="/logos/rsvp/okx.glb"
-            iosSrc="/logos/rsvp/okx.usdz"
+            src="https://api.grove.storage/8ed0887ff99d34bcddcb2954d922b4937dbaf92ad06986514c8bf44842e712bf"
+            iosSrc="https://api.grove.storage/9649e0306d0410781d001ad686d3590aa227e2f54aaba87457ffaef3d1bd635d"
             alt="OKX 3D logo"
             autoReveal
             className="okx-model"

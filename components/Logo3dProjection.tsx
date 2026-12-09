@@ -18,7 +18,7 @@ type ProjectionTextureState = {
 
 function ProjectedLogo({ texture }: { texture: THREE.VideoTexture | null }) {
   const { scene } = useThree();
-  const { nodes } = useGLTF("/models/logo.glb");
+  const { nodes } = useGLTF("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
   const controlsRef = useRef<OrbitControlsImpl>(null);
   const logoRef = useRef<THREE.Group>(null);
   const spotlightRef = useRef<THREE.SpotLight>(null);
@@ -260,4 +260,6 @@ export default function Logo3dProjection() {
   );
 }
 
-useGLTF.preload("/models/logo.glb");
+if (typeof window !== "undefined") {
+  useGLTF.preload("https://api.grove.storage/e4f1cc004816cabc73c1b7c2a5d586f4beb0d90808694af0ee653593a7e692cc");
+}

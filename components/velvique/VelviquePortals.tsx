@@ -27,7 +27,7 @@ export type PortalWorld =
 export type PortalOption = { id: string; label: string; world: PortalWorld };
 export type PortalQuestion = { id: string; dimension: string; options: PortalOption[] };
 
-const FONT = "/fonts/BINGO.TTF";
+const FONT = "https://api.grove.storage/59e91b4bb7cd2b4bd64785bfeda357819c9f2782dab6991af9904ba2a2b2a5ee";
 
 /* In-scene words. Bingo has no CJK glyphs and fallback fonts would come from
    a CDN mid-event, so Chinese hides scene words; the HUD carries them. */

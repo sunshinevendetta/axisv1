@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://axis.show/aicreativeclub/poster.jpg",
+        url: "https://api.grove.storage/e34e72fd303d42c35037bf7af257bf27c0b7db6881a745682ac4051ba897d9b6",
         width: 2000,
         height: 2000,
         alt: "Official AI Creative Club campaign poster",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["https://axis.show/aicreativeclub/poster.jpg"],
+    images: ["https://api.grove.storage/e34e72fd303d42c35037bf7af257bf27c0b7db6881a745682ac4051ba897d9b6"],
   },
 };
 
