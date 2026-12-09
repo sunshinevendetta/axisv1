@@ -35,7 +35,6 @@
     "echopulz",
     "parts",
     "seg-*.ts",
-    "tmp",
     "test"
   ]
 }
