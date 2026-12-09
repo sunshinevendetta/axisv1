@@ -26,11 +26,7 @@ export function Providers({
   const [config, setConfig] = useState<Config | null>(null);
   const pathname = usePathname();
   const isNeoRenaissance = pathname?.startsWith("/neorenaissance") ?? false;
-  const showLanguageSwitch =
-    !pathname?.startsWith("/okx") &&
-    !pathname?.startsWith("/aicreativeclub") &&
-    !pathname?.startsWith("/aicreativehackathon") &&
-    !isNeoRenaissance;
+  const showLanguageSwitch = pathname === "/";
 
   useEffect(() => {
     let mounted = true;
