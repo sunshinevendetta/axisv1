@@ -10029,5 +10029,12 @@
     "sha256": "f16c39327197a37c9271ff97c3db2d05dca07f655699e5bb74297cf714a26899",
     "size": 74883,
     "contentType": "image/jpeg"
+  },
+  "/aicreativehackathon/talent/marcela-recio.png": {
+    "url": "https://api.grove.storage/479954b549a22cdf9bf610ac8ebe309cf631d40dca26d5856ce9c4fb68b2d8db",
+    "uri": "lens://479954b549a22cdf9bf610ac8ebe309cf631d40dca26d5856ce9c4fb68b2d8db",
+    "sha256": "22f3cbbefc89b68ab876a63ffe5b290f8796516125b892fc5ffdde80f814d0fd",
+    "size": 74515,
+    "contentType": "image/png"
   }
 }

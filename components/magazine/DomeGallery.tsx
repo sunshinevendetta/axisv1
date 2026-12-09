@@ -78,7 +78,7 @@ const getDataNumber = (el: HTMLElement, name: string, fallback: number) => {
 };
 
 function buildItems(pool: ImageItem[], seg: number): ItemDef[] {
-  const xCols = Array.from({ length: seg }, (_, i) => -37 + i * 2);
+  const xCols = Array.from({ length: seg }, (_, i) => -seg + 1 + i * 2);
   const evenYs = [-4, -2, 0, 2, 4];
   const oddYs = [-3, -1, 1, 3, 5];
 
@@ -105,7 +105,12 @@ function buildItems(pool: ImageItem[], seg: number): ItemDef[] {
     };
   });
 
-  const usedImages = Array.from({ length: coords.length }, (_, i) => normalizedImages[i % normalizedImages.length]);
+  // Spread the pool across columns as well as rows, including the equator.
+  const rowsPerColumn = evenYs.length;
+  const rowStride = Math.max(1, Math.ceil(normalizedImages.length / rowsPerColumn));
+  const usedImages = Array.from({ length: coords.length }, (_, i) =>
+    normalizedImages[(Math.floor(i / rowsPerColumn) + (i % rowsPerColumn) * rowStride) % normalizedImages.length],
+  );
 
   for (let i = 1; i < usedImages.length; i += 1) {
     if (usedImages[i].src === usedImages[i - 1].src) {
@@ -230,7 +235,7 @@ export default function DomeGallery({
       }
 
       let radius = basis * fit;
-      radius = Math.min(radius, h * 1.35);
+      if (fitBasis !== "width") radius = Math.min(radius, h * 1.35);
       radius = clamp(radius, minRadius, maxRadius);
 
       root.style.setProperty("--radius", `${Math.round(radius)}px`);
@@ -592,7 +597,10 @@ export default function DomeGallery({
     };
   }, [enlargeTransitionMs, unlockScroll]);
 
-  useEffect(() => () => document.body.classList.remove(styles.scrollLock), []);
+  useEffect(() => () => {
+    stopInertia();
+    document.body.classList.remove(styles.scrollLock);
+  }, [stopInertia]);
 
   return (
     <div

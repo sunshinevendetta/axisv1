@@ -186,3 +186,198 @@ body.fr-vertical [data-slide-id="jury"] .pitch-person h3 span { font-size: 31px;
 body.fr-vertical [data-slide-id="jury"] .pitch-person p { font-size: 28px; }
 body.fr-vertical [data-slide-id="jury"] .pitch-criteria { font-size: 25px !important; }
 body.fr-vertical [data-slide-id="jury"] .pitch-source { font-size: 18px; }
+/* Restored reveal layers and animated graphic language. */
+.photo-plate { position: relative; display: block; overflow: hidden; }
+.fr-decode { position: absolute; inset: 0; z-index: 8; width: 100%; height: 100%; pointer-events: none; border-radius: inherit; }
+.pitch-icon { display: inline-grid; place-items: center; width: 66px; height: 66px; color: var(--accent); flex: none; }
+.pitch-icon-svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.pitch-orbit { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; color: var(--accent); stroke: currentColor; stroke-width: 1.4; opacity: .55; z-index: 0; }
+.pitch-orbit-ring { transform-origin: center; }
+.cover-orbit { width: 55%; left: 45%; opacity: .12; }
+.pitch-cover-copy, .cover-poster { position: relative; z-index: 1; }
+.pitch-replay { display: inline-flex; align-items: center; gap: 7px; border: 0; border-left: 1px solid var(--line); padding: 0 0 0 18px; background: transparent; color: var(--accent); font-size: 11px; letter-spacing: .08em; }
+.pitch-replay .pitch-icon { width: 20px; height: 20px; }
+.challenge-signals { display: flex; gap: 55px; align-items: center; margin-top: 30px; }
+.challenge-signals > span { display: flex; align-items: center; gap: 15px; color: var(--accent); font-size: 20px; letter-spacing: .06em; }
+.challenge-signals .pitch-icon { width: 42px; height: 42px; }
+.pitch-workflow { margin-top: 30px; }
+.pitch-workflow .pitch-card { padding: 30px; }
+.pitch-workflow .pitch-card > .pitch-icon { margin-bottom: 24px; width: 76px; height: 76px; }
+.pitch-workflow .pitch-card h3 { margin-bottom: 18px; font-size: 25px; }
+.pitch-workflow .pitch-card p { font-size: 23px; line-height: 1.45; }
+.pitch-card { position: relative; overflow: hidden; }
+.room-layout { display: grid; grid-template-columns: 1.45fr 1fr; gap: 65px; margin-top: 22px; }
+.room-map { position: relative; height: 450px; }
+.room-orbit { opacity: .7; }
+.room-core { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 230px; height: 230px; border: 1px solid var(--accent); border-radius: 50%; background: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; box-shadow: 0 0 0 12px rgba(24,69,184,.035); }
+.room-core > .pitch-icon { width: 30px; height: 30px; }
+.room-core > b { font: 400 65px/1 var(--display); color: var(--accent); }
+.room-core > span { font-size: 11px; letter-spacing: .05em; max-width: 180px; }
+.room-core > strong { font: 400 35px/1.1 var(--display); color: var(--accent); margin-top: 10px; }
+.room-core > small { font-size: 9px; max-width: 170px; letter-spacing: .05em; }
+.room-node { position: absolute; width: 230px; min-height: 113px; padding: 18px 26px 18px 18px; display: flex; align-items: center; gap: 15px; border: 1px solid var(--line); background: white; text-align: left; color: var(--ink); z-index: 2; transition: border-color 180ms ease, background 180ms ease; }
+.room-node:hover { border-color: var(--accent); background: #f3f6ff; }
+.room-node .pitch-icon { width: 45px; height: 45px; }
+.room-node strong { font-size: 16px; line-height: 1.5; }
+.room-create { left: 0; top: 12px; }
+.room-film { right: 0; top: 12px; }
+.room-gallery { left: 0; bottom: 12px; }
+.room-party { right: 0; bottom: 12px; }
+.room-plus { position: absolute; right: 9px; top: 5px; font-size: 18px; color: var(--accent); }
+.room-detail-copy[hidden] { display: none; }
+.room-attendance { display: flex; align-items: center; gap: 20px; margin-bottom: 15px; }
+.room-attendance .pitch-icon { width: 38px; height: 38px; }
+.room-attendance b { font: 400 61px/1 var(--display); color: var(--accent); }
+.room-attendance span { max-width: 170px; font-size: 14px; line-height: 1.5; }
+.room-program .pitch-schedule li { padding: 12px 0; font-size: 19px; }
+.room-elements { display: grid; gap: 10px; margin-top: 22px; }
+.room-elements > span { display: flex; align-items: center; gap: 14px; font-size: 14px; }
+.room-elements .pitch-icon { width: 26px; height: 26px; }
+.room-hint { margin-top: 18px; font-size: 13px; letter-spacing: .05em; color: var(--accent); }
+.room-roles { display: flex; align-items: center; justify-content: space-between; margin-top: 32px; border-top: 1px solid var(--line); padding-top: 20px; }
+.room-roles > span { display: flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: .04em; }
+.room-roles .pitch-icon { width: 24px; height: 24px; }
+.room-detail-dialog { position: fixed; width: min(700px, 90vw); max-height: 80dvh; padding: 45px 35px 35px; border: 1px solid var(--accent); color: var(--ink); background: white; }
+.room-detail-dialog::backdrop { background: rgba(255,255,255,.88); backdrop-filter: blur(10px); }
+.room-detail-dialog > button { position: absolute; right: 12px; top: 10px; width: 30px; height: 30px; background: white; border: 1px solid var(--accent); color: var(--accent); font-size: 20px; }
+.room-detail-dialog h2 { font-size: clamp(27px, 4vw, 44px); line-height: 1.2; margin: 10px 0 22px; }
+.room-detail-dialog p { font-size: clamp(16px, 2vw, 20px); line-height: 1.65; }
+[data-slide-id="jury"] .pitch-people.pitch-portraits { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+.pitch-portraits .pitch-person { padding: 24px; border: 1px solid var(--line); background: #f7f9fd; }
+.person-head { display: flex; align-items: center; gap: 20px; margin-bottom: 22px; }
+.person-photo { width: 142px; height: 160px; flex: none; background: #eaf0ff; }
+.person-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+[data-slide-id="jury"] .pitch-portraits .pitch-person h3 { font-size: 36px; line-height: 1.2; margin: 16px 0 0; }
+[data-slide-id="jury"] .pitch-portraits .pitch-person .eyebrow { font-size: 11px; }
+[data-slide-id="jury"] .pitch-portraits .pitch-person p { font-size: 20px; line-height: 1.45; }
+.jury-criteria { margin-top: 15px; font-size: 18px; color: var(--accent); }
+[data-slide-id="jury"] .pitch-talents { margin-top: 18px; }
+[data-slide-id="jury"] .pitch-talents img { height: 110px; }
+[data-slide-id="jury"] .pitch-talents figcaption { font-size: 14px; }
+.pitch-prize { position: relative; overflow: hidden; padding: 30px 38px; }
+.prize-emblem { position: relative; height: 130px; width: 100%; display: grid; place-items: center; }
+.prize-trophy { position: relative; width: 100px; height: 100px; color: white; z-index: 1; }
+.prize-orbit { color: #b8ceff; opacity: .65; }
+.prize-first { position: absolute; right: 30px; bottom: 5px; font: 400 45px/1 var(--display); color: #b8ceff; }
+.pitch-prize h3 { font-size: 27px; line-height: 1.25; margin: 20px 0 16px; }
+.pitch-prize p { font-size: 23px; line-height: 1.45; }
+.pitch-prize strong { margin-top: 20px; padding-top: 20px; font-size: 16px; }
+.pitch-tool-asks .pitch-card { display: grid; grid-template-columns: 54px 1fr; column-gap: 22px; padding: 28px; }
+.pitch-tool-asks .pitch-card > .pitch-icon { grid-row: span 2; width: 52px; height: 52px; }
+.pitch-tool-asks .pitch-card h3 { margin-bottom: 12px; font-size: 25px; }
+.pitch-tool-asks .pitch-card p { font-size: 23px; }
+.pitch-dome { position: relative; height: 345px; margin-top: 18px; border: 1px solid var(--line); overflow: hidden; background: white; }
+.pitch-dome iframe { position: relative; z-index: 1; width: 100%; height: 100%; border: 0; display: block; background: white; }
+.dome-decode-source { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+[data-slide-id="outcomes"] .pitch-heading h2 { font-size: 68px; max-width: 1400px; }
+[data-slide-id="outcomes"] .pitch-heading > p { font-size: 23px; }
+[data-slide-id="outcomes"] .pitch-deliverables { margin-top: 18px; font-size: 18px; }
+[data-slide-id="outcomes"] .pitch-close { margin-top: 20px; padding-top: 18px; }
+[data-slide-id="outcomes"] .pitch-close h3 { font-size: 25px; }
+[data-slide-id="outcomes"] .pitch-close p { font-size: 18px; margin-top: 8px; }
+body.fr-vertical .pitch-replay { font-size: 15px; padding-left: 12px; }
+body.fr-vertical .pitch-replay .pitch-icon { width: 26px; height: 26px; }
+body.fr-vertical .challenge-signals { gap: 35px; margin-top: 45px; }
+body.fr-vertical .challenge-signals > span { font-size: 25px; }
+body.fr-vertical .challenge-signals .pitch-icon { width: 48px; height: 48px; }
+body.fr-vertical .pitch-workflow { margin-top: 45px; }
+body.fr-vertical .pitch-workflow .pitch-card { padding: 34px; }
+body.fr-vertical .pitch-workflow .pitch-card > .pitch-icon { float: left; margin: 0 30px 20px 0; width: 74px; height: 74px; }
+body.fr-vertical .pitch-workflow .pitch-card p { clear: both; font-size: 31px; }
+body.fr-vertical .pitch-workflow .pitch-card h3 { font-size: 32px; min-height: 74px; display: flex; align-items: center; }
+body.fr-vertical .room-layout { grid-template-columns: 1fr; gap: 36px; margin-top: 45px; }
+body.fr-vertical .room-map { height: 640px; }
+body.fr-vertical .room-node { width: 260px; min-height: 150px; }
+body.fr-vertical .room-node strong { font-size: 22px; }
+body.fr-vertical .room-node .pitch-icon { width: 54px; height: 54px; }
+body.fr-vertical .room-core { width: 270px; height: 270px; }
+body.fr-vertical .room-core > b { font-size: 80px; }
+body.fr-vertical .room-core > span { font-size: 16px; }
+body.fr-vertical .room-core > strong { font-size: 42px; }
+body.fr-vertical .room-core > small { font-size: 13px; max-width: 220px; }
+body.fr-vertical .room-program { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 30px; }
+body.fr-vertical .room-attendance { grid-column: 1; margin: 0; }
+body.fr-vertical .room-attendance span { font-size: 20px; }
+body.fr-vertical .room-program .pitch-schedule { grid-row: span 2; }
+body.fr-vertical .room-program .pitch-schedule li { font-size: 24px; padding: 18px 0; }
+body.fr-vertical .room-elements { grid-column: 1; margin: 0; }
+body.fr-vertical .room-elements > span { font-size: 20px; }
+body.fr-vertical .room-elements .pitch-icon { width: 34px; height: 34px; }
+body.fr-vertical .room-hint { grid-column: 1 / -1; font-size: 20px; margin: 0; }
+body.fr-vertical .room-roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 45px; padding-top: 30px; }
+body.fr-vertical .room-roles > span { font-size: 19px; }
+body.fr-vertical .room-roles .pitch-icon { width: 32px; height: 32px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-people.pitch-portraits { grid-template-columns: 1fr; gap: 24px; }
+body.fr-vertical .person-photo { width: 160px; height: 170px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-portraits .pitch-person h3 { font-size: 48px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-portraits .pitch-person .eyebrow { font-size: 18px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-portraits .pitch-person p { font-size: 27px; }
+body.fr-vertical .person-head { margin-bottom: 14px; gap: 30px; }
+body.fr-vertical .jury-criteria { font-size: 25px; margin-top: 25px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-talents { margin-top: 25px; gap: 20px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-talents img { height: 170px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-talents figcaption { font-size: 21px; }
+body.fr-vertical .prize-emblem { height: 190px; }
+body.fr-vertical .prize-trophy { width: 150px; height: 150px; }
+body.fr-vertical .prize-first { font-size: 65px; }
+body.fr-vertical .pitch-prize p { font-size: 31px; }
+body.fr-vertical .pitch-tool-asks .pitch-card { grid-template-columns: 80px 1fr; }
+body.fr-vertical .pitch-tool-asks .pitch-card > .pitch-icon { width: 74px; height: 74px; }
+body.fr-vertical .pitch-dome { height: 800px; margin-top: 40px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-heading h2 { font-size: 100px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-heading > p { font-size: 34px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-deliverables { font-size: 28px; margin-top: 35px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-close { margin-top: 40px; padding-top: 30px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-close h3 { font-size: 37px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-close p { font-size: 30px; }
+@media (prefers-reduced-motion: reduce) { .fr-decode { display: none !important; } .pitch-icon-svg *, .pitch-orbit * { transition: none !important; } }
+
+#fr-curtain { background: transparent; }
+.club-photo-close { z-index: 12; }
+
+.room-artists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 16px; }
+.room-artists .room-node { position: relative; width: 100%; min-height: 58px; padding: 12px 28px 12px 15px; }
+.room-artists .room-node .pitch-icon { width: 28px; height: 28px; }
+.room-artists .room-node strong { font-size: 12px; letter-spacing: .03em; }
+body.fr-vertical .room-artists { gap: 15px; margin-top: 24px; }
+body.fr-vertical .room-artists .room-node { min-height: 100px; padding: 16px; gap: 10px; }
+body.fr-vertical .room-artists .room-node strong { font-size: 16px; }
+body.fr-vertical .room-artists .room-node .pitch-icon { width: 32px; height: 32px; }
+
+body.fr-vertical [data-slide-id="jury"] .pitch-heading h2 { font-size: 90px; margin-top: 24px; margin-bottom: 24px; }
+body.fr-vertical .pitch-portraits .person-photo { width: 140px; height: 145px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-portraits .pitch-person p { font-size: 28px; line-height: 1.35; }
+body.fr-vertical [data-slide-id="jury"] .pitch-talents img { height: 150px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-heading h2 { font-size: 92px; }
+body.fr-vertical [data-slide-id="outcomes"] .pitch-heading > p { font-size: 32px; }
+body.fr-vertical .pitch-dome { height: 660px; }
+/* Keep the entire headline readable at every fixed-stage scale. */
+.fr-cover { grid-template-columns: 1fr .9fr; gap: 65px; }
+.pitch-cover-copy { min-width: 0; max-width: 100%; }
+.fr-cover .pitch-cover-copy h1.cover-headline { font-size: 76px; line-height: 1.05; margin: 22px 0; }
+.cover-headline > span { display: block; white-space: nowrap; }
+.fr-cover .pitch-cover-copy > p { font-size: 25px; line-height: 1.45; }
+.fr-cover .pitch-date { font-size: 21px; margin-top: 28px; }
+.fr-cover .pitch-address { font-size: 20px !important; line-height: 1.5; margin-top: 16px; }
+.fr-cover .pitch-targets { font-size: 12px; line-height: 1.5; margin-top: 24px; padding-top: 18px; }
+/* The globe is a viewport-width layer; this box reserves its vertical space. */
+.pitch-dome { margin-left: -110px; margin-right: -110px; width: calc(100% + 220px); height: 300px; }
+.dome-fallback { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 7px; padding: 7px; background: white; }
+.dome-fallback .photo-plate { min-width: 0; min-height: 0; }
+.dome-fallback img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dome-decode-source { opacity: 0; pointer-events: none; }
+.pitch-photo-rail { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 7px; margin-top: 12px; }
+.pitch-photo-rail img { display: block; width: 100%; height: 58px; object-fit: cover; }
+iframe[data-gallery-frame] { transition: opacity 180ms ease; }
+[data-slide-id="outcomes"] .pitch-heading h2 { font-size: 62px; }
+body.fr-vertical .fr-cover { gap: 24px; padding-top: 130px; padding-bottom: 110px; }
+body.fr-vertical .cover-poster { height: 900px; }
+body.fr-vertical .fr-cover .pitch-cover-copy h1.cover-headline { font-size: 100px; line-height: 1.04; margin: 18px 0; }
+body.fr-vertical .fr-cover .pitch-cover-copy > p { font-size: 30px; line-height: 1.4; }
+body.fr-vertical .fr-cover .pitch-date { font-size: 25px; margin-top: 22px; }
+body.fr-vertical .fr-cover .pitch-address { font-size: 24px !important; line-height: 1.5; margin-top: 16px; }
+body.fr-vertical .fr-cover .pitch-targets { font-size: 16px; line-height: 1.5; margin-top: 20px; padding-top: 18px; }
+body.fr-vertical .pitch-dome { margin-left: -75px; margin-right: -75px; width: calc(100% + 150px); height: 600px; }
+body.fr-vertical .pitch-photo-rail { gap: 6px; margin-top: 16px; }
+body.fr-vertical .pitch-photo-rail img { height: 90px; }
+@media (prefers-reduced-motion: reduce) { iframe[data-gallery-frame] { transition: none; } }

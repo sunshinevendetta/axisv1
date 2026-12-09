@@ -129,9 +129,9 @@ export default function AiCreativeClubDeck({
 
   useEffect(() => {
     if (!isRevealing) return;
-    const timer = window.setTimeout(() => setIsRevealing(false), 2900);
+    const timer = window.setTimeout(() => setIsRevealing(false), theme === "light" ? 800 : 2900);
     return () => window.clearTimeout(timer);
-  }, [isRevealing]);
+  }, [isRevealing, theme]);
 
   useGSAP(
     () => {
@@ -693,6 +693,7 @@ export default function AiCreativeClubDeck({
       <div className="future-deck-desktop">
         <iframe
           data-ai-creative-club-deck="true"
+          allowFullScreen
           src={`${eventPath}/axis-horizontal.html`}
           title={`${eventTitle} proposal, desktop deck`}
           onLoad={handleDeckLoad}
@@ -710,6 +711,7 @@ export default function AiCreativeClubDeck({
       <div className="future-deck-mobile">
         <iframe
           data-ai-creative-club-deck="true"
+          allowFullScreen
           src={`${eventPath}/axis-vertical.html`}
           title={`${eventTitle} proposal, mobile deck`}
           onLoad={handleDeckLoad}

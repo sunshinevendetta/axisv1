@@ -288,6 +288,7 @@
     var stageHeight = orientation === "vertical" ? 2280 : 1080;
     var scale = Math.min(window.innerWidth / stageWidth, window.innerHeight / stageHeight);
     stage.style.transform = "translate(-50%, -50%) scale(" + scale + ")";
+    syncGallery();
   }
 
   function roleAsset(role) {
@@ -347,8 +348,8 @@
     gsap.set(reveal, { opacity: 0, y: 28 });
     gsap.set(crystal, { opacity: 0, scale: .985, filter: "blur(12px)" });
     var tl = gsap.timeline();
-    tl.to(crystal, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 1.7, ease: "power3.out" }, 0)
-      .to(reveal, { opacity: 1, y: 0, duration: .75, stagger: .07, ease: "power3.out" }, .2);
+    tl.to(crystal, { opacity: 1, scale: 1, filter: "blur(0px)", duration: .55, ease: "power3.out" }, 0)
+      .to(reveal, { opacity: 1, y: 0, duration: .35, stagger: .035, ease: "power3.out" }, .05);
     decodePanels(slide, tl);
     return tl;
   }
@@ -374,7 +375,7 @@
     if (!reducedMotion.matches) {
       var lines = slide.querySelectorAll(".orbit-line");
       gsap.set(lines, { strokeDashoffset: 130, opacity: 0 });
-      tl.to(lines, { strokeDashoffset: 0, opacity: 1, duration: 2.4, stagger: .12, ease: "power2.out" }, .15)
+      tl.to(lines, { strokeDashoffset: 0, opacity: 1, duration: .6, stagger: .12, ease: "power2.out" }, .15)
         .fromTo(slide.querySelector(".cover-star"), { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: .65, ease: "power3.out" }, 1.25);
     }
     addOrbitLoops(slide);
@@ -456,7 +457,7 @@
 
     return cacheAscii(host, renderAsciiPlate(w, h, grid, function (c, r) {
       var i = (r * grid.cols + c) * 4;
-      return (px[i] * .299 + px[i + 1] * .587 + px[i + 2] * .114) / 255;
+      return 1 - (px[i] * .299 + px[i + 1] * .587 + px[i + 2] * .114) / 255;
     }), grid, w, h, key);
   }
 
@@ -531,6 +532,15 @@
     canvas.height = h;
     var hint = Math.max(7, Math.min(13, w / 38));
     var img = el.querySelector("img");
+    if (img && !img.complete && !el.__decodeLoadBound) {
+      el.__decodeLoadBound = true;
+      img.addEventListener("load", function () {
+        var slide = el.closest(".fr-slide");
+        if (slide && slide.classList.contains("is-active") && activeTimeline && !reducedMotion.matches) {
+          decodeInto(el, activeTimeline, activeTimeline.time(), .9);
+        }
+      }, { once: true });
+    }
     var model = (img && img.naturalWidth && buildAsciiModel(canvas, img, w, h, hint)) || buildAsciiField(canvas, w, h, hint);
     if (!model) return;
     var ctx = canvas.getContext("2d");
@@ -539,7 +549,7 @@
     paintDecode(ctx, model, 0);
     tl.to(scan, {
       progress: 1,
-      duration: duration || 1.05,
+      duration: duration || .45,
       ease: "power2.inOut",
       onUpdate: function () { paintDecode(ctx, model, scan.progress); },
       onComplete: function () { ctx.clearRect(0, 0, model.w, model.h); canvas.style.opacity = "0"; },
@@ -553,7 +563,7 @@
       slide.querySelectorAll(".fr-decode").forEach(function (canvas) { canvas.style.opacity = "0"; });
       return;
     }
-    panels.forEach(function (el, index) { decodeInto(el, tl, .08 + index * .11); });
+    panels.forEach(function (el, index) { decodeInto(el, tl, .03 + index * .035); });
   }
 
   function animateIdeaFrost(slide) {
@@ -1047,7 +1057,52 @@
     return tl;
   }
 
+
+  function syncGallery() {
+    var frame = document.querySelector("[data-gallery-frame]");
+    if (!frame || !frame.contentWindow || !galleryHost) return;
+    var slide = galleryHost.closest(".fr-slide");
+    var active = !!slide && slide.classList.contains("is-active");
+    var bounds = galleryHost.getBoundingClientRect();
+    frame.style.position = "fixed";
+    frame.style.left = "0";
+    frame.style.top = bounds.top + "px";
+    frame.style.width = "100vw";
+    frame.style.height = bounds.height + "px";
+    frame.style.border = "0";
+    frame.style.zIndex = "30";
+    frame.style.background = "white";
+    frame.style.display = active ? "block" : "none";
+    if (!active) frame.dataset.ready = "false";
+    frame.style.opacity = active && frame.dataset.ready === "true" ? "1" : "0";
+    frame.style.pointerEvents = active && frame.dataset.ready === "true" ? "auto" : "none";
+    frame.contentWindow.postMessage({ type: "axis:gallery-visibility", active: active, scale: 1 }, window.location.origin);
+    frame.contentWindow.postMessage({ type: "axis:language", language: currentLanguage() }, window.location.origin);
+  }
+
+  function animatePitch(slide) {
+    var tl = revealBase(slide);
+    var shapes = Array.prototype.slice.call(slide.querySelectorAll(".pitch-icon-svg path, .pitch-icon-svg rect, .pitch-icon-svg circle, .pitch-icon-svg ellipse"));
+    shapes = shapes.filter(function (shape) { return typeof shape.getTotalLength === "function"; });
+    if (reducedMotion.matches) {
+      gsap.set(shapes, { clearProps: "strokeDasharray,strokeDashoffset,opacity,transform" });
+      gsap.set(slide.querySelectorAll(".room-node, .room-roles > span, .challenge-signals > span, .pitch-arrow"), { clearProps: "opacity,transform" });
+      return tl;
+    }
+    tl.fromTo(shapes,
+      { strokeDasharray: function (i, shape) { return Math.max(1, shape.getTotalLength()); }, strokeDashoffset: function (i, shape) { return Math.max(1, shape.getTotalLength()); } },
+      { strokeDashoffset: 0, duration: .85, stagger: .012, ease: "power2.inOut" }, .18);
+    tl.fromTo(slide.querySelectorAll(".room-node"), { opacity: 0, scale: .85, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: .6, stagger: .11, ease: "back.out(1.2)" }, .45);
+    tl.fromTo(slide.querySelectorAll(".room-roles > span, .challenge-signals > span"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .4, stagger: .06, ease: "power2.out" }, .5);
+    slide.querySelectorAll(".pitch-arrow").forEach(function (arrow, index) {
+      activeLoops.push(gsap.fromTo(arrow, { x: -8, opacity: .35 }, { x: 8, opacity: 1, duration: 1.1, delay: index * .3, repeat: -1, yoyo: true, ease: "sine.inOut" }));
+    });
+    addOrbitLoops(slide);
+    return tl;
+  }
+
   var scenes = {
+    "pitch-immersive": animatePitch,
     cover: animateCover,
     "orbit-system": animateOrbitSystem,
     "idea-frost": animateIdeaFrost,
@@ -1074,6 +1129,7 @@
     stopScene();
     var scene = scenes[slide.dataset.scene] || revealBase;
     activeTimeline = scene(slide);
+    syncGallery();
   }
 
   // Native dialog keeps photo viewing inside the deck and restores focus on close.
@@ -1086,6 +1142,8 @@
   photoClose.textContent = "\u00d7";
   photoClose.setAttribute("aria-label", "Close photograph");
   var photoImage = document.createElement("img");
+  photoImage.crossOrigin = "anonymous";
+  var photoReveal = null;
   photoDialog.appendChild(photoClose);
   photoDialog.appendChild(photoImage);
   document.body.appendChild(photoDialog);
@@ -1100,7 +1158,23 @@
       photoImage.src = link.href;
       photoImage.alt = link.querySelector("img").alt;
       photoDialog.showModal();
+      if (!reducedMotion.matches) {
+        if (photoReveal) photoReveal.kill();
+        photoReveal = gsap.timeline();
+        decodeInto(photoDialog, photoReveal, 0, .55);
+        photoImage.addEventListener("load", function () {
+          if (!photoDialog.open) return;
+          if (photoReveal) photoReveal.kill();
+          photoReveal = gsap.timeline();
+          decodeInto(photoDialog, photoReveal, 0, .55);
+        }, { once: true });
+      }
     });
+  });
+
+  photoDialog.addEventListener("close", function () {
+    if (photoReveal) photoReveal.kill();
+    photoDialog.querySelectorAll(".fr-decode").forEach(function (canvas) { canvas.style.opacity = "0"; });
   });
 
   function updateChrome() {
@@ -1148,6 +1222,46 @@
 
 
   buildDots();
+  document.querySelectorAll("[data-replay]").forEach(function (button) {
+    button.addEventListener("click", function () { enterSlide(slides[currentIndex]); });
+  });
+  var roomDialog = document.getElementById("room-detail-dialog");
+  if (roomDialog) {
+    document.body.appendChild(roomDialog);
+    roomDialog.querySelector("[data-room-close]").addEventListener("click", function () { roomDialog.close(); });
+    roomDialog.addEventListener("click", function (event) { if (event.target === roomDialog) roomDialog.close(); });
+    roomDialog.addEventListener("keydown", function (event) { event.stopPropagation(); });
+    document.querySelectorAll("[data-room-detail]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        roomDialog.querySelector("#room-detail-title").textContent = button.querySelector("strong").textContent;
+        roomDialog.querySelector("#room-detail-copy").textContent = button.querySelector(".room-detail-copy").textContent;
+        roomDialog.showModal();
+      });
+    });
+  }
+  var galleryFrame = document.querySelector("[data-gallery-frame]");
+  var galleryHost = galleryFrame && galleryFrame.parentElement;
+  if (galleryFrame) {
+    galleryFrame.addEventListener("load", syncGallery);
+    document.body.appendChild(galleryFrame);
+  }
+  window.addEventListener("axis:languagechange", function () {
+    if (roomDialog && roomDialog.open) roomDialog.close();
+    syncGallery();
+  });
+  window.addEventListener("message", function (event) {
+    if (event.origin !== window.location.origin) return;
+    var frame = document.querySelector("[data-gallery-frame]");
+    if (!frame || event.source !== frame.contentWindow) return;
+    var data = event.data || {};
+    if (data.type === "axis:gallery-ready") syncGallery();
+    if (data.type === "axis:gallery-rendered") { frame.dataset.ready = "true"; syncGallery(); }
+    if (data.type === "axis:gallery-navigate") {
+      if (data.direction === 1) next();
+      else if (data.direction === -1) previous();
+    }
+  });
+  reducedMotion.addEventListener("change", function () { enterSlide(slides[currentIndex]); });
   document.querySelectorAll("[data-artist-id]").forEach(function (button) {
     button.addEventListener("click", function () { openArtistModal(button.dataset.artistId, button); });
   });
@@ -1235,16 +1349,16 @@
     var ctx = curtainCtx, model = curtainModel;
     gsap.to(scan, {
       progress: 1,
-      duration: 2.6,
+      duration: .65,
       ease: "power2.inOut",
       onUpdate: function () { paintDecode(ctx, model, scan.progress); },
       onComplete: dropCurtain,
     });
     // The deck itself thaws as the frontier passes, the way the idea plate does.
-    gsap.set(stage, { filter: "blur(16px) saturate(.3) brightness(1.12) contrast(.88)" });
+    gsap.set(stage, { filter: "blur(6px) saturate(.7) brightness(1.05)" });
     gsap.to(stage, {
       filter: "blur(0px) saturate(1) brightness(1) contrast(1)",
-      duration: 2.4,
+      duration: .6,
       ease: "power2.inOut",
       onComplete: function () { stage.style.filter = ""; },
     });
@@ -1253,6 +1367,7 @@
 
   updateChrome();
   fit();
+  syncGallery();
 
   var embedded = !!(window.parent && window.parent !== window);
   if (embedded) {
