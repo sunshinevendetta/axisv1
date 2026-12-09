@@ -9994,5 +9994,40 @@
     "sha256": "53e483fae8e9bb044ccd584fe9e2c377563eeefa7db742e370ab32f1aba39986",
     "size": 1521321,
     "contentType": "image/png"
+  },
+  "/aicreativehackathon/white-poster.png": {
+    "url": "https://api.grove.storage/51ceebe39b6049042ba15c5862d86de45c08ae2cb04cca99f8463aaa452222a7",
+    "uri": "lens://51ceebe39b6049042ba15c5862d86de45c08ae2cb04cca99f8463aaa452222a7",
+    "sha256": "012669499210fbe242de6dcc300f247657fc7ac8bf65ea85109d4ffb4f0164c5",
+    "size": 1464527,
+    "contentType": "image/png"
+  },
+  "/aicreativehackathon/talent/luis-r-conriquez.webp": {
+    "url": "https://api.grove.storage/202997cebf076e85bb630da79354e85407e0b70160d48330066543aa9cebba0d",
+    "uri": "lens://202997cebf076e85bb630da79354e85407e0b70160d48330066543aa9cebba0d",
+    "sha256": "f2762c992631c067f0df0d23c61d0387d8d140a955614180ac4aee5cadf95126",
+    "size": 32358,
+    "contentType": "image/webp"
+  },
+  "/aicreativehackathon/talent/natanael-cano.jpg": {
+    "url": "https://api.grove.storage/eae1367ead03bdba26c4156cb3f18d4caf40c056777e1e0fd5695dc5ec109bda",
+    "uri": "lens://eae1367ead03bdba26c4156cb3f18d4caf40c056777e1e0fd5695dc5ec109bda",
+    "sha256": "ac924b9d6e61e55406dfe4d379f82a45b05ebec7ec988adf93df8248de89026f",
+    "size": 272364,
+    "contentType": "image/jpeg"
+  },
+  "/aicreativehackathon/talent/aleman.jpg": {
+    "url": "https://api.grove.storage/367f54c84e86a2b2e9fd358fc0f48f6a2fac3f48b570da57b265b635386a718f",
+    "uri": "lens://367f54c84e86a2b2e9fd358fc0f48f6a2fac3f48b570da57b265b635386a718f",
+    "sha256": "7ae20b254e679d878b9604e9152562173247598971e1528aeab44c6c5dfe4417",
+    "size": 105403,
+    "contentType": "image/jpeg"
+  },
+  "/aicreativehackathon/talent/gera-mx.jpg": {
+    "url": "https://api.grove.storage/908d3a3f249053536afcdd89c650d8020ed659867c496eb2a13a021d83fbabea",
+    "uri": "lens://908d3a3f249053536afcdd89c650d8020ed659867c496eb2a13a021d83fbabea",
+    "sha256": "f16c39327197a37c9271ff97c3db2d05dca07f655699e5bb74297cf714a26899",
+    "size": 74883,
+    "contentType": "image/jpeg"
   }
 }

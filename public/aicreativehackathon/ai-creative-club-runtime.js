@@ -263,14 +263,14 @@
   // their markup, concepts and translations intact; removing an id from here
   // puts one back (its frame coordinate then needs a pass, since the numbers
   // are authored for the slides that actually run).
-  var HELD_BACK = ["missions", "leaderboard", "measurement", "event-partner", "event-partner-operates", "presenting", "roles", "signature", "continuation"];
+  var HELD_BACK = [];
 
   function selectSlides() {
     var view = parentUrl().searchParams.get("view") || "extended";
     var ids = null;
-    if (view === "short") ids = ["cover", "audience", "brand-function", "presenting", "close"];
-    if (view === "sheet") ids = ["close"];
-    if (view === "intro") ids = ["cover", "idea", "event", "audience", "program", "roles"];
+    if (view === "short") ids = ["cover", "workflow", "sponsor-ask", "outcomes"];
+    if (view === "sheet") ids = ["sponsor-ask"];
+    if (view === "intro") ids = ["cover", "workflow", "experience", "jury"];
     allSlides.forEach(function (slide) {
       var visible = (!ids || ids.indexOf(slide.dataset.slideId) !== -1) &&
         HELD_BACK.indexOf(slide.dataset.slideId) === -1;
@@ -410,7 +410,7 @@
     plate.width = w;
     plate.height = h;
     var pctx = plate.getContext("2d");
-    pctx.fillStyle = "rgba(0,0,0,.98)";
+    pctx.fillStyle = "rgba(255,255,255,.98)";
     pctx.fillRect(0, 0, w, h);
     pctx.textAlign = "center";
     pctx.textBaseline = "middle";
@@ -421,8 +421,8 @@
         var glyph = ASCII_RAMP.charAt(Math.min(ASCII_RAMP.length - 1, Math.floor(lum * ASCII_RAMP.length)));
         if (glyph === " ") continue;
         pctx.fillStyle = lum > .62
-          ? "rgba(255,255,255," + (.5 + lum * .5).toFixed(3) + ")"
-          : "rgba(255,255,255," + (.26 + lum * .62).toFixed(3) + ")";
+          ? "rgba(17,35,73," + (.5 + lum * .5).toFixed(3) + ")"
+          : "rgba(17,35,73," + (.26 + lum * .62).toFixed(3) + ")";
         pctx.fillText(glyph, (c + .5) * grid.cellW, (r + .5) * grid.cellH);
       }
     }

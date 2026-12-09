@@ -31,7 +31,7 @@
       Object.freeze({ id: "budget-production", title: "PRODUCTION", note: "Technical systems, staffing and event operation." }),
       Object.freeze({ id: "budget-audiovisual", title: "AUDIOVISUAL", note: "Visual rendering, routing, display integration and event output." }),
       Object.freeze({ id: "budget-programming", title: "PROGRAMMING", note: "Five-hour cinematic video hackathon, talks and final screenings." }),
-      Object.freeze({ id: "budget-creative-ai", title: "CREATIVE AI WORKSHOP", note: "Anana: creative lead and official ChatGPT Mexico creator. Sunshine Vendetta: open-source models and ComfyUI." }),
+      Object.freeze({ id: "budget-creative-ai", title: "CREATIVE AI WORKSHOP", note: "Anana: creative reference and official ChatGPT Mexico creator. Sunshine Vendetta: Claude and Higgsfield." }),
       Object.freeze({ id: "budget-digital-art", title: "DIGITAL ART", note: "Curated local and international onchain artists, plus people creating onsite." }),
       Object.freeze({ id: "budget-activations", title: "CLUB ACTIVATIONS", note: "Small partner experiences integrated throughout the night." }),
       Object.freeze({ id: "budget-media", title: "MEDIA", note: "Photography, video and event documentation." }),

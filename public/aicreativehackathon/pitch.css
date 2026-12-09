@@ -1,0 +1,188 @@
+﻿@import url("/aicreativeclub/fonts.css");
+
+:root {
+  --paper: #ffffff;
+  --ink: #111827;
+  --accent: #1845b8;
+  --muted: #4b5563;
+  --line: #cbd5e1;
+  --sans: "Bingo", Arial, sans-serif;
+  --display: "Atelier", Georgia, serif;
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+}
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+body.fr-vertical { --stage-w: 1080px; --stage-h: 2280px; }
+a, button { color: inherit; font: inherit; }
+a { text-underline-offset: 6px; }
+button { cursor: pointer; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 6px; }
+#viewport { position: fixed; inset: 0; overflow: hidden; background: var(--paper); }
+#stage { position: absolute; left: 50%; top: 50%; width: var(--stage-w); height: var(--stage-h); transform: translate(-50%, -50%); transform-origin: center; overflow: hidden; background: var(--paper); }
+.fr-slide { position: absolute; inset: 0; visibility: hidden; opacity: 0; overflow: hidden; pointer-events: none; background: var(--paper); isolation: isolate; }
+.fr-slide.is-active { visibility: visible; opacity: 1; pointer-events: auto; }
+.fr-slide.is-view-hidden { display: none; }
+.pitch-slide { padding: 155px 110px 95px; }
+.fr-frame-top { position: absolute; top: 45px; left: 110px; right: 110px; display: flex; align-items: center; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 600; letter-spacing: .12em; }
+.pitch-brand { display: flex; align-items: center; gap: 18px; }
+.pitch-brand img { width: 44px; height: 38px; object-fit: contain; }
+.fr-coordinate { display: flex; align-items: center; gap: 35px; color: var(--muted); }
+.fr-coordinate span:first-child { color: var(--accent); }
+.eyebrow { display: block; color: var(--accent); font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: .14em; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: var(--display); font-weight: 400; letter-spacing: -.025em; }
+h1 { font-size: 95px; line-height: 1.03; }
+h2 { font-size: 83px; line-height: 1.05; max-width: 1430px; margin: 24px 0; }
+h3 { font-size: 27px; line-height: 1.3; font-weight: 600; }
+p { font-size: 27px; line-height: 1.5; color: var(--muted); }
+.pitch-heading > p { max-width: 1330px; }
+.pitch-card { border: 1px solid var(--line); padding: 40px; background: #f7f9fd; }
+.pitch-card h3 { color: var(--accent); margin-bottom: 24px; }
+.pitch-card p { font-size: 25px; }
+.fr-cover { display: grid; grid-template-columns: 1fr .82fr; gap: 80px; align-items: center; padding-top: 120px; }
+.cover-poster { align-self: stretch; min-height: 0; display: grid; place-items: center; }
+.cover-poster img { width: 100%; height: 100%; max-height: 860px; object-fit: contain; }
+.pitch-cover-copy h1 { margin: 28px 0; }
+.pitch-cover-copy > p { font-size: 28px; }
+.pitch-date { display: block; margin-top: 44px; color: var(--accent); font-size: 23px; letter-spacing: .05em; }
+.pitch-address { margin-top: 22px; font-size: 22px !important; line-height: 1.6; color: var(--ink); }
+.pitch-targets { display: block; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.7; letter-spacing: .08em; color: var(--accent); }
+.pitch-workflow { display: grid; grid-template-columns: 1fr 50px 1fr 50px 1fr; align-items: stretch; margin-top: 70px; }
+.pitch-workflow .pitch-card { padding: 42px 35px; }
+.pitch-arrow { align-self: center; text-align: center; color: var(--accent); font-size: 42px; }
+.pitch-footnote { position: absolute; bottom: 96px; left: 110px; right: 110px; font-size: 20px; border-top: 1px solid var(--line); padding-top: 24px; }
+.pitch-metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 35px; border-block: 1px solid var(--line); padding: 35px 0; }
+.pitch-metrics > div { padding-left: 35px; border-left: 1px solid var(--line); }
+.pitch-metrics > div:first-child { border: 0; padding-left: 0; }
+.pitch-metrics b { display: block; font: 400 100px/1 var(--display); color: var(--accent); }
+.pitch-metrics span { display: block; margin-top: 18px; font-size: 17px; letter-spacing: .06em; }
+.pitch-experience-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; margin-top: 42px; }
+.pitch-schedule { list-style: none; margin: 0; padding: 0; }
+.pitch-schedule li { padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 23px; }
+.pitch-people { display: grid; grid-template-columns: 1.05fr 1fr; gap: 70px; margin-top: 46px; }
+.pitch-person h3 { margin: 18px 0; font: 400 49px/1.15 var(--display); }
+.pitch-person h3 span { font-size: 31px; color: var(--muted); }
+.pitch-person .eyebrow { font-size: 14px; }
+.pitch-person p { font-size: 24px; }
+.pitch-jury { padding: 35px; border: 1px solid var(--accent); background: #f3f6ff; }
+.pitch-creative-team { display: grid; gap: 32px; }
+.pitch-creative-team .pitch-person + .pitch-person { padding-top: 24px; border-top: 1px solid var(--line); }
+.pitch-source { display: inline-block; margin-top: 22px; font-size: 14px; color: var(--accent); }
+.pitch-criteria { border-top: 1px solid var(--line); margin-top: 25px; padding-top: 20px; font-size: 20px !important; }
+.pitch-ask { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; margin-top: 46px; }
+.pitch-prize { padding: 38px 45px; background: #112349; color: white; }
+.pitch-prize-number { display: block; font: 400 125px/.95 var(--display); }
+.pitch-prize h3 { margin: 26px 0 22px; font-size: 30px; }
+.pitch-prize p { font-size: 25px; color: #e7edfb; }
+.pitch-prize strong { display: block; border-top: 1px solid #7586aa; padding-top: 24px; margin-top: 30px; font-size: 18px; letter-spacing: .06em; }
+.pitch-tool-asks { display: grid; grid-template-rows: 1fr 1fr; gap: 24px; }
+.pitch-tool-asks .pitch-card { padding: 30px 35px; }
+.pitch-tool-asks h3 { margin-bottom: 14px; }
+.pitch-proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 35px; }
+.pitch-proof img { width: 100%; height: 205px; object-fit: cover; display: block; }
+.pitch-archive { display: block; margin-top: 12px; color: var(--muted); font-size: 12px; letter-spacing: .1em; }
+.pitch-deliverables { font-size: 20px; margin-top: 26px; }
+.pitch-close { display: flex; align-items: center; justify-content: space-between; gap: 35px; margin-top: 35px; padding-top: 25px; border-top: 1px solid var(--line); }
+.pitch-close h3 { color: var(--accent); }
+.pitch-close p { font-size: 20px; margin-top: 12px; }
+.pitch-close > a { flex: none; color: var(--accent); font-size: 20px; }
+#fr-curtain { position: fixed; inset: 0; z-index: 200; width: 100%; height: 100%; background: white; }
+#progress { position: fixed; z-index: 80; top: 0; left: 0; width: 0; height: 3px; background: var(--accent); }
+.nav-btn { position: fixed; z-index: 90; top: 50%; transform: translateY(-50%); width: 38px; height: 48px; display: grid; place-items: center; background: rgba(255,255,255,.94); border: 1px solid var(--line); color: var(--accent); padding: 9px; }
+#nav-prev { left: 5px; } #nav-next { right: 5px; }
+.nav-btn svg { width: 20px; height: 20px; }
+.nav-btn:disabled { opacity: .2; cursor: default; }
+#dots { position: fixed; bottom: 17px; left: 50%; transform: translateX(-50%); z-index: 90; display: flex; gap: 9px; }
+#dots button { width: 8px; height: 8px; border: 1px solid var(--accent); border-radius: 8px; padding: 0; background: white; }
+#dots button.is-active { width: 23px; background: var(--accent); }
+#counter { position: fixed; z-index: 90; right: 18px; bottom: 16px; color: var(--muted); font-size: 11px; letter-spacing: .1em; }
+#counter b { color: var(--accent); }
+.club-photo-dialog { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 65px 25px 25px; background: white; border: 0; }
+.club-photo-dialog::backdrop { background: rgba(255,255,255,.95); }
+.club-photo-dialog img { width: 100%; height: 100%; object-fit: contain; }
+.club-photo-close { position: absolute; top: 16px; right: 24px; width: 44px; height: 40px; border: 1px solid var(--accent); background: white; color: var(--accent); font-size: 26px; }
+body.is-sheet-view .nav-btn, body.is-sheet-view #dots, body.is-sheet-view #counter { display: none; }
+body.fr-vertical .pitch-slide { padding: 180px 75px 125px; }
+body.fr-vertical .fr-frame-top { top: 55px; left: 75px; right: 75px; font-size: 14px; }
+body.fr-vertical .fr-coordinate { gap: 20px; }
+body.fr-vertical .fr-coordinate span:last-child { display: none; }
+body.fr-vertical .eyebrow { font-size: 22px; }
+body.fr-vertical h1 { font-size: 115px; }
+body.fr-vertical h2 { font-size: 100px; margin: 35px 0; line-height: 1.1; }
+body.fr-vertical p { font-size: 36px; }
+body.fr-vertical .fr-cover { display: flex; flex-direction: column; gap: 30px; padding-top: 130px; }
+body.fr-vertical .cover-poster { width: 100%; height: 1000px; flex: none; }
+body.fr-vertical .cover-poster img { max-height: none; }
+body.fr-vertical .pitch-cover-copy { width: 100%; }
+body.fr-vertical .pitch-cover-copy h1 { max-width: 900px; margin: 30px 0; }
+body.fr-vertical .pitch-cover-copy > p { font-size: 34px; }
+body.fr-vertical .pitch-date { margin-top: 30px; font-size: 28px; }
+body.fr-vertical .pitch-address { font-size: 28px !important; }
+body.fr-vertical .pitch-targets { font-size: 20px; margin-top: 28px; }
+body.fr-vertical .pitch-workflow { grid-template-columns: 1fr; gap: 20px; margin-top: 80px; }
+body.fr-vertical .pitch-workflow .pitch-card { padding: 45px; }
+body.fr-vertical .pitch-card h3 { font-size: 32px; }
+body.fr-vertical .pitch-card p { font-size: 34px; }
+body.fr-vertical .pitch-arrow { transform: rotate(90deg); font-size: 48px; }
+body.fr-vertical .pitch-footnote { left: 75px; right: 75px; bottom: 125px; font-size: 28px; }
+body.fr-vertical .pitch-metrics { grid-template-columns: 1fr; gap: 34px; padding: 40px 0; margin-top: 65px; }
+body.fr-vertical .pitch-metrics > div { display: flex; gap: 40px; align-items: center; padding-left: 0; border: 0; }
+body.fr-vertical .pitch-metrics b { font-size: 120px; min-width: 250px; }
+body.fr-vertical .pitch-metrics span { margin: 0; font-size: 25px; }
+body.fr-vertical .pitch-experience-bottom { grid-template-columns: 1fr; gap: 55px; margin-top: 55px; }
+body.fr-vertical .pitch-schedule li { font-size: 31px; padding: 25px 0; }
+body.fr-vertical .pitch-people { grid-template-columns: 1fr; gap: 50px; margin-top: 50px; }
+body.fr-vertical .pitch-person { padding: 35px; }
+body.fr-vertical .pitch-person .eyebrow { font-size: 20px; }
+body.fr-vertical .pitch-person h3 { font-size: 60px; margin: 24px 0; }
+body.fr-vertical .pitch-person h3 span { font-size: 40px; }
+body.fr-vertical .pitch-person p { font-size: 31px; }
+body.fr-vertical .pitch-source { font-size: 20px; }
+body.fr-vertical .pitch-criteria { font-size: 28px !important; }
+body.fr-vertical .pitch-creative-team { gap: 25px; }
+body.fr-vertical .pitch-ask { grid-template-columns: 1fr; gap: 40px; margin-top: 55px; }
+body.fr-vertical .pitch-prize { padding: 45px; }
+body.fr-vertical .pitch-prize-number { font-size: 140px; }
+body.fr-vertical .pitch-prize h3 { font-size: 40px; }
+body.fr-vertical .pitch-prize p { font-size: 33px; }
+body.fr-vertical .pitch-prize strong { font-size: 25px; }
+body.fr-vertical .pitch-tool-asks .pitch-card { padding: 40px; }
+body.fr-vertical .pitch-tool-asks .pitch-card p { font-size: 31px; }
+body.fr-vertical .pitch-proof { grid-template-columns: 1fr; gap: 22px; margin-top: 45px; }
+body.fr-vertical .pitch-proof img { height: 260px; }
+body.fr-vertical .pitch-proof a:last-child { display: none; }
+body.fr-vertical .pitch-archive { font-size: 18px; margin-top: 18px; }
+body.fr-vertical .pitch-deliverables { font-size: 28px; margin-top: 45px; }
+body.fr-vertical .pitch-close { flex-direction: column; align-items: flex-start; gap: 32px; margin-top: 45px; }
+body.fr-vertical .pitch-close h3 { font-size: 37px; }
+body.fr-vertical .pitch-close p { font-size: 30px; }
+body.fr-vertical .pitch-close > a { font-size: 28px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+@media print { .nav-btn, #dots, #counter, #progress, #fr-curtain { display: none !important; } }
+
+/* Artist references support the jury profile, without adding a separate slide. */
+.pitch-talents { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 25px; }
+.pitch-talents figure { margin: 0; }
+.pitch-talents img { display: block; width: 100%; height: 150px; object-fit: cover; object-position: center 28%; }
+.pitch-talents figcaption { margin-top: 10px; color: var(--ink); font-size: 17px; }
+[data-slide-id="jury"] .pitch-people { margin-top: 28px; gap: 50px; }
+[data-slide-id="jury"] .pitch-jury { padding: 25px 30px; }
+[data-slide-id="jury"] .pitch-person h3 { font-size: 41px; margin: 14px 0; }
+[data-slide-id="jury"] .pitch-person p { font-size: 22px; line-height: 1.4; }
+[data-slide-id="jury"] .pitch-person h3 span { font-size: 25px; }
+[data-slide-id="jury"] .pitch-creative-team { gap: 20px; }
+[data-slide-id="jury"] .pitch-creative-team .pitch-person + .pitch-person { padding-top: 18px; }
+[data-slide-id="jury"] .pitch-source { margin-top: 14px; }
+[data-slide-id="jury"] .pitch-criteria { margin-top: 16px; padding-top: 14px; font-size: 18px !important; }
+body.fr-vertical .pitch-talents { grid-template-columns: repeat(2, 1fr); gap: 25px; margin-top: 40px; }
+body.fr-vertical .pitch-talents img { height: 210px; }
+body.fr-vertical .pitch-talents figcaption { font-size: 24px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-people { margin-top: 35px; gap: 25px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-person { padding: 24px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-person h3 { font-size: 52px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-person h3 span { font-size: 31px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-person p { font-size: 28px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-criteria { font-size: 25px !important; }
+body.fr-vertical [data-slide-id="jury"] .pitch-source { font-size: 18px; }

@@ -47,9 +47,11 @@ const LANGUAGES: Array<{
 export default function AiCreativeClubDeck({
   eventPath = "/aicreativeclub",
   eventTitle = "AI Creative Club",
+  theme = "dark",
 }: {
   eventPath?: string;
   eventTitle?: string;
+  theme?: "dark" | "light";
 }) {
   const { language, setLanguage } = useSiteLanguage();
   /* The gate is the first screen: it opens on load and only a choice closes it. */
@@ -659,6 +661,33 @@ export default function AiCreativeClubDeck({
             transition: none;
           }
         }
+
+        .future-language[data-theme="light"] .future-language-modal {
+          background: rgba(255,255,255,.95);
+        }
+        .future-language[data-theme="light"] .future-language-modal::before {
+          background-image: linear-gradient(rgba(24,69,184,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(24,69,184,.12) 1px, transparent 1px);
+        }
+        .future-language[data-theme="light"] .future-language-panel {
+          background: #ffffff;
+          color: #111827;
+          border-color: #1845b8;
+          box-shadow: 0 24px 90px rgba(17,35,73,.12);
+        }
+        .future-language[data-theme="light"] .future-language-panel::before { border-color: #cbd5e1; }
+        .future-language[data-theme="light"] .future-language-panel::after { background: none; }
+        .future-language[data-theme="light"] .future-language-title { color: #111827; }
+        .future-language[data-theme="light"] :is(.future-language-kicker, .future-language-trigger__label, .future-language-trigger__mark, .future-language-title span, .future-language-option__name, .future-language-option__selected, .future-language-option__index) { color: #1845b8; }
+        .future-language[data-theme="light"] :is(.future-language-intro, .future-language-option__detail) { color: #4b5563; }
+        .future-language[data-theme="light"] .future-language-options,
+        .future-language[data-theme="light"] .future-language-option { border-color: #cbd5e1; }
+        .future-language[data-theme="light"] .future-language-option { color: #111827; }
+        .future-language[data-theme="light"] .future-language-option:is(:hover, :focus-visible, [aria-pressed="true"]) { background: #edf2ff; }
+        .future-language[data-theme="light"] .future-language-option::after,
+        .future-language[data-theme="light"] .future-language-trigger::before,
+        .future-language[data-theme="light"] .future-language-trigger::after { background: #1845b8; }
+        .future-language[data-theme="light"] .future-language-trigger,
+        .future-language[data-theme="light"] .future-language-close { color: #1845b8; border-color: #1845b8; background: rgba(255,255,255,.96); }
       `}</style>
 
       <div className="future-deck-desktop">
@@ -673,7 +702,7 @@ export default function AiCreativeClubDeck({
             width: "100%",
             height: "100%",
             border: "none",
-            background: "#000000",
+            background: theme === "light" ? "#ffffff" : "#000000",
           }}
         />
       </div>
@@ -690,12 +719,12 @@ export default function AiCreativeClubDeck({
             width: "100%",
             height: "100%",
             border: "none",
-            background: "#000000",
+            background: theme === "light" ? "#ffffff" : "#000000",
           }}
         />
       </div>
 
-      <div ref={languageRootRef} className="future-language">
+      <div ref={languageRootRef} className="future-language" data-theme={theme}>
         <button
           ref={languageTriggerRef}
           className="future-language-trigger"

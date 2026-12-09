@@ -22,7 +22,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -51,7 +51,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -62,7 +62,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -100,7 +100,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -230,7 +230,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -483,7 +483,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -702,7 +702,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -713,7 +713,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -733,7 +733,7 @@
     "summary": "The hackathon opens at 17:00. Talks and creative guidance begin at 17:15.",
     "details": [
       "Anana leads cinematic creation",
-      "Sunshine Vendetta talks open-source models and ComfyUI",
+      "Sunshine Vendetta talks Claude and Higgsfield",
       "Create the 60-second film during the 17:00–22:00 program"
     ]
   },
@@ -810,7 +810,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1165,7 +1165,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1451,7 +1451,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1539,7 +1539,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1572,7 +1572,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1725,7 +1725,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1755,7 +1755,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1766,7 +1766,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1786,7 +1786,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1797,7 +1797,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1808,7 +1808,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1819,7 +1819,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1830,7 +1830,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1841,7 +1841,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1852,7 +1852,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1863,7 +1863,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1884,7 +1884,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1941,7 +1941,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -1952,7 +1952,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -2011,7 +2011,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -2030,7 +2030,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -2057,7 +2057,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -2175,7 +2175,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -2196,7 +2196,7 @@
     "details": [
       "January 14, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
-      "Sunshine Vendetta: talk on open-source models and ComfyUI",
+      "Sunshine Vendetta: talk on Claude and Higgsfield",
       "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
     ]
   },
@@ -3876,7 +3876,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3886,7 +3886,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3896,7 +3896,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3906,7 +3906,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3916,7 +3916,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3926,7 +3926,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3936,7 +3936,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3946,7 +3946,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3956,7 +3956,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3966,7 +3966,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3976,7 +3976,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3986,7 +3986,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -3996,7 +3996,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4006,7 +4006,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4016,7 +4016,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4026,7 +4026,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4036,7 +4036,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4046,7 +4046,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4056,7 +4056,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4066,7 +4066,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4076,7 +4076,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4086,7 +4086,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4096,7 +4096,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4106,7 +4106,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4116,7 +4116,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4126,7 +4126,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4136,7 +4136,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4146,7 +4146,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4156,7 +4156,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4166,7 +4166,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4176,7 +4176,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -4186,7 +4186,7 @@
       "details": [
         "14 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
-        "Sunshine Vendetta: charla sobre modelos open source y ComfyUI",
+        "Sunshine Vendetta: charla sobre Claude y Higgsfield",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     }
@@ -5847,7 +5847,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5857,7 +5857,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5867,7 +5867,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5877,7 +5877,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5887,7 +5887,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5897,7 +5897,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5907,7 +5907,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5917,7 +5917,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5927,7 +5927,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5937,7 +5937,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5947,7 +5947,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5957,7 +5957,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5967,7 +5967,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5977,7 +5977,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5987,7 +5987,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -5997,7 +5997,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6007,7 +6007,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6017,7 +6017,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6027,7 +6027,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6037,7 +6037,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6047,7 +6047,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6057,7 +6057,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6067,7 +6067,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6077,7 +6077,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6087,7 +6087,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6097,7 +6097,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6107,7 +6107,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6117,7 +6117,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6127,7 +6127,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6137,7 +6137,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6147,7 +6147,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     },
@@ -6157,7 +6157,7 @@
       "details": [
         "2027年1月14日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
-        "Sunshine Vendetta：开源模型与ComfyUI分享",
+        "Sunshine Vendetta：Claude与Higgsfield分享",
         "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
       ]
     }
