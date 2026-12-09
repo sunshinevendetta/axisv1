@@ -29,6 +29,7 @@ export function Providers({
   const showLanguageSwitch =
     !pathname?.startsWith("/okx") &&
     !pathname?.startsWith("/aicreativeclub") &&
+    !pathname?.startsWith("/aicreativehackathon") &&
     !isNeoRenaissance;
 
   useEffect(() => {

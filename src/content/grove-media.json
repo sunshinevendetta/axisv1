@@ -9980,5 +9980,19 @@
     "sha256": "15d09ad9b0a3f713befad6b4905cdde808930e7a21ccc1d2522c2ebc60435d6b",
     "size": 610041,
     "contentType": "image/png"
+  },
+  "/aicreativehackathon/flyer.png": {
+    "url": "https://api.grove.storage/6c15e4dbcef0568405b4df6c94290980136fdc81238e7987c847a9616791a9da",
+    "uri": "lens://6c15e4dbcef0568405b4df6c94290980136fdc81238e7987c847a9616791a9da",
+    "sha256": "64f50e3ac5c44869fd8a6f722a6f997eb17edb29063e16d2917ae37f66027b8e",
+    "size": 1495433,
+    "contentType": "image/png"
+  },
+  "/aicreativehackathon/poster.png": {
+    "url": "https://api.grove.storage/35f4c158d2ea70470ba709b78d10b2f2218f070fd4863bdf146a2780e878ce20",
+    "uri": "lens://35f4c158d2ea70470ba709b78d10b2f2218f070fd4863bdf146a2780e878ce20",
+    "sha256": "53e483fae8e9bb044ccd584fe9e2c377563eeefa7db742e370ab32f1aba39986",
+    "size": 1521321,
+    "contentType": "image/png"
   }
 }

@@ -44,7 +44,13 @@ const LANGUAGES: Array<{
   },
 ];
 
-export default function AiCreativeClubDeck() {
+export default function AiCreativeClubDeck({
+  eventPath = "/aicreativeclub",
+  eventTitle = "AI Creative Club",
+}: {
+  eventPath?: string;
+  eventTitle?: string;
+}) {
   const { language, setLanguage } = useSiteLanguage();
   /* The gate is the first screen: it opens on load and only a choice closes it. */
   const [isGateOpen, setIsGateOpen] = useState(true);
@@ -658,8 +664,8 @@ export default function AiCreativeClubDeck() {
       <div className="future-deck-desktop">
         <iframe
           data-ai-creative-club-deck="true"
-          src="/aicreativeclub/axis-horizontal.html"
-          title="AI Creative Club proposal, desktop deck"
+          src={`${eventPath}/axis-horizontal.html`}
+          title={`${eventTitle} proposal, desktop deck`}
           onLoad={handleDeckLoad}
           style={{
             position: "fixed",
@@ -675,8 +681,8 @@ export default function AiCreativeClubDeck() {
       <div className="future-deck-mobile">
         <iframe
           data-ai-creative-club-deck="true"
-          src="/aicreativeclub/axis-vertical.html"
-          title="AI Creative Club proposal, mobile deck"
+          src={`${eventPath}/axis-vertical.html`}
+          title={`${eventTitle} proposal, mobile deck`}
           onLoad={handleDeckLoad}
           style={{
             position: "fixed",
@@ -738,7 +744,7 @@ export default function AiCreativeClubDeck() {
               </button>
             )}
 
-            <p className="future-language-kicker">AXIS · AI Creative Club</p>
+            <p className="future-language-kicker">AXIS · {eventTitle}</p>
             <h2 id="future-language-title" className="future-language-title">
               Select <span>language</span>
             </h2>
