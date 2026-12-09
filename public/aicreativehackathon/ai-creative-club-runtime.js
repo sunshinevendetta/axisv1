@@ -1066,11 +1066,12 @@
     var bounds = galleryHost.getBoundingClientRect();
     frame.style.position = "fixed";
     frame.style.left = "0";
-    frame.style.top = bounds.top + "px";
+    if (!active) galleryViewerOpen = false;
+    frame.style.top = galleryViewerOpen ? "0" : bounds.top + "px";
     frame.style.width = "100vw";
-    frame.style.height = bounds.height + "px";
+    frame.style.height = galleryViewerOpen ? "100dvh" : bounds.height + "px";
     frame.style.border = "0";
-    frame.style.zIndex = "30";
+    frame.style.zIndex = galleryViewerOpen ? "180" : "30";
     frame.style.background = "white";
     frame.style.display = active ? "block" : "none";
     if (!active) frame.dataset.ready = "false";
@@ -1157,6 +1158,10 @@
       event.preventDefault();
       photoImage.src = link.href;
       photoImage.alt = link.querySelector("img").alt;
+      if (link.closest(".pitch-photo-rail, .dome-fallback") && galleryFrame && galleryFrame.dataset.ready === "true") {
+        galleryFrame.contentWindow.postMessage({ type: "axis:gallery-open", src: link.href }, window.location.origin);
+        return;
+      }
       photoDialog.showModal();
       if (!reducedMotion.matches) {
         if (photoReveal) photoReveal.kill();
@@ -1241,6 +1246,7 @@
   }
   var galleryFrame = document.querySelector("[data-gallery-frame]");
   var galleryHost = galleryFrame && galleryFrame.parentElement;
+  var galleryViewerOpen = false;
   if (galleryFrame) {
     galleryFrame.addEventListener("load", syncGallery);
     document.body.appendChild(galleryFrame);
@@ -1254,6 +1260,7 @@
     var frame = document.querySelector("[data-gallery-frame]");
     if (!frame || event.source !== frame.contentWindow) return;
     var data = event.data || {};
+    if (data.type === "axis:gallery-viewer") { galleryViewerOpen = data.open === true; syncGallery(); }
     if (data.type === "axis:gallery-ready") syncGallery();
     if (data.type === "axis:gallery-rendered") { frame.dataset.ready = "true"; syncGallery(); }
     if (data.type === "axis:gallery-navigate") {

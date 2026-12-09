@@ -33,6 +33,7 @@ type DomeGalleryProps = {
   imageBorderRadius?: string;
   openedImageBorderRadius?: string;
   grayscale?: boolean;
+  onImageSelect?: (src: string) => void;
 };
 
 type ItemDef = {
@@ -162,6 +163,7 @@ export default function DomeGallery({
   imageBorderRadius = "30px",
   openedImageBorderRadius = "30px",
   grayscale = true,
+  onImageSelect,
 }: DomeGalleryProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   const mainRef = useRef<HTMLDivElement>(null);
@@ -362,6 +364,15 @@ export default function DomeGallery({
 
   const openItemFromElement = useCallback((el: HTMLElement) => {
     if (openingRef.current) return;
+    if (onImageSelect) {
+      const src = el.parentElement?.dataset.src || el.querySelector("img")?.src;
+      if (src) {
+        stopInertia();
+        el.focus({ preventScroll: true });
+        onImageSelect(src);
+      }
+      return;
+    }
     openingRef.current = true;
     openStartedAtRef.current = performance.now();
     lockScroll();
@@ -491,6 +502,8 @@ export default function DomeGallery({
     lockScroll,
     openedImageHeight,
     openedImageWidth,
+    onImageSelect,
+    stopInertia,
     segments,
     unlockScroll,
   ]);
