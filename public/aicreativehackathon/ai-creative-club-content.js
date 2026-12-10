@@ -4,7 +4,7 @@
   "cover.tag": "A SPONSORSHIP INVITATION",
   "cover.title": "Five hours. One film. One winner.",
   "cover.copy": "A 60-second cinematic challenge built around Claude + Higgsfield, followed by an AXIS club night.",
-  "cover.meta": "14 JAN 2027 · 17:00–22:00",
+  "cover.meta": "21 JAN 2027 · 17:00–22:00",
   "cover.targets": "SPONSOR TARGETS / CLAUDE COMMUNITY + HIGGSFIELD",
   "workflow.tag": "01 / THE CHALLENGE",
   "workflow.title": "From a blank page to a cinematic minute.",
@@ -87,7 +87,7 @@
   "cover.line2": "One film.",
   "cover.line3": "One winner."
 };
-  var poster = "https://api.grove.storage/51ceebe39b6049042ba15c5862d86de45c08ae2cb04cca99f8463aaa452222a7";
+  var poster = "https://api.grove.storage/cdca1161d80983383379ae40d0a0a3f64c10cb210c4748315e9883f1fbd05e79";
   var mark = "https://api.grove.storage/f092748720fc54e3f432085cd227721b391058fd84b16479cba5677aa3877fd8";
   var GLYPHS = {
     gallery: '<rect x="3" y="4.5" width="18" height="15" rx="1"/><path d="m3.6 16 4.7-4 3.6 2.8 3.4-2.6L20.4 16"/><circle cx="8.6" cy="9" r="1.3"/>',
@@ -156,7 +156,7 @@
   function card(title, copy, classes) { return '<article class="pitch-card ' + (classes || '') + '" data-reveal data-decode>' + icon(title.indexOf('claude') !== -1 ? 'quote' : title.indexOf('higgsfield') !== -1 ? 'projector' : 'film') + text(title, 'h3') + text(copy) + '</article>'; }
   var slides = [
     slide('cover', '01', 'HACKATHON',
-      '<div class="cover-poster" data-decode><img crossorigin="anonymous" src="' + poster + '" alt="AI Creative Club — Hackathon Edition, January 14, 2027" fetchpriority="high"></div>' + orbit('cover-orbit') +
+      '<div class="cover-poster" data-decode><img crossorigin="anonymous" src="' + poster + '" alt="AI Creative Club — Hackathon Edition, January 21, 2027" fetchpriority="high"></div>' + orbit('cover-orbit') +
       '<div class="pitch-cover-copy" data-reveal>' + text('cover.tag', 'span', 'eyebrow') + '<h1 class="cover-headline">' + text('cover.line1','span') + ' ' + text('cover.line2','span') + ' ' + text('cover.line3','span') + '</h1>' + text('cover.copy') + text('cover.meta', 'strong', 'pitch-date') + '<p class="pitch-address">AXIS Speakeasy Club<br>Álvaro Obregón 180 · Roma Norte · CDMX</p>' + text('cover.targets', 'span', 'pitch-targets') + '</div>', 'fr-cover'),
     slide('workflow', '02', 'CLAUDE → HIGGSFIELD',
       '<div class="pitch-heading" data-reveal>' + text('workflow.tag', 'span', 'eyebrow') + text('workflow.title', 'h2') + text('workflow.copy') + '</div><div class="challenge-signals" data-reveal><span>' + icon('clock') + '<b>5 HRS</b></span><span>' + icon('film') + '<b>60 SEC</b></span><span>' + icon('trophy') + text('challenge.winner','b') + '</span></div><div class="pitch-workflow">' + card('workflow.claude','workflow.claudeCopy') + '<span class="pitch-arrow" aria-hidden="true">→</span>' + card('workflow.higgsfield','workflow.higgsfieldCopy') + '<span class="pitch-arrow" aria-hidden="true">→</span>' + card('workflow.finish','workflow.finishCopy') + '</div>' + text('workflow.note','p','pitch-footnote')),

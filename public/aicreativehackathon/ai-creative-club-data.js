@@ -2,9 +2,9 @@
   "use strict";
 
   window.AI_CREATIVE_CLUB = Object.freeze({
-    date: "2027-01-14",
-    endDate: "2027-01-15",
-    displayDate: "January 14, 2027",
+    date: "2027-01-21",
+    endDate: "2027-01-22",
+    displayDate: "January 21, 2027",
     dayName: "Thursday",
     venue: "AXIS Speakeasy Club",
     venueSlug: "axis-speakeasy-club",
