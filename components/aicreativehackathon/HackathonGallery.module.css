@@ -25,3 +25,5 @@
 .controls { top: calc(8px * var(--gallery-ui-scale)); gap: calc(3px * var(--gallery-ui-scale)); }
 .controls button { padding: calc(6px * var(--gallery-ui-scale)) calc(10px * var(--gallery-ui-scale)); font-size: calc(11px * var(--gallery-ui-scale)); }
 .hint { font-size: calc(10px * var(--gallery-ui-scale)); bottom: calc(8px * var(--gallery-ui-scale)); }
+.gallery { inset: 0; }
+.hint { bottom: 55px; left: auto; right: 70px; width: fit-content; margin: auto; padding: 8px 14px; border-radius: 30px; background: rgba(255,255,255,.92); font-size: 12px; }

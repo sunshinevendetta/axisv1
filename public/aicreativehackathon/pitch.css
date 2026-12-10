@@ -381,3 +381,68 @@ body.fr-vertical .pitch-dome { margin-left: -75px; margin-right: -75px; width: c
 body.fr-vertical .pitch-photo-rail { gap: 6px; margin-top: 16px; }
 body.fr-vertical .pitch-photo-rail img { height: 90px; }
 @media (prefers-reduced-motion: reduce) { iframe[data-gallery-frame] { transition: none; } }
+/* The jury profile owns its artist credits; community roles stay separate. */
+[data-slide-id="jury"] .pitch-heading h2 { font-size: 62px; max-width: 1550px; }
+.jury-layout { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 32px; margin-top: 28px; }
+.jury-lead { border: 1px solid var(--line); padding: 30px; background: #f7f9fd; }
+.jury-lead .person-head { margin-bottom: 14px; }
+.jury-lead .person-photo { width: 170px; height: 175px; }
+[data-slide-id="jury"] .jury-lead h3 { font-size: 52px; margin: 12px 0; }
+[data-slide-id="jury"] .jury-lead .pitch-person p { font-size: 23px; max-width: 850px; }
+.jury-credits { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 22px; }
+.jury-credits h4 { margin: 0; font-size: 21px; font-weight: 600; color: var(--accent); }
+[data-slide-id="jury"] .jury-credits .pitch-talents { margin-top: 16px; gap: 14px; }
+[data-slide-id="jury"] .jury-credits .pitch-talents img { height: 120px; }
+[data-slide-id="jury"] .jury-credits .pitch-talents figcaption { font-size: 16px; }
+.jury-community { display: grid; align-content: start; gap: 22px; padding: 20px 8px; }
+.jury-community > h4 { margin: 0; font-size: 15px; }
+.jury-community .pitch-person + .pitch-person { border-top: 1px solid var(--line); padding-top: 24px; }
+.jury-community .person-photo { width: 105px; height: 115px; }
+.jury-community .person-head { gap: 18px; margin-bottom: 12px; }
+[data-slide-id="jury"] .jury-community h3 { font-size: 32px; margin: 10px 0; }
+[data-slide-id="jury"] .jury-community .eyebrow { font-size: 12px; }
+[data-slide-id="jury"] .jury-community p { font-size: 21px; }
+.jury-decision { display: flex; align-items: center; gap: 20px; border-top: 1px solid var(--line); margin-top: 28px; padding-top: 20px; }
+.jury-decision .pitch-icon { width: 52px; height: 52px; flex: none; }
+.jury-decision strong { color: var(--accent); font-size: 18px; letter-spacing: .06em; }
+.jury-decision p { font-size: 21px; margin-top: 8px; }
+body.fr-vertical [data-slide-id="jury"] .pitch-heading h2 { font-size: 80px; }
+body.fr-vertical .jury-layout { grid-template-columns: 1fr; gap: 30px; }
+body.fr-vertical .jury-lead { padding: 34px; }
+body.fr-vertical .jury-lead .person-photo { width: 190px; height: 205px; }
+body.fr-vertical [data-slide-id="jury"] .jury-lead h3 { font-size: 56px; }
+body.fr-vertical [data-slide-id="jury"] .jury-lead .pitch-person p { font-size: 29px; }
+body.fr-vertical .jury-credits h4 { font-size: 27px; }
+body.fr-vertical [data-slide-id="jury"] .jury-credits .pitch-talents { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+body.fr-vertical [data-slide-id="jury"] .jury-credits .pitch-talents img { height: 170px; }
+body.fr-vertical [data-slide-id="jury"] .jury-credits .pitch-talents figcaption { font-size: 21px; }
+body.fr-vertical .jury-community { gap: 25px; }
+body.fr-vertical .jury-community > h4 { font-size: 22px; }
+body.fr-vertical .jury-community .person-photo { width: 125px; height: 135px; }
+body.fr-vertical [data-slide-id="jury"] .jury-community h3 { font-size: 42px; }
+body.fr-vertical [data-slide-id="jury"] .jury-community .eyebrow { font-size: 18px; }
+body.fr-vertical [data-slide-id="jury"] .jury-community p { font-size: 28px; }
+body.fr-vertical .jury-decision strong { font-size: 25px; }
+body.fr-vertical .jury-decision p { font-size: 28px; }
+/* The Dome fills the viewport; only the text panels sit above its photos. */
+body.dome-backdrop #viewport { z-index: 1; background: transparent; pointer-events: none; }
+body.dome-backdrop #stage, body.dome-backdrop [data-slide-id="outcomes"] { background: transparent; pointer-events: none; }
+body.dome-backdrop [data-slide-id="outcomes"] a, body.dome-backdrop [data-slide-id="outcomes"] button { pointer-events: auto; }
+[data-slide-id="outcomes"] .pitch-dome { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border: 0; z-index: -1; }
+.dome-fallback { transition: opacity 180ms ease; }
+.is-gallery-ready .dome-fallback { opacity: 0; visibility: hidden; }
+body.dome-backdrop [data-slide-id="outcomes"] .pitch-heading { max-width: 1120px; padding: 24px 30px; border: 1px solid rgba(203,213,225,.8); background: rgba(255,255,255,.94); border-radius: 12px; }
+body.dome-backdrop [data-slide-id="outcomes"] .pitch-heading h2 { font-size: 51px; margin: 14px 0; }
+body.dome-backdrop [data-slide-id="outcomes"] .pitch-heading > p { font-size: 22px; }
+.dome-summary { position: absolute; left: 110px; right: 110px; bottom: 90px; padding: 20px 30px; border: 1px solid rgba(203,213,225,.8); background: rgba(255,255,255,.94); border-radius: 12px; }
+.dome-summary .pitch-archive { margin-top: 0; }
+[data-slide-id="outcomes"] .dome-summary .pitch-deliverables { font-size: 17px; margin-top: 10px; }
+[data-slide-id="outcomes"] .dome-summary .pitch-close { margin-top: 12px; padding-top: 12px; }
+body.fr-vertical.dome-backdrop [data-slide-id="outcomes"] .pitch-heading { padding: 28px; }
+body.fr-vertical.dome-backdrop [data-slide-id="outcomes"] .pitch-heading h2 { font-size: 64px; }
+body.fr-vertical.dome-backdrop [data-slide-id="outcomes"] .pitch-heading > p { font-size: 27px; }
+body.fr-vertical .dome-summary { left: 75px; right: 75px; bottom: 130px; padding: 28px; }
+body.fr-vertical [data-slide-id="outcomes"] .dome-summary .pitch-deliverables { font-size: 24px; }
+body.fr-vertical [data-slide-id="outcomes"] .dome-summary .pitch-close { gap: 16px; }
+body.fr-vertical [data-slide-id="outcomes"] .dome-summary .pitch-close h3 { font-size: 30px; }
+body.fr-vertical [data-slide-id="outcomes"] .dome-summary .pitch-close p { font-size: 25px; }

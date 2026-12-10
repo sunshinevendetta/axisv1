@@ -21,13 +21,11 @@ export default function HackathonGallery() {
   const { language, setLanguage } = useSiteLanguage();
   const [active, setActive] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
-  const [grid, setGrid] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [deckScale, setDeckScale] = useState(1);
   const [fullscreen, setFullscreen] = useState(false);
-  const [canFullscreen, setCanFullscreen] = useState(false);
   const text = copy[language === "zh-Hant" ? "zh" : language];
-  const showGrid = grid || reducedMotion;
+  const showGrid = reducedMotion;
   useAsciiGallery(rootRef, active && !reducedMotion);
   const openPhoto = useCallback((src: string) => {
     const index = hackathonGalleryPhotos.findIndex(photo => photo.src === src);
@@ -40,7 +38,6 @@ export default function HackathonGallery() {
     const update = () => setReducedMotion(media.matches);
     update();
     media.addEventListener("change", update);
-    setCanFullscreen(document.fullscreenEnabled);
     const onFullscreen = () => setFullscreen(Boolean(document.fullscreenElement));
     document.addEventListener("fullscreenchange", onFullscreen);
     const embedded = window.parent !== window;
@@ -92,14 +89,6 @@ export default function HackathonGallery() {
 
   return (
     <div ref={rootRef} className={styles.root} style={{ "--gallery-ui-scale": fullscreen ? 1 : Math.min(4, Math.max(1, 1 / deckScale)) } as CSSProperties}>
-      <div className={styles.controls} role="group" aria-label="Gallery view">
-        <button type="button" aria-pressed={!showGrid} disabled={reducedMotion} onClick={() => setGrid(false)}>{text.dome}</button>
-        <button type="button" aria-pressed={showGrid} onClick={() => setGrid(true)}>{text.grid}</button>
-        {canFullscreen && <button type="button" aria-pressed={fullscreen} onClick={() => {
-          const request = document.fullscreenElement ? document.exitFullscreen() : rootRef.current?.requestFullscreen();
-          request?.catch(() => setCanFullscreen(false));
-        }}>{fullscreen ? text.exit : text.fullscreen}</button>}
-      </div>
       <div ref={galleryRef} className={styles.gallery} onKeyDownCapture={event => {
         const target = event.target as HTMLElement;
         if (!showGrid && target.getAttribute("role") === "button" && ["Enter", " "].includes(event.key)) {
