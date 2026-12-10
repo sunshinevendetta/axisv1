@@ -1,34 +1,35 @@
 import type { Metadata } from "next";
 import AiCreativeClubDeck from "@/components/aicreativeclub/AiCreativeClubDeck";
 
-export const dynamic = "force-dynamic";
+const shareImage = "https://axis.show/api/share/hackathon-jan21-2027";
 
 const title = "AI Creative Hackathon — Claude + ElevenLabs";
 const description = "January 21, 2027 at AXIS Speakeasy Club, Álvaro Obregón 180, Roma Norte, Mexico City. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and ElevenLabs. Claude + ElevenLabs power the creative workflow. Marcela Recio creates the cinematic idea challenge. Marcela, Anana and Sunshine judge one first-place winner. Anana is an official ChatGPT Mexico creator. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
 
 export const metadata: Metadata = {
-  title,
+  title: `${title} — January 21, 2027`,
   description,
   alternates: { canonical: "/aicreativehackathon-elevenlabs" },
   robots: { index: false, follow: false },
   openGraph: {
-    title,
+    title: `${title} — January 21, 2027`,
     description,
     url: "https://axis.show/aicreativehackathon-elevenlabs",
     type: "website",
     siteName: "AXIS",
     images: [{
-      url: "https://api.grove.storage/cdca1161d80983383379ae40d0a0a3f64c10cb210c4748315e9883f1fbd05e79",
-      width: 1254,
-      height: 1254,
+      url: shareImage,
+      type: "image/jpeg",
+      width: 1200,
+      height: 1200,
       alt: "AI Creative Hackathon — January 21, 2027 at AXIS Speakeasy Club",
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title,
+    title: `${title} — January 21, 2027`,
     description,
-    images: ["https://api.grove.storage/cdca1161d80983383379ae40d0a0a3f64c10cb210c4748315e9883f1fbd05e79"],
+    images: [shareImage],
   },
 };
 
@@ -36,7 +37,7 @@ const event = {
   "@context": "https://schema.org",
   "@type": "Event",
   name: title,
-  image: "https://api.grove.storage/cdca1161d80983383379ae40d0a0a3f64c10cb210c4748315e9883f1fbd05e79",
+  image: shareImage,
   description,
   startDate: "2027-01-21T17:00:00-06:00",
   endDate: "2027-01-22T02:00:00-06:00",
