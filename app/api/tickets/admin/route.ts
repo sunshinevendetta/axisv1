@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { deliverTickets, staffEvent, ticketConfiguration } from "@/src/lib/tickets";
+import { deliverTickets, fulfillTicket, paymentLinkEvent, staffEvent, ticketConfiguration, ticketStripe } from "@/src/lib/tickets";
 import { withTicketStore } from "@/src/lib/ticket-store";
 import { ticketEvents } from "@/src/lib/ticket-events";
 
@@ -40,6 +40,18 @@ export async function POST(request: Request) {
   const eventId = staffEvent(request);
   if (!eventId) return NextResponse.json({ error: "Event staff key required" }, { status: 401, headers });
   const body = await request.json().catch(() => null);
+  if (body && typeof body.sessionId === "string") {
+    if (!/^cs_(?:live|test)_[a-zA-Z0-9]{16,200}$/.test(body.sessionId)) return NextResponse.json({ error: "Valid Stripe Checkout Session ID required" }, { status: 400, headers });
+    try {
+      const session = await ticketStripe().checkout.sessions.retrieve(body.sessionId);
+      if (paymentLinkEvent(session) !== eventId) return NextResponse.json({ error: "Paid session not found for this event" }, { status: 404, headers });
+      if (session.payment_status !== "paid" || session.status !== "complete") return NextResponse.json({ error: "Checkout session is not paid and complete" }, { status: 409, headers });
+      await fulfillTicket(session);
+      return NextResponse.json({ reconciled: true }, { headers });
+    } catch {
+      return NextResponse.json({ error: "Could not reconcile this session. Check Stripe, storage and email configuration." }, { status: 503, headers });
+    }
+  }
   if (!body || typeof body.ticketId !== "string" || body.ticketId.length > 250) return NextResponse.json({ error: "Ticket ID required" }, { status: 400, headers });
   try {
     const ticket = await withTicketStore((state) => {

@@ -38,7 +38,7 @@ Subscribed events:
 - `charge.refunded`
 - `charge.dispute.created`
 
-Do not enable the staged webhook while the old implementation is deployed: it ignores Payment Link purchases. After an authorized deployment containing these changes, enable this endpoint in Stripe. If any purchases occurred before activation, resend their signed Checkout events from Stripe Workbench after activation. Enabling a previously disabled endpoint does not itself backfill those purchases.
+Do not enable the staged webhook while the old implementation is deployed: it ignores Payment Link purchases. After deployment containing these changes, enable this endpoint in Stripe. If any purchases occurred before activation, use the event-scoped staff dashboard's **Recover a paid Stripe session** action with each Checkout Session ID; it retrieves the session from Stripe, verifies that it is paid and belongs to the selected event, and runs the same idempotent fulfillment path. Alternatively, resend the signed Checkout events from Stripe Workbench after activation. Enabling a previously disabled endpoint does not itself backfill those purchases.
 
 This implementation has not been built, typechecked, linted, or executed after these changes, per the user's instruction to skip checks. Configuration presence is not proof of inbox delivery or working live payments. No test charges or test emails were sent.
 
@@ -60,7 +60,7 @@ Stripe receives a retryable error if any ticket emails fail. A repeated webhook 
 
 Server-only mail settings: `BREVO_SMTP_HOST`, `BREVO_SMTP_PORT`, `BREVO_SMTP_USER`, `BREVO_SMTP_PASS`, `CUSTOM_FROM`, and `ADMIN_EMAIL`. Production requires TLS. The logo is explicitly included in server bundles for fulfillment, demo and staff resend routes.
 
-Open `/tickets/admin` with the appropriate event staff key to inspect configured dependencies, allocations, admissions and pending emails, retry failures, or resend a specific paid ticket. Requested resends keep the original token and have a one-minute cooldown. The dashboard automatically shows only the event authorized by the key. Cross-event sales data, pending emails, resends and scans are denied server-side. Identical keys configured for both events fail closed. Staff credentials stay in component memory and are never stored in browser storage. API responses containing ticket information are private and uncached.
+Open `/tickets/admin` with the appropriate event staff key to inspect configured dependencies, allocations, admissions and pending emails, retry failures, recover a paid Payment Link session that the webhook did not record, or resend a specific paid ticket. Session recovery requires `STRIPE_SECRET_KEY`; normal webhook fulfillment does not. Recovery and requested resends retain the original QR token. The dashboard automatically shows only the event authorized by the key. Cross-event sales data, pending emails, recoveries, resends and scans are denied server-side. Identical keys configured for both events fail closed. Staff credentials stay in component memory and are never stored in browser storage. API responses containing ticket information are private and uncached.
 
 Any refund, including a partial refund, or a dispute revokes the entire order under the existing policy. A refund arriving before the paid event is recorded and prevents later issuance of usable access. Automatic dispute reinstatement is deliberately not performed. Do not create replacement entitlements to retry mail.
 

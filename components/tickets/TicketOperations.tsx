@@ -15,6 +15,7 @@ export default function TicketOperations() {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [ticketId, setTicketId] = useState("");
+  const [sessionId, setSessionId] = useState("");
 
   async function load() {
     const response = await fetch("/api/tickets/admin", { headers: { Authorization: `Bearer ${secret}` }, cache: "no-store" });
@@ -37,6 +38,18 @@ export default function TicketOperations() {
       const result = await response.json() as { error?: string };
       if (!response.ok) throw new Error(result.error || "Delivery pending");
       setMessage("Email sent with the original QR.");
+      await load();
+    } catch (error) { setMessage(error instanceof Error ? error.message : "Could not connect"); }
+    finally { setBusy(false); }
+  }
+
+  async function reconcile() {
+    setBusy(true); setMessage("");
+    try {
+      const response = await fetch("/api/tickets/admin", { method: "POST", headers: { Authorization: `Bearer ${secret}`, "Content-Type": "application/json" }, body: JSON.stringify({ sessionId: sessionId.trim() }) });
+      const result = await response.json() as { error?: string };
+      if (!response.ok) throw new Error(result.error || "Could not reconcile payment");
+      setMessage("Paid session reconciled. Ticket emails were sent or queued for retry.");
       await load();
     } catch (error) { setMessage(error instanceof Error ? error.message : "Could not connect"); }
     finally { setBusy(false); }
@@ -67,6 +80,11 @@ export default function TicketOperations() {
       <div className="rounded-xl border border-white/20 p-5"><h2 className="text-xl">Resend an existing ticket</h2>
         <label className="mt-3 block">Ticket ID<input value={ticketId} onChange={(event) => setTicketId(event.target.value)} className="mt-2 block w-full rounded border border-white/25 bg-zinc-900 p-3" /></label>
         <button disabled={busy || !ticketId.trim()} onClick={() => void retry(ticketId.trim(), true)} className="mt-3 rounded-full border px-4 py-2 disabled:opacity-40">Resend original QR</button>
+      </div>
+      <div className="rounded-xl border border-white/20 p-5"><h2 className="text-xl">Recover a paid Stripe session</h2>
+        <p className="mt-2 text-sm text-white/60">Use this if Stripe shows a successful payment but no ticket appears above. The session must be paid and belong to this event.</p>
+        <label className="mt-3 block">Checkout Session ID<input value={sessionId} onChange={(event) => setSessionId(event.target.value)} placeholder="cs_live_…" className="mt-2 block w-full rounded border border-white/25 bg-zinc-900 p-3" /></label>
+        <button disabled={busy || !sessionId.trim()} onClick={() => void reconcile()} className="mt-3 rounded-full border px-4 py-2 disabled:opacity-40">Reconcile paid session</button>
       </div>
     </> : null}
   </div></main>;
