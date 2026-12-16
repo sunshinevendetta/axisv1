@@ -6,6 +6,9 @@ import { get, put, BlobPreconditionFailedError } from "@vercel/blob";
 
 export type StoredTicket = {
   id: string; event: string; email: string; name: string; phone: string;
+  // Keep the Stripe checkout address immutable for order reconciliation.
+  // Staff-confirmed corrections change delivery only, never the entitlement.
+  deliveryEmail?: string;
   token?: string; sessionId?: string; paymentIntent?: string; orderId?: string;
   ordinal?: number; orderQuantity?: number;
   status: "reserved" | "paid" | "expired" | "revoked" | "demo";
@@ -55,7 +58,12 @@ function validateState(value: TicketState) {
 }
 
 async function readBlobState(namespace: "live" | "demo") {
-  const result = await get(blobPath(namespace), { access: "private", useCache: false });
+  // Compressed responses carry weak W/ ETags, which cannot satisfy ifMatch.
+  // Request the original representation so leases, refunds and scans can use
+  // its strong ETag without weakening optimistic concurrency protection.
+  const result = await get(blobPath(namespace), {
+    access: "private", useCache: false, headers: { "Accept-Encoding": "identity" },
+  });
   if (!result) return { state: emptyState(), etag: undefined };
   if (!result.stream || result.statusCode !== 200) throw new Error("Ticket storage unavailable");
   const state = validateState(await new Response(result.stream).json() as TicketState);

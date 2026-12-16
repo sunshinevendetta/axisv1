@@ -1,4 +1,4 @@
-import { brandLogoAttachment, brandLogoSrc } from "@/src/lib/brand-email";
+import groveMedia from "@/src/content/grove-media.json";
 import { ticketEvents, type TicketEvent } from "@/src/lib/ticket-events";
 import type { StoredTicket } from "@/src/lib/ticket-store";
 
@@ -9,6 +9,10 @@ function escapeHtml(value: string) {
 function money(amount: number) {
   return `MX$${(amount / 100).toFixed(2)}`;
 }
+
+// Email clients load branding themselves. Ticket delivery must never download
+// a decorative asset from a third-party host before sending the QR.
+function brandLogoSrc() { return groveMedia["/logow.png"].url; }
 
 export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: string, qr: Buffer, demo = false) {
   const event = ticketEvents[eventId];
@@ -46,7 +50,6 @@ export function ticketEmail(ticket: StoredTicket, eventId: TicketEvent, url: str
 <tr><td align="center" style="padding:26px 24px;background:#080808;color:#aaa;font-size:12px;line-height:1.8;">¿Necesitas ayuda? Responde a este correo.<br/><a href="https://axis.show" style="color:#fff;text-decoration:none;letter-spacing:2px;">BUILT ON AXIS</a></td></tr>
 </table></td></tr></table></body></html>`,
     attachments: [
-      brandLogoAttachment(),
       { filename: "axis-ticket-qr.png", content: qr, contentType: "image/png", cid: "ticket-qr", contentDisposition: "inline" as const },
       { filename: "axis-ticket.png", content: qr, contentType: "image/png", contentDisposition: "attachment" as const },
     ],

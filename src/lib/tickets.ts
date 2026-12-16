@@ -10,7 +10,7 @@ import type { TicketEvent } from "@/src/lib/ticket-events";
 
 export function ticketStripe() {
   if (!process.env.STRIPE_SECRET_KEY) throw new Error("Stripe is not configured");
-  return new Stripe(process.env.STRIPE_SECRET_KEY);
+  return new Stripe(process.env.STRIPE_SECRET_KEY, { timeout: 10000, maxNetworkRetries: 1 });
 }
 export function ticketOrigin() {
   const origin = new URL(process.env.TICKETS_BASE_URL || "https://axis.show");
@@ -52,7 +52,7 @@ async function issuePaymentLinkTickets(session: Stripe.Checkout.Session, eventId
   const quantity = (session.amount_total ?? 0) / unit;
   const intent = typeof session.payment_intent === "string" ? session.payment_intent : session.payment_intent?.id;
   const email = session.customer_details?.email || session.customer_email;
-  if (session.metadata?.event_id !== eventId || session.mode !== "payment" || session.currency !== "mxn" ||
+  if ((session.metadata?.event_id && session.metadata.event_id !== eventId) || session.mode !== "payment" || session.currency !== "mxn" ||
       !Number.isInteger(quantity) || quantity < 1 || quantity > 10 || !intent || !email ||
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
       (session.amount_subtotal != null && session.amount_subtotal !== session.amount_total) ||
@@ -142,12 +142,13 @@ export function staffEvent(request: Request): TicketEvent | null {
 export function staffAuthorized(request: Request, event: TicketEvent) {
   return staffEvent(request) === event;
 }
-export async function fulfillTicket(session: Stripe.Checkout.Session) {
-  if (session.payment_status !== "paid" || session.status !== "complete") return;
+export async function fulfillTicket(session: Stripe.Checkout.Session, options: { deliver?: boolean } = {}) {
+  if (session.payment_status !== "paid" || session.status !== "complete") return [];
   const event = paymentLinkEvent(session);
   if (event) {
-    await deliverTickets(await issuePaymentLinkTickets(session, event));
-    return;
+    const ids = await issuePaymentLinkTickets(session, event);
+    if (options.deliver !== false) await deliverTickets(ids);
+    return ids;
   }
   const ids = await withTicketStore((state) => {
     const first = state.tickets.find((item) => item.id === session.metadata?.ticket_id);
@@ -169,7 +170,8 @@ export async function fulfillTicket(session: Stripe.Checkout.Session) {
     for (const [index, ticket] of tickets.entries()) {
       if (ticket.status === "revoked" || state.revokedIntents.includes(intent)) { ticket.status = "revoked"; continue; }
       if (index >= quantity) { ticket.status = "expired"; continue; }
-      if (ticket.status === "expired") throw new Error("Reservation expired");
+      // A delayed successful payment can follow an expiry/failure notification.
+      // Verified payment for the same session takes precedence; refunds above do not.
       if (maximum) {
         ticket.email = email!;
         ticket.name = session.customer_details?.name || "Guest";
@@ -188,25 +190,28 @@ export async function fulfillTicket(session: Stripe.Checkout.Session) {
     }
     return paidIds;
   });
-  await deliverTickets(ids);
+  if (options.deliver !== false) await deliverTickets(ids);
+  return ids;
 }
 
 export async function sendTicketMail(ticket: StoredTicket, event: TicketEvent, url: string, demo = false) {
   if (demo ? ticket.status !== "demo" : ticket.status !== "paid" || !ticket.sessionId || !ticket.paymentIntent) throw new Error("Ticket is not eligible for delivery");
   if (!ticket.token) throw new Error("Ticket QR token required");
+  const recipient = ticket.deliveryEmail || ticket.email;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(recipient)) throw new Error("Valid ticket delivery email required");
   const qr = await QRCode.toBuffer(url, { width: 600, margin: 4, errorCorrectionLevel: "M" });
   const transport = nodemailer.createTransport({
     host: process.env.BREVO_SMTP_HOST || "smtp-relay.brevo.com", port: Number(process.env.BREVO_SMTP_PORT) || 587,
     secure: Number(process.env.BREVO_SMTP_PORT) === 465,
     requireTLS: process.env.NODE_ENV === "production",
     auth: { user: process.env.BREVO_SMTP_USER, pass: process.env.BREVO_SMTP_PASS },
-    connectionTimeout: 10000, socketTimeout: 15000,
+    connectionTimeout: 10000, greetingTimeout: 10000, socketTimeout: 15000,
   });
   const sent = await transport.sendMail({
     messageId: `<axis-ticket-${ticket.id}@axis.show>`,
-    from: `"AXIS Tickets" <${process.env.CUSTOM_FROM || "rsvp@axis.show"}>`, to: ticket.email,
+    from: `"AXIS Tickets" <${process.env.CUSTOM_FROM || "rsvp@axis.show"}>`, to: recipient,
     replyTo: process.env.ADMIN_EMAIL || "hello@axis.show",
-    ...ticketEmail(ticket, event, url, qr, demo),
+    ...ticketEmail({ ...ticket, email: recipient }, event, url, qr, demo),
   });
   if (!sent.accepted.length) throw new Error("Ticket email was not accepted");
 }

@@ -7,7 +7,7 @@ import { reserveTicket, redeemTicket, withTicketStore, type StoredTicket } from 
 import Stripe from "stripe";
 import { createServer } from "node:net";
 import { POST as webhook } from "../app/api/stripe/webhook/route";
-import { newTicketToken, staffAuthorized, staffEvent } from "../src/lib/tickets";
+import { fulfillTicket, newTicketToken, staffAuthorized, staffEvent } from "../src/lib/tickets";
 import { PNG } from "pngjs";
 import jsQR from "jsqr";
 import { ticketEmail } from "../src/lib/ticket-email";
@@ -91,12 +91,14 @@ try {
     }
     assert.equal(request.get("allow_promotion_codes"), "false");
     assert.equal(request.get("adaptive_pricing[enabled]"), "false");
+    assert.equal(request.get("success_url"), "https://axis.show/tickets/confirmation?session_id={CHECKOUT_SESSION_ID}");
     assert(!Array.from(request.keys()).some((key) => /optional_items|discounts|price_data/.test(key)), "fee cannot become optional or be replaced with browser-supplied pricing");
   }
   for (const [event, total] of [["posadacasaluma", 22500], ["festivalsimbiosis", 17500]] as const) {
     await createDirectCheckout(checkoutClient, event, randomUUID(), 10, "https://axis.show");
     const request = requests.at(-1)!;
     assert.equal(request.get("line_items[0][price_data][unit_amount]"), String(total), "per-ticket total includes the mandatory fee");
+    assert.equal(request.get("success_url"), "https://axis.show/tickets/confirmation?session_id={CHECKOUT_SESSION_ID}");
     assert.equal(request.get("line_items[0][adjustable_quantity][enabled]"), "true");
     assert.equal(request.get("line_items[0][adjustable_quantity][minimum]"), "1");
     assert.equal(request.get("line_items[0][adjustable_quantity][maximum]"), "10");
@@ -149,6 +151,7 @@ try {
   assert.equal(await redeemTicket(secondBuyer.token, "festivalsimbiosis"), null, "emailed QR must admit only once");
   await assert.rejects(reserveTicket({ ...ticket(), token: purchase.token }, 200), /Duplicate/);
   const email = ticketEmail({ ...purchase, name: "<script>Guest</script>" }, "festivalsimbiosis", firstQr!, Buffer.alloc(0));
+  assert(email.attachments.every((attachment) => "content" in attachment && ! ("path" in attachment)), "sending a ticket must never fetch remote branding assets");
   assert(email.html.includes("&lt;script&gt;Guest&lt;/script&gt;"), "guest names must be HTML escaped");
   for (const detail of ["18 de diciembre", "9:00 PM", "Tonalá 145", "The Second Nature", "MX$175.00", purchase.id]) assert(email.text.includes(detail), `email must contain ${detail}`);
   await deliver("charge.refunded", { payment_intent: "pi_paid" });
@@ -190,6 +193,7 @@ try {
   const retryPurchase = { ...ticket(), event: "festivalsimbiosis", token: undefined };
   await reserveTicket(retryPurchase, 200);
   const retrySession = { ...paidSession, id: "cs_retry", payment_intent: "pi_retry", metadata: { ticket_id: retryPurchase.id, event_id: retryPurchase.event } };
+  await deliver("checkout.session.expired", { id: retrySession.id, metadata: retrySession.metadata });
   rejectNextDelivery = true;
   assert.equal((await deliver("checkout.session.completed", retrySession)).status, 500, "SMTP failures must ask Stripe to retry");
   const retryToken = await withTicketStore((state) => state.tickets.find((item) => item.id === retryPurchase.id)?.token);
@@ -247,9 +251,20 @@ try {
   const beforeLink = deliveries;
   delete process.env.STRIPE_SECRET_KEY;
   assert.equal((await deliver("checkout.session.completed", { ...linkSession, amount_total: 52501 })).status, 500, "incorrect totals cannot mint tickets");
+  assert.equal((await deliver("checkout.session.completed", { ...linkSession, metadata: { event_id: "posadacasaluma" } })).status, 500, "conflicting event metadata must be rejected");
+  const issuedIds = await fulfillTicket({ ...linkSession, metadata: {} } as unknown as Stripe.Checkout.Session, { deliver: false });
+  assert.equal(issuedIds.length, 3, "the allowlisted Payment Link identifies the event even without optional metadata");
+  assert.equal(deliveries, beforeLink, "confirmation recovery persists QR tickets without waiting for SMTP");
+  await withTicketStore((state) => {
+    state.tickets.find((item) => item.id === issuedIds[0])!.deliveryEmail = "corrected-link@example.com";
+  });
+  const readyBeforeEmail = await (await orderStatus(new Request(`https://axis.show/api/tickets/order?session_id=${linkSession.id}`))).json();
+  assert.equal(readyBeforeEmail.status, "paid");
+  assert(readyBeforeEmail.tickets.every((item: { emailSent: boolean }) => !item.emailSent));
   await Promise.all([deliver("checkout.session.completed", linkSession), deliver("checkout.session.async_payment_succeeded", linkSession)]);
   assert.equal((await deliver("checkout.session.completed", linkSession)).status, 200);
   assert.equal(deliveries, beforeLink + 3, "concurrent webhook retries deliver exactly three tickets without requiring an API key");
+  assert(deliveredMessages.slice(beforeLink).some((message) => /To: corrected-link@example\.com/i.test(message)), "confirmed address corrections are used for delivery without changing the Stripe purchase address");
   const linkTickets = await withTicketStore((state) => state.tickets.filter((item) => item.sessionId === linkSession.id));
   assert.equal(linkTickets.length, 3);
   assert.equal(new Set(linkTickets.map((item) => item.token)).size, 3);

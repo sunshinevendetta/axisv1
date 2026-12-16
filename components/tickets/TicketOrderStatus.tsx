@@ -49,10 +49,11 @@ export default function TicketOrderStatus({ sessionId }: { sessionId?: string })
     <h1 className="text-3xl">{order.status === "paid" ? "Tus boletos están listos" : order.status === "revoked" ? "Compra cancelada o reembolsada" : "Gracias por tu compra"}</h1>
     {order.event ? <p className="text-xl">{order.event}</p> : null}
     <div role="status" aria-live="polite">
+      {order.status === "paid" ? <p className="leading-7 text-white/75">Pago confirmado. No necesitas volver a pagar. Puedes abrir tus QR aquí aunque el correo siga en proceso.</p> : null}
       {order.status === "pending" ? <p className="leading-7 text-white/75">{waiting ? "Esperando la confirmación segura de Stripe…" : "Cuando Stripe confirme el pago, recibirás un correo con cada boleto. Los pagos pendientes todavía no generan acceso. Revisa también tu carpeta de spam."}</p> : null}
       {order.status === "revoked" ? <p className="text-white/75">Los QR de esta compra ya no permiten el acceso. Escríbenos si necesitas ayuda.</p> : null}
     </div>
-    {error ? <p role="alert" className="text-amber-200">{error}</p> : null}
+    {error && order.status === "pending" ? <p role="alert" className="text-amber-200">{error}</p> : null}
     {order.tickets?.map((ticket, index) => <div key={ticket.id} className="rounded-xl border border-white/20 p-5">
       <p className="font-semibold">Boleto {index + 1}{ticket.used ? " · Ya utilizado" : ""}</p>
       <p className="mt-2 text-sm text-white/60">{ticket.emailSent ? "Correo enviado. También puedes abrir tu QR aquí." : "Tu QR está listo. El envío por correo está en proceso."}</p>

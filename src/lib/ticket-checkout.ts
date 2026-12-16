@@ -17,7 +17,7 @@ export function createDirectCheckout(stripe: Stripe, event: TicketEvent, id: str
     automatic_tax: { enabled: false },
     payment_intent_data: { metadata: { ticket_id: id, event_id: event } },
     expires_at: Math.floor(Date.now() / 1000) + 1800,
-    success_url: `${origin}/tickets/confirmation`, cancel_url: `${origin}/${event}`,
+    success_url: `${origin}/tickets/confirmation?session_id={CHECKOUT_SESSION_ID}`, cancel_url: `${origin}/${event}`,
   }, { idempotencyKey: `ticket-${id}` });
 }
 
@@ -47,6 +47,6 @@ export function createAdmissionCheckout(stripe: Stripe, event: TicketEvent, rese
     metadata: { ticket_id: reservation.id, event_id: event },
     payment_intent_data: { metadata: { ticket_id: reservation.id, event_id: event } },
     expires_at: Math.floor(Date.now() / 1000) + 1800,
-    success_url: `${origin}/tickets/confirmation`, cancel_url: `${origin}/${event}`,
+    success_url: `${origin}/tickets/confirmation?session_id={CHECKOUT_SESSION_ID}`, cancel_url: `${origin}/${event}`,
   }, { idempotencyKey: `ticket-${reservation.id}` });
 }
