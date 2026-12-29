@@ -1,33 +1,33 @@
 import type { Metadata } from "next";
 import AiCreativeClubDeck from "@/components/aicreativeclub/AiCreativeClubDeck";
 
-const shareImage = "https://axis.show/api/share/hackathon-jan21-2027";
+const shareImage = "https://axis.show/aicreativehackathon/hackathon-jan30-2027.png";
 
 const title = "AI Creative Hackathon";
-const description = "January 21, 2027 at AXIS Speakeasy Club, Álvaro Obregón 180, Roma Norte, Mexico City. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and Higgsfield. Claude + Higgsfield power the creative workflow. Marcela Recio and content creators judge one first-place winner. Anana, official ChatGPT Mexico creator, remains a creative reference. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
+const description = "January 30, 2027 at AXIS Speakeasy Club, Álvaro Obregón 180, Roma Norte, Mexico City. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and Higgsfield. Claude + Higgsfield power the creative workflow. Marcela Recio and content creators judge one first-place winner. Anana, official ChatGPT Mexico creator, remains a creative reference. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
 
 export const metadata: Metadata = {
-  title: `${title} — January 21, 2027`,
+  title: `${title} — January 30, 2027`,
   description,
   alternates: { canonical: "/aicreativehackathon" },
   robots: { index: false, follow: false },
   openGraph: {
-    title: `${title} — January 21, 2027`,
+    title: `${title} — January 30, 2027`,
     description,
     url: "https://axis.show/aicreativehackathon",
     type: "website",
     siteName: "AXIS",
     images: [{
       url: shareImage,
-      type: "image/jpeg",
-      width: 1200,
-      height: 1200,
-      alt: "AI Creative Hackathon — January 21, 2027 at AXIS Speakeasy Club",
+      type: "image/png",
+      width: 1254,
+      height: 1254,
+      alt: "AI Creative Hackathon — January 30, 2027 at AXIS Speakeasy Club",
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${title} — January 21, 2027`,
+    title: `${title} — January 30, 2027`,
     description,
     images: [shareImage],
   },
@@ -39,8 +39,8 @@ const event = {
   name: title,
   image: shareImage,
   description,
-  startDate: "2027-01-21T17:00:00-06:00",
-  endDate: "2027-01-22T02:00:00-06:00",
+  startDate: "2027-01-30T17:00:00-06:00",
+  endDate: "2027-01-31T02:00:00-06:00",
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   location: {
@@ -58,8 +58,8 @@ const event = {
   subEvent: {
     "@type": "Event",
     name: "60-second cinematic video hackathon",
-    startDate: "2027-01-21T17:00:00-06:00",
-    endDate: "2027-01-21T22:00:00-06:00",
+    startDate: "2027-01-30T17:00:00-06:00",
+    endDate: "2027-01-30T22:00:00-06:00",
   },
 };
 
