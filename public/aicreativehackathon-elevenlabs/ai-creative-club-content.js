@@ -87,7 +87,7 @@
   "cover.line2": "One film.",
   "cover.line3": "One winner."
 };
-  var poster = "https://api.grove.storage/75a4d6eea23f1e939f0bd27e668a9fedde72eec8676ddef6e67f882f2f71d1cb";
+  var poster = "https://api.grove.storage/7c93d832cdcc477a30a95cadd4cd51da75c16159ac84c5d456dd31d50400bc0d";
   var mark = "https://api.grove.storage/f092748720fc54e3f432085cd227721b391058fd84b16479cba5677aa3877fd8";
   var GLYPHS = {
     gallery: '<rect x="3" y="4.5" width="18" height="15" rx="1"/><path d="m3.6 16 4.7-4 3.6 2.8 3.4-2.6L20.4 16"/><circle cx="8.6" cy="9" r="1.3"/>',
@@ -157,7 +157,7 @@
   var slides = [
     slide('cover', '01', 'HACKATHON',
       '<div class="cover-poster" data-decode><img crossorigin="anonymous" src="' + poster + '" alt="AI Creative Club — Hackathon Edition, January 30, 2027" fetchpriority="high"></div>' + orbit('cover-orbit') +
-      '<div class="pitch-cover-copy" data-reveal>' + text('cover.tag', 'span', 'eyebrow') + '<h1 class="cover-headline">' + text('cover.line1','span') + ' ' + text('cover.line2','span') + ' ' + text('cover.line3','span') + '</h1>' + text('cover.copy') + text('cover.meta', 'strong', 'pitch-date') + '<p class="pitch-address">AXIS Speakeasy Club<br>Álvaro Obregón 180 · Roma Norte · CDMX</p>' + text('cover.targets', 'span', 'pitch-targets') + '</div>', 'fr-cover'),
+      '<div class="pitch-cover-copy" data-reveal>' + text('cover.tag', 'span', 'eyebrow') + '<h1 class="cover-headline">' + text('cover.line1','span') + ' ' + text('cover.line2','span') + ' ' + text('cover.line3','span') + '</h1>' + text('cover.copy') + text('cover.meta', 'strong', 'pitch-date') + '<p class="pitch-address">Relink Data<br>Priv. Antonio Maceo 38 · Tacubaya<br>Miguel Hidalgo · 11870 CDMX</p>' + text('cover.targets', 'span', 'pitch-targets') + '</div>', 'fr-cover'),
     slide('workflow', '02', 'CLAUDE → ELEVENLABS',
       '<div class="pitch-heading" data-reveal>' + text('workflow.tag', 'span', 'eyebrow') + text('workflow.title', 'h2') + text('workflow.copy') + '</div><div class="challenge-signals" data-reveal><span>' + icon('clock') + '<b>5 HRS</b></span><span>' + icon('film') + '<b>60 SEC</b></span><span>' + icon('trophy') + text('challenge.winner','b') + '</span></div><div class="pitch-workflow">' + card('workflow.claude','workflow.claudeCopy') + '<span class="pitch-arrow" aria-hidden="true">→</span>' + card('workflow.higgsfield','workflow.higgsfieldCopy') + '<span class="pitch-arrow" aria-hidden="true">→</span>' + card('workflow.finish','workflow.finishCopy') + '</div>' + text('workflow.note','p','pitch-footnote')),
     slide('experience', '03', 'MEXICO CITY',

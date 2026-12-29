@@ -2,13 +2,13 @@
   "use strict";
 
   window.AI_CREATIVE_CLUB = Object.freeze({
-    date: "2027-01-21",
-    endDate: "2027-01-22",
-    displayDate: "January 21, 2027",
-    dayName: "Thursday",
-    venue: "AXIS Speakeasy Club",
-    venueSlug: "axis-speakeasy-club",
-    address: "Álvaro Obregón 180, Roma Norte, CDMX",
+    date: "2027-01-30",
+    endDate: "2027-01-31",
+    displayDate: "January 30, 2027",
+    dayName: "Saturday",
+    venue: "Relink Data",
+    venueSlug: "relink-data",
+    address: "Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX",
     city: "Mexico City",
     slug: "/aicreativehackathon",
     attendees: 120,
@@ -83,7 +83,7 @@
         "Curated onchain art and onsite creation"
       ],
       [
-        "AT AXIS SPEAKEASY CLUB",
+        "AT RELINK DATA",
         "Shared presentation within the event"
       ],
       [
@@ -109,7 +109,7 @@
         "Curated onchain art and onsite creation"
       ],
       [
-        "AT AXIS SPEAKEASY CLUB",
+        "AT RELINK DATA",
         "Shared presentation within the event"
       ],
       [
@@ -135,7 +135,7 @@
         "Curated onchain art and onsite creation"
       ],
       [
-        "AT AXIS SPEAKEASY CLUB",
+        "AT RELINK DATA",
         "Shared presentation within the event"
       ],
       [

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import AiCreativeClubDeck from "@/components/aicreativeclub/AiCreativeClubDeck";
 
-const shareImage = "https://api.grove.storage/75a4d6eea23f1e939f0bd27e668a9fedde72eec8676ddef6e67f882f2f71d1cb";
+const shareImage = "https://api.grove.storage/7c93d832cdcc477a30a95cadd4cd51da75c16159ac84c5d456dd31d50400bc0d";
 
 const title = "AI Creative Hackathon";
-const description = "January 30, 2027 at AXIS Speakeasy Club, Álvaro Obregón 180, Roma Norte, Mexico City. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and Higgsfield. Claude + Higgsfield power the creative workflow. Marcela Recio and content creators judge one first-place winner. Anana, official ChatGPT Mexico creator, remains a creative reference. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
+const description = "January 30, 2027 at Relink Data, Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and Higgsfield. Claude + Higgsfield power the creative workflow. Marcela Recio and content creators judge one first-place winner. Anana, official ChatGPT Mexico creator, remains a creative reference. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
 
 export const metadata: Metadata = {
   title: `${title} — January 30, 2027`,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
       type: "image/png",
       width: 1254,
       height: 1254,
-      alt: "AI Creative Hackathon — January 30, 2027 at AXIS Speakeasy Club",
+      alt: "AI Creative Hackathon — January 30, 2027 at Relink Data",
     }],
   },
   twitter: {
@@ -45,11 +45,13 @@ const event = {
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   location: {
     "@type": "Place",
-    name: "AXIS Speakeasy Club",
+    name: "Relink Data",
+    hasMap: "https://maps.app.goo.gl/f6KBqj9RCi7vFuw89?g_st=ac",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Álvaro Obregón 180, Roma Norte",
-      addressLocality: "Mexico City",
+      streetAddress: "Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo",
+      addressLocality: "Ciudad de México",
+      postalCode: "11870",
       addressRegion: "CDMX",
       addressCountry: "MX",
     },

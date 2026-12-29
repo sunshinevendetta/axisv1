@@ -4,11 +4,11 @@
   window.AI_CREATIVE_CLUB_CONCEPTS = {
   "venue": {
     "code": "03 / VENUE",
-    "title": "AXIS Speakeasy Club",
+    "title": "Relink Data",
     "summary": "The host venue: the physical operating layer where culture, hospitality, activities, media and AI interaction meet.",
     "details": [
-      "January 21, 2027 · Mexico City",
-      "Álvaro Obregón 180, Roma Norte, CDMX",
+      "January 30, 2027 · Mexico City",
+      "Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX",
       "100 seated for the workshop, then 120 more for the night",
       "Venue screens, live program and hospitality operate together",
       "Existing venue clientele can remain and participate where agreed",
@@ -20,10 +20,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "role-artist": {
@@ -49,10 +49,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "role-partner": {
@@ -60,10 +60,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "role-builder": {
@@ -98,10 +98,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "program-art": {
@@ -228,10 +228,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "tier-participant": {
@@ -481,10 +481,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "partner-cohort": {
@@ -556,9 +556,9 @@
   "presenting-system": {
     "code": "11 / SPONSORSHIP",
     "title": "Sponsorship",
-    "summary": "Sponsorship for the AI Creative Hackathon night at AXIS Speakeasy Club.",
+    "summary": "Sponsorship for the AI Creative Hackathon night at Relink Data.",
     "details": [
-      "One night: January 21, 2027, Mexico City",
+      "One night: January 30, 2027, Mexico City",
       "Supports the program, production, hospitality and media listed below",
       "Full package details on request"
     ]
@@ -700,10 +700,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "workshop-session": {
@@ -711,10 +711,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "workshop-afterparty": {
@@ -808,10 +808,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "close-hospitality": {
@@ -888,7 +888,7 @@
   "format-mapping": {
     "code": "07 / EVENT FORMAT",
     "title": "Video mapping",
-    "summary": "Projected imagery extends the AI Creative Hackathon visual world through AXIS Speakeasy Club.",
+    "summary": "Projected imagery extends the AI Creative Hackathon visual world through Relink Data.",
     "details": [
       "Venue-specific treatment",
       "Brand integration where useful",
@@ -1084,7 +1084,7 @@
   "system-arrive": {
     "code": "07 / HOW IT WORKS",
     "title": "Guests arrive",
-    "summary": "Access and role states are established as the guest enters AXIS Speakeasy Club.",
+    "summary": "Access and role states are established as the guest enters Relink Data.",
     "details": [
       "Designed before doors",
       "Operated on site",
@@ -1163,10 +1163,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "system-capture": {
@@ -1449,10 +1449,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "report-redemptions": {
@@ -1537,10 +1537,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "offer-creative-ai": {
@@ -1570,10 +1570,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "offer-interactive": {
@@ -1723,10 +1723,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "program-closing": {
@@ -1753,10 +1753,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "creative-ai-access": {
@@ -1764,10 +1764,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "creative-ai-resources": {
@@ -1784,10 +1784,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "creative-ai-code": {
@@ -1795,10 +1795,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "creative-ai-live-creation": {
@@ -1806,10 +1806,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "creative-ai-community": {
@@ -1817,10 +1817,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-guest": {
@@ -1828,10 +1828,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-creative-ai": {
@@ -1839,10 +1839,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-creative-ai-code": {
@@ -1850,10 +1850,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-code": {
@@ -1861,10 +1861,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-rules": {
@@ -1882,10 +1882,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "flow-screens": {
@@ -1939,10 +1939,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "budget-creative-ai": {
@@ -1950,10 +1950,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "budget-digital-art": {
@@ -2009,10 +2009,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "zone-creative-ai": {
@@ -2028,10 +2028,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "zone-activations": {
@@ -2055,10 +2055,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "zone-closing": {
@@ -2173,10 +2173,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "format-audience": {
@@ -2194,10 +2194,10 @@
     "title": "60-second cinematic challenge",
     "summary": "Create a cinematic video exactly 60 seconds long using different tools during the five-hour hackathon.",
     "details": [
-      "January 21, 2027 · 17:00–22:00",
+      "January 30, 2027 · 17:00–22:00",
       "Anana: creative lead and official ChatGPT Mexico creator",
       "Sunshine Vendetta: talk on Claude and Higgsfield",
-      "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+      "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
     ]
   },
   "format-activations": {
@@ -2222,11 +2222,11 @@
   window.AI_CREATIVE_CLUB_CONCEPT_I18N = {
   "es": {
     "venue": {
-      "title": "AXIS Speakeasy Club",
+      "title": "Relink Data",
       "summary": "El venue es la capa operativa física donde convergen la cultura, la hospitalidad, las actividades, los medios y la interacción con IA.",
       "details": [
-        "21 de enero de 2027 · Ciudad de México",
-        "Álvaro Obregón 180, Roma Norte, CDMX",
+        "30 de enero de 2027 · Ciudad de México",
+        "Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX",
         "120 invitados esperados para AI Creative Hackathon",
         "Las pantallas del venue, el programa en vivo y la hospitalidad operan en conjunto",
         "La clientela habitual del venue puede permanecer y participar donde se acuerde",
@@ -2663,9 +2663,9 @@
     },
     "presenting-system": {
       "title": "Patrocinio",
-      "summary": "Patrocinio para la noche de AI Creative Hackathon en AXIS Speakeasy Club.",
+      "summary": "Patrocinio para la noche de AI Creative Hackathon en Relink Data.",
       "details": [
-        "Una noche: 21 de enero de 2027, Ciudad de México",
+        "Una noche: 30 de enero de 2027, Ciudad de México",
         "Apoya el programa, la producción, la hospitalidad y los medios listados abajo",
         "Detalles completos del paquete a solicitud"
       ]
@@ -3156,7 +3156,7 @@
     },
     "format-mapping": {
       "title": "Video mapping",
-      "summary": "Las imágenes proyectadas extienden el universo visual de AI Creative Hackathon a través de AXIS Speakeasy Club.",
+      "summary": "Las imágenes proyectadas extienden el universo visual de AI Creative Hackathon a través de Relink Data.",
       "details": [
         "Tratamiento específico para el venue",
         "Integración de marca cuando resulte útil",
@@ -3334,7 +3334,7 @@
     },
     "system-arrive": {
       "title": "Los invitados llegan",
-      "summary": "Los estados de acceso y rol se establecen cuando el invitado ingresa a AXIS Speakeasy Club.",
+      "summary": "Los estados de acceso y rol se establecen cuando el invitado ingresa a Relink Data.",
       "details": [
         "Diseñado antes de abrir puertas",
         "Operado en el lugar",
@@ -3874,330 +3874,330 @@
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "role-agent": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "role-partner": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "program-system": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "tier-observer": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "partner-investment": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "time-continuation": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "workshop-session": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "close-event-partner": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "system-leaderboard": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "report-live-coding": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "offer-live-coding": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "offer-creative-ai-code": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "program-liveCoding": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "community-status": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-access": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-ai": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-code": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-live-creation": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-community": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-guest": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-creative-ai": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-creative-ai-code": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-code": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-render": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "budget-programming": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "budget-creative-ai": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-warmup": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-creative-ai-access": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-live-coding": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "format-live-coding": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "format-invest": {
       "title": "Reto cinematográfico de 60 segundos",
       "summary": "Crea un video cinematográfico de exactamente 60 segundos con distintas herramientas durante el hackathon de cinco horas.",
       "details": [
-        "21 de enero de 2027 · 17:00–22:00",
+        "30 de enero de 2027 · 17:00–22:00",
         "Anana: líder creativa y creadora oficial de ChatGPT México",
         "Sunshine Vendetta: charla sobre Claude y Higgsfield",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     }
   },
   "zh": {
     "venue": {
-      "title": "AXIS Speakeasy Club",
+      "title": "Relink Data",
       "summary": "场地是文化、款待、活动、媒体和 AI 互动交汇的物理运营层。",
       "details": [
-        "2027年1月21日· 墨西哥城",
-        "Álvaro Obregón 180, Roma Norte, CDMX",
+        "2027年1月30日· 墨西哥城",
+        "Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX",
         "预计120位 AI Creative Hackathon 宾客",
         "场地屏幕、现场节目和款待协同运作",
         "在约定范围内，场地现有客群可以留下并参与",
@@ -4634,7 +4634,7 @@
     },
     "presenting-system": {
       "title": "赞助",
-      "summary": "AI Creative Hackathon 在 AXIS Speakeasy Club 的当晚活动。",
+      "summary": "AI Creative Hackathon 在 Relink Data 的当晚活动。",
       "details": [
         "一晚：2027 年 1 月 14 日，墨西哥城",
         "支持下方列出的节目、制作、款待与媒体",
@@ -5127,7 +5127,7 @@
     },
     "format-mapping": {
       "title": "光雕投影",
-      "summary": "投影影像将 AI Creative Hackathon 的视觉世界延伸至整个 AXIS Speakeasy Club。",
+      "summary": "投影影像将 AI Creative Hackathon 的视觉世界延伸至整个 Relink Data。",
       "details": [
         "针对场地定制的处理方式",
         "在适当时机融入品牌元素",
@@ -5305,7 +5305,7 @@
     },
     "system-arrive": {
       "title": "宾客抵达",
-      "summary": "宾客进入 AXIS Speakeasy Club 时，系统建立访问权限和角色状态。",
+      "summary": "宾客进入 Relink Data 时，系统建立访问权限和角色状态。",
       "details": [
         "开场前设计完成",
         "现场执行",
@@ -5845,320 +5845,320 @@
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "role-agent": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "role-partner": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "program-system": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "tier-observer": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "partner-investment": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "time-continuation": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "workshop-session": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "close-event-partner": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "system-leaderboard": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "report-live-coding": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "offer-live-coding": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "offer-creative-ai-code": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "program-liveCoding": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "community-status": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-access": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-ai": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-code": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-live-creation": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "creative-ai-community": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-guest": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-creative-ai": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-creative-ai-code": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-code": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "flow-render": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "budget-programming": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "budget-creative-ai": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-warmup": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-creative-ai-access": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "zone-live-coding": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "format-live-coding": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     },
     "format-invest": {
       "title": "60秒电影创作挑战",
       "summary": "在五小时黑客松期间使用不同工具，创作一部恰好60秒的电影短片。",
       "details": [
-        "2027年1月21日 · 17:00–22:00",
+        "2027年1月30日 · 17:00–22:00",
         "Anana：创作负责人及ChatGPT墨西哥官方创作者",
         "Sunshine Vendetta：Claude与Higgsfield分享",
-        "AXIS Speakeasy Club · Álvaro Obregón 180, Roma Norte, CDMX"
+        "Relink Data · Priv. Antonio Maceo 38, Tacubaya, Miguel Hidalgo, 11870 Ciudad de México, CDMX"
       ]
     }
   }
