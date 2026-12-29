@@ -87,7 +87,7 @@
   "cover.line2": "One film.",
   "cover.line3": "One winner."
 };
-  var poster = "/aicreativehackathon/hackathon-jan30-2027.png";
+  var poster = "https://api.grove.storage/75a4d6eea23f1e939f0bd27e668a9fedde72eec8676ddef6e67f882f2f71d1cb";
   var mark = "https://api.grove.storage/f092748720fc54e3f432085cd227721b391058fd84b16479cba5677aa3877fd8";
   var GLYPHS = {
     gallery: '<rect x="3" y="4.5" width="18" height="15" rx="1"/><path d="m3.6 16 4.7-4 3.6 2.8 3.4-2.6L20.4 16"/><circle cx="8.6" cy="9" r="1.3"/>',

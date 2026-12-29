@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AiCreativeClubDeck from "@/components/aicreativeclub/AiCreativeClubDeck";
 
-const shareImage = "https://axis.show/aicreativehackathon/hackathon-jan30-2027.png";
+const shareImage = "https://api.grove.storage/75a4d6eea23f1e939f0bd27e668a9fedde72eec8676ddef6e67f882f2f71d1cb";
 
 const title = "AI Creative Hackathon — Claude + ElevenLabs";
 const description = "January 30, 2027 at AXIS Speakeasy Club, Álvaro Obregón 180, Roma Norte, Mexico City. Five-hour hackathon, 17:00–22:00: create a 60-second cinematic video using Claude and ElevenLabs. Claude + ElevenLabs power the creative workflow. Marcela Recio creates the cinematic idea challenge. Marcela, Anana and Sunshine judge one first-place winner. Anana is an official ChatGPT Mexico creator. We seek US$1,000 in cash prize funding for one first-place winner and participant tool access. After party 22:00–02:00. 120 expected guests, 100 seats and 120 additional after-party guests.";
